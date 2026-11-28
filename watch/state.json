@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-27T22:53:40.726269506Z",
+  "last_run": "2026-11-28T14:28:44.061860664Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -3766,6 +3766,7 @@
     "UBUNTU-CVE-2026-137075": "digest",
     "UBUNTU-CVE-2026-137076": "digest",
     "UBUNTU-CVE-2026-137082": "digest",
+    "UBUNTU-CVE-2026-137464": "digest",
     "UBUNTU-CVE-2026-13757": "digest",
     "UBUNTU-CVE-2026-13858": "digest",
     "UBUNTU-CVE-2026-15003": "digest",
@@ -3803,6 +3804,7 @@
     "UBUNTU-CVE-2026-28686": "digest",
     "UBUNTU-CVE-2026-28687": "digest",
     "UBUNTU-CVE-2026-28689": "digest",
+    "UBUNTU-CVE-2026-28731": "digest",
     "UBUNTU-CVE-2026-30929": "digest",
     "UBUNTU-CVE-2026-30997": "digest",
     "UBUNTU-CVE-2026-30998": "digest",
@@ -9023,6 +9025,58 @@
       "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in (CVSS 7.6).",
       "weak": "it isn't critical, and nothing says it's being used in attacks",
       "found": "2026-11-27T22:53:47.525174703Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-137464",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-137464 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-137464",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-11-28T14:29:30.269053181Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-28731",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-28731 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-28731",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-11-28T14:29:30.343142375Z"
     }
   ]
 }
