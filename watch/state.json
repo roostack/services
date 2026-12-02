@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-01T04:59:11.95328961Z",
+  "last_run": "2026-12-02T00:15:28.677998752Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -773,6 +773,9 @@
     "CVE-2026-118394": "digest",
     "CVE-2026-118395": "digest",
     "CVE-2026-118504": "digest",
+    "CVE-2026-118513": "digest",
+    "CVE-2026-118515": "drafted 2026-0056",
+    "CVE-2026-118516": "digest",
     "CVE-2026-118535": "digest",
     "CVE-2026-118663": "digest",
     "CVE-2026-118664": "digest",
@@ -820,16 +823,23 @@
     "CVE-2026-12143": "digest",
     "CVE-2026-12151": "digest",
     "CVE-2026-121810": "drafted 2026-0041",
+    "CVE-2026-121971": "drafted 2026-0057",
+    "CVE-2026-122053": "digest",
     "CVE-2026-12208": "digest",
     "CVE-2026-123002": "drafted 2026-0041",
     "CVE-2026-123006": "digest",
     "CVE-2026-123007": "drafted 2026-0041",
     "CVE-2026-123009": "digest",
     "CVE-2026-123065": "digest",
+    "CVE-2026-123119": "digest",
+    "CVE-2026-123125": "digest",
+    "CVE-2026-123339": "digest",
     "CVE-2026-123633": "drafted 2026-0041",
     "CVE-2026-123634": "drafted 2026-0041",
     "CVE-2026-123638": "digest",
     "CVE-2026-123642": "digest",
+    "CVE-2026-123746": "digest",
+    "CVE-2026-123824": "digest",
     "CVE-2026-125332": "digest",
     "CVE-2026-125333": "digest",
     "CVE-2026-125334": "digest",
@@ -913,6 +923,14 @@
     "CVE-2026-137196": "digest",
     "CVE-2026-137199": "drafted 2026-0066",
     "CVE-2026-137200": "digest",
+    "CVE-2026-140006": "digest",
+    "CVE-2026-140007": "digest",
+    "CVE-2026-140008": "digest",
+    "CVE-2026-140009": "digest",
+    "CVE-2026-140012": "digest",
+    "CVE-2026-140099": "digest",
+    "CVE-2026-140252": "digest",
+    "CVE-2026-141469": "digest",
     "CVE-2026-14257": "digest",
     "CVE-2026-14643": "digest",
     "CVE-2026-15157": "digest",
@@ -1497,6 +1515,7 @@
     "GHSA-254f-3936-288h": "digest",
     "GHSA-259r-337f-4rfw": "digest",
     "GHSA-25cw-38mq-q7m6": "digest",
+    "GHSA-25mm-r35j-6hgm": "digest",
     "GHSA-265q-28rp-chq5": "digest",
     "GHSA-267c-6grr-h53f": "digest",
     "GHSA-268h-hp4c-crq3": "digest",
@@ -1560,6 +1579,7 @@
     "GHSA-36qx-fr4f-26g5": "digest",
     "GHSA-374f-7chj-9948": "digest",
     "GHSA-37ch-88jc-xwx2": "digest",
+    "GHSA-37g9-w4hg-h9qr": "digest",
     "GHSA-37mw-44qp-f5jm": "digest",
     "GHSA-37qj-frw5-hhjh": "digest",
     "GHSA-37xv-m4w7-j2fh": "digest",
@@ -1662,6 +1682,7 @@
     "GHSA-4p89-xcq8-xfhm": "digest",
     "GHSA-4pg4-qvpc-4q3h": "digest",
     "GHSA-4pvx-fwjj-8gpc": "doesn't affect the registry's versions",
+    "GHSA-4qpf-57w4-m3wc": "digest",
     "GHSA-4qv8-2p9j-2685": "digest",
     "GHSA-4r6h-5v86-94p3": "digest",
     "GHSA-4rm8-3hmm-39fg": "digest",
@@ -1718,6 +1739,7 @@
     "GHSA-5gjj-6r7v-ph3x": "digest",
     "GHSA-5j4v-rwqr-vpq7": "digest",
     "GHSA-5j98-mcp5-4vw2": "digest",
+    "GHSA-5jff-8h8q-r5qx": "digest",
     "GHSA-5jgf-p345-68v8": "digest",
     "GHSA-5mx6-8rwm-52wf": "drafted 2026-0041",
     "GHSA-5p2g-fcmc-qvqq": "digest",
@@ -1733,6 +1755,7 @@
     "GHSA-5rvq-cxj2-64vf": "digest",
     "GHSA-5v7r-6r5c-r473": "digest",
     "GHSA-5vjq-rrrf-7h2q": "digest",
+    "GHSA-5w3m-mfwg-9f8r": "digest",
     "GHSA-5wmx-573v-2qwq": "digest",
     "GHSA-5wr8-gcqf-gqf3": "digest",
     "GHSA-5wrp-cwcj-q835": "digest",
@@ -1795,6 +1818,7 @@
     "GHSA-6jcc-5g8w-32mx": "digest",
     "GHSA-6jhg-hg63-jvvf": "digest",
     "GHSA-6jjx-fxr3-8vf2": "digest",
+    "GHSA-6jpm-p5cq-9q44": "digest",
     "GHSA-6jv3-5f52-599m": "digest",
     "GHSA-6m4f-m9vc-7946": "digest",
     "GHSA-6m8p-37cv-c4f5": "digest",
@@ -1851,6 +1875,7 @@
     "GHSA-7c2r-jhm9-43vf": "drafted 2026-0055",
     "GHSA-7c33-wq58-g35r": "doesn't affect the registry's versions",
     "GHSA-7ccc-c43j-4p36": "digest",
+    "GHSA-7cfw-w2rf-f3jc": "digest",
     "GHSA-7cq7-4v93-8wjm": "doesn't affect the registry's versions",
     "GHSA-7f33-f4f5-xwgw": "digest",
     "GHSA-7f5h-v6xp-fcq8": "digest",
@@ -1916,6 +1941,7 @@
     "GHSA-8cj5-5rvv-wf4v": "digest",
     "GHSA-8cjj-9p56-j54f": "digest",
     "GHSA-8cpq-38p9-67gx": "digest",
+    "GHSA-8f57-m8wj-x65w": "digest",
     "GHSA-8fx7-8jr8-84rv": "digest",
     "GHSA-8g5g-8vmr-9782": "digest",
     "GHSA-8g74-7x2p-wc6m": "doesn't affect the registry's versions",
@@ -2038,9 +2064,11 @@
     "GHSA-c6gr-qvv4-5v3f": "digest",
     "GHSA-c6hw-5grf-ff96": "digest",
     "GHSA-c73q-w75p-j82v": "digest",
+    "GHSA-c7hm-wqwp-f9v8": "digest",
     "GHSA-c7q8-3ch8-vqpv": "digest",
     "GHSA-c7w3-x93f-qmm8": "digest",
     "GHSA-c83g-rgw3-j3cx": "digest",
+    "GHSA-c859-jr93-m5j4": "digest",
     "GHSA-c8f3-pqr2-rr24": "doesn't affect the registry's versions",
     "GHSA-c8m5-c952-6cm4": "digest",
     "GHSA-c947-3pg5-gm8q": "digest",
@@ -2050,6 +2078,7 @@
     "GHSA-c9mf-h82r-8p4j": "digest",
     "GHSA-cc5r-64rf-75hg": "digest",
     "GHSA-cc9r-2j5m-2m83": "digest",
+    "GHSA-cf2h-pxjq-68xw": "digest",
     "GHSA-cf4h-3jhx-xvhq": "digest",
     "GHSA-cfh3-3jmp-rvhc": "digest",
     "GHSA-cfqx-5gg4-25m2": "digest",
@@ -2195,6 +2224,7 @@
     "GHSA-gm62-xv2j-4w53": "digest",
     "GHSA-gpj5-g38j-94v9": "digest",
     "GHSA-gpwc-27cw-rh9r": "digest",
+    "GHSA-gq53-v8w2-gjhj": "drafted 2026-0057",
     "GHSA-gqgv-6jq5-jjj9": "digest",
     "GHSA-gr94-w7qr-f4j3": "digest",
     "GHSA-grv7-fg5c-xmjg": "digest",
@@ -2211,6 +2241,7 @@
     "GHSA-h2v8-394m-p7vv": "digest",
     "GHSA-h35f-9h28-mq5c": "digest",
     "GHSA-h36j-8vv3-cj52": "digest",
+    "GHSA-h38r-xrmh-cwhr": "drafted 2026-0056",
     "GHSA-h3mg-xc3c-68pw": "digest",
     "GHSA-h452-7996-h45h": "digest",
     "GHSA-h46v-rmh6-fq4f": "drafted 2026-0042",
@@ -2248,6 +2279,8 @@
     "GHSA-hprp-p75x-793q": "doesn't affect the registry's versions",
     "GHSA-hq9r-8gpq-x76v": "digest",
     "GHSA-hqmj-h5c6-369m": "digest",
+    "GHSA-hqmv-qgp3-jx75": "digest",
+    "GHSA-hqp2-7rr8-hf26": "digest",
     "GHSA-hqq2-xqr2-fmx2": "doesn't affect the registry's versions",
     "GHSA-hqq3-7jhf-c5jx": "digest",
     "GHSA-hqr4-qq8f-hg3x": "digest",
@@ -2673,6 +2706,7 @@
     "GHSA-w674-vqhw-g3pg": "digest",
     "GHSA-w67g-5rqw-f597": "digest",
     "GHSA-w6j9-cwv2-h6wq": "digest",
+    "GHSA-w73w-hhm4-q25p": "digest",
     "GHSA-w74x-v6f9-j3xg": "digest",
     "GHSA-w7fw-mjwx-w883": "digest",
     "GHSA-w7pp-m8wf-vj6r": "digest",
@@ -2693,6 +2727,7 @@
     "GHSA-wf93-45jw-7689": "digest",
     "GHSA-wfc6-r584-vfw7": "digest",
     "GHSA-wg4g-wm44-ch5j": "digest",
+    "GHSA-wg5q-m2ww-f3c9": "digest",
     "GHSA-wgx7-537g-xfrg": "digest",
     "GHSA-wh4c-j3r5-mjhp": "digest",
     "GHSA-whj4-6x5x-4v2j": "digest",
@@ -2774,6 +2809,7 @@
     "GHSA-xpv3-w29h-x7cv": "digest",
     "GHSA-xq3m-2v4x-88gg": "digest",
     "GHSA-xqr8-7jwr-rhp7": "digest",
+    "GHSA-xqw3-x93m-887x": "digest",
     "GHSA-xrjj-mj9h-534m": "digest",
     "GHSA-xrqw-3rrv-vx5w": "digest",
     "GHSA-xvcm-6775-5m9r": "digest",
@@ -6953,6 +6989,2814 @@
       "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
       "weak": "it isn't critical, and nothing says it's being used in attacks",
       "found": "2026-12-01T04:59:58.249671057Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "AFFiNE: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974621751Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.11.0 in its image",
+      "title": "Audiobookshelf: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.11.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.11.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974627991Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Docmost: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974632287Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.22.0 in its image",
+      "title": "Ghost: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.22.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.22.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974634481Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "HedgeDoc: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974644205Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.20.1 in its image",
+      "title": "Immich: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.20.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.20.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974648031Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Jotty: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974652077Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Kaneo: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.97465405Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.0 in its image",
+      "title": "Linkwarden: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974656874Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.1 in its image",
+      "title": "Outline: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974659298Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.0 in its image",
+      "title": "Papra: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974663444Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Uptime Kuma: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974666188Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@7.5.13 in its image",
+      "title": "Wiki.js 2: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 7.5.13)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@7.5.13",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974687611Z"
+    },
+    {
+      "id": "GHSA-37g9-w4hg-h9qr",
+      "aliases": [
+        "CVE-2026-140009"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.22.2 in its image",
+      "title": "Wiki.js: ws: Memory exhaustion DoS via unbounded automatic pong responses (in ws 8.22.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.0",
+      "purl": "pkg:npm/ws@8.22.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00769,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.974695483Z"
+    },
+    {
+      "id": "GHSA-cf2h-pxjq-68xw",
+      "aliases": [
+        "CVE-2026-140008"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.3 in its image",
+      "title": "Docmost: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (in minimatch 11.0.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-cf2h-pxjq-68xw",
+      "package": "docmost",
+      "affected": [
+        "0.98.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.7",
+      "purl": "pkg:npm/minimatch@11.0.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00527,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.895318798Z"
+    },
+    {
+      "id": "GHSA-cf2h-pxjq-68xw",
+      "aliases": [
+        "CVE-2026-140008"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Ghost: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-cf2h-pxjq-68xw",
+      "package": "ghost",
+      "affected": [
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.7",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00527,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.895321652Z"
+    },
+    {
+      "id": "GHSA-cf2h-pxjq-68xw",
+      "aliases": [
+        "CVE-2026-140008"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.4 in its image",
+      "title": "HedgeDoc: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (in minimatch 11.0.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-cf2h-pxjq-68xw",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2"
+      ],
+      "fixed_upstream": "minimatch 11.0.7",
+      "purl": "pkg:npm/minimatch@11.0.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00527,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.895329384Z"
+    },
+    {
+      "id": "GHSA-cf2h-pxjq-68xw",
+      "aliases": [
+        "CVE-2026-140008"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.4 in its image",
+      "title": "Kaneo: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (in minimatch 11.0.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-cf2h-pxjq-68xw",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.7",
+      "purl": "pkg:npm/minimatch@11.0.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00527,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.895331557Z"
+    },
+    {
+      "id": "GHSA-cf2h-pxjq-68xw",
+      "aliases": [
+        "CVE-2026-140008"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.3 in its image",
+      "title": "Outline: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (in minimatch 11.0.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-cf2h-pxjq-68xw",
+      "package": "outline",
+      "affected": [
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.7",
+      "purl": "pkg:npm/minimatch@11.0.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00527,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.89533343Z"
+    },
+    {
+      "id": "GHSA-cf2h-pxjq-68xw",
+      "aliases": [
+        "CVE-2026-140008"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Pingvin Share X: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-cf2h-pxjq-68xw",
+      "package": "pingvin-share-x",
+      "affected": [
+        "2.1.1-roostack.1",
+        "2.2.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.7",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00527,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.895335032Z"
+    },
+    {
+      "id": "GHSA-cf2h-pxjq-68xw",
+      "aliases": [
+        "CVE-2026-140008"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Wiki.js: minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`) (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-cf2h-pxjq-68xw",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.7",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00527,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.895337256Z"
+    },
+    {
+      "id": "GHSA-xqw3-x93m-887x",
+      "aliases": [
+        "CVE-2026-118516"
+      ],
+      "source": "OSV, for pkg:composer/symfony/routing@v7.4.21 in its image",
+      "title": "BookStack: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control (in routing v7.4.21)",
+      "link": "https://osv.dev/vulnerability/GHSA-xqw3-x93m-887x",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1"
+      ],
+      "fixed_upstream": "routing 8.1.11",
+      "purl": "pkg:composer/symfony/routing@v7.4.21",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00472,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.561484563Z"
+    },
+    {
+      "id": "GHSA-xqw3-x93m-887x",
+      "aliases": [
+        "CVE-2026-118516"
+      ],
+      "source": "OSV, for pkg:composer/symfony/routing@v8.1.9 in its image",
+      "title": "Koillection: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control (in routing v8.1.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-xqw3-x93m-887x",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1"
+      ],
+      "fixed_upstream": "routing 8.1.11",
+      "purl": "pkg:composer/symfony/routing@v8.1.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00472,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.561489231Z"
+    },
+    {
+      "id": "GHSA-xqw3-x93m-887x",
+      "aliases": [
+        "CVE-2026-118516"
+      ],
+      "source": "OSV, for pkg:composer/symfony/routing@v8.1.8 in its image",
+      "title": "Lychee: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control (in routing v8.1.8)",
+      "link": "https://osv.dev/vulnerability/GHSA-xqw3-x93m-887x",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1"
+      ],
+      "fixed_upstream": "routing 8.1.11",
+      "purl": "pkg:composer/symfony/routing@v8.1.8",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00472,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.561492015Z"
+    },
+    {
+      "id": "GHSA-xqw3-x93m-887x",
+      "aliases": [
+        "CVE-2026-118516"
+      ],
+      "source": "OSV, for pkg:composer/symfony/routing@v7.4.13 in its image",
+      "title": "ProjectSend: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control (in routing v7.4.13)",
+      "link": "https://osv.dev/vulnerability/GHSA-xqw3-x93m-887x",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "routing 8.1.11",
+      "purl": "pkg:composer/symfony/routing@v7.4.13",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00472,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.561497333Z"
+    },
+    {
+      "id": "GHSA-hqmv-qgp3-jx75",
+      "aliases": [
+        "CVE-2026-140007"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.3 in its image",
+      "title": "Docmost: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (in minimatch 11.0.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqmv-qgp3-jx75",
+      "package": "docmost",
+      "affected": [
+        "0.98.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00459,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.200994515Z"
+    },
+    {
+      "id": "GHSA-hqmv-qgp3-jx75",
+      "aliases": [
+        "CVE-2026-140007"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Ghost: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqmv-qgp3-jx75",
+      "package": "ghost",
+      "affected": [
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00459,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.20099811Z"
+    },
+    {
+      "id": "GHSA-hqmv-qgp3-jx75",
+      "aliases": [
+        "CVE-2026-140007"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.4 in its image",
+      "title": "HedgeDoc: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (in minimatch 11.0.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqmv-qgp3-jx75",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00459,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.201005442Z"
+    },
+    {
+      "id": "GHSA-hqmv-qgp3-jx75",
+      "aliases": [
+        "CVE-2026-140007"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.4 in its image",
+      "title": "Kaneo: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (in minimatch 11.0.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqmv-qgp3-jx75",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00459,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.201007274Z"
+    },
+    {
+      "id": "GHSA-hqmv-qgp3-jx75",
+      "aliases": [
+        "CVE-2026-140007"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.3 in its image",
+      "title": "Outline: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (in minimatch 11.0.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqmv-qgp3-jx75",
+      "package": "outline",
+      "affected": [
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00459,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.201009608Z"
+    },
+    {
+      "id": "GHSA-hqmv-qgp3-jx75",
+      "aliases": [
+        "CVE-2026-140007"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Pingvin Share X: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqmv-qgp3-jx75",
+      "package": "pingvin-share-x",
+      "affected": [
+        "2.1.1-roostack.1",
+        "2.2.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00459,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.201012482Z"
+    },
+    {
+      "id": "GHSA-hqmv-qgp3-jx75",
+      "aliases": [
+        "CVE-2026-140007"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Wiki.js: minimatch: Global pattern cache retains large expansions, enabling memory exhaustion (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqmv-qgp3-jx75",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00459,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.201015116Z"
+    },
+    {
+      "id": "GHSA-6jpm-p5cq-9q44",
+      "aliases": [
+        "CVE-2026-140012"
+      ],
+      "source": "OSV, for pkg:npm/terser@5.48.0 in its image",
+      "title": "Ghost: Terser: Input sourcemap sourcesContent leaks, revealing input source code (in terser 5.48.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6jpm-p5cq-9q44",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1"
+      ],
+      "fixed_upstream": "terser 5.51.3",
+      "purl": "pkg:npm/terser@5.48.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00449,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.448713881Z"
+    },
+    {
+      "id": "GHSA-6jpm-p5cq-9q44",
+      "aliases": [
+        "CVE-2026-140012"
+      ],
+      "source": "OSV, for pkg:npm/terser@5.49.0 in its image",
+      "title": "Outline: Terser: Input sourcemap sourcesContent leaks, revealing input source code (in terser 5.49.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6jpm-p5cq-9q44",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "terser 5.51.3",
+      "purl": "pkg:npm/terser@5.49.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00449,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.448721011Z"
+    },
+    {
+      "id": "GHSA-6jpm-p5cq-9q44",
+      "aliases": [
+        "CVE-2026-140012"
+      ],
+      "source": "OSV, for pkg:npm/terser@5.44.1 in its image",
+      "title": "Papra: Terser: Input sourcemap sourcesContent leaks, revealing input source code (in terser 5.44.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-6jpm-p5cq-9q44",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1"
+      ],
+      "fixed_upstream": "terser 5.51.3",
+      "purl": "pkg:npm/terser@5.44.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00449,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.448723325Z"
+    },
+    {
+      "id": "GHSA-6jpm-p5cq-9q44",
+      "aliases": [
+        "CVE-2026-140012"
+      ],
+      "source": "OSV, for pkg:npm/terser@5.44.1 in its image",
+      "title": "Pingvin Share X: Terser: Input sourcemap sourcesContent leaks, revealing input source code (in terser 5.44.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-6jpm-p5cq-9q44",
+      "package": "pingvin-share-x",
+      "affected": [
+        "2.1.1-roostack.1",
+        "2.2.0-roostack.1"
+      ],
+      "fixed_upstream": "terser 5.51.3",
+      "purl": "pkg:npm/terser@5.44.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00449,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.448725488Z"
+    },
+    {
+      "id": "GHSA-8f57-m8wj-x65w",
+      "aliases": [
+        "CVE-2026-123746"
+      ],
+      "source": "OSV, for pkg:composer/symfony/security-http@v8.0.13 in its image",
+      "title": "Koillection: Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers (in security-http v8.0.13)",
+      "link": "https://osv.dev/vulnerability/GHSA-8f57-m8wj-x65w",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1"
+      ],
+      "fixed_upstream": "security-http 8.1.11",
+      "purl": "pkg:composer/symfony/security-http@v8.0.13",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00337,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.625156731Z"
+    },
+    {
+      "id": "GHSA-hqp2-7rr8-hf26",
+      "aliases": [
+        "CVE-2026-122053"
+      ],
+      "source": "OSV, for pkg:composer/symfony/serializer@v8.1.9 in its image",
+      "title": "Koillection: Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects (in serializer v8.1.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqp2-7rr8-hf26",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1"
+      ],
+      "fixed_upstream": "serializer 8.1.11",
+      "purl": "pkg:composer/symfony/serializer@v8.1.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00327,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.293742692Z"
+    },
+    {
+      "id": "GHSA-hqp2-7rr8-hf26",
+      "aliases": [
+        "CVE-2026-122053"
+      ],
+      "source": "OSV, for pkg:composer/symfony/serializer@v8.1.10 in its image",
+      "title": "Lychee: Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects (in serializer v8.1.10)",
+      "link": "https://osv.dev/vulnerability/GHSA-hqp2-7rr8-hf26",
+      "package": "lychee",
+      "affected": [
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1"
+      ],
+      "fixed_upstream": "serializer 8.1.11",
+      "purl": "pkg:composer/symfony/serializer@v8.1.10",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00327,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.29374824Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@9.0.9 in its image",
+      "title": "Actual Budget: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 9.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@9.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808208528Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@9.0.9 in its image",
+      "title": "AFFiNE: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 9.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@9.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808213906Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@10.2.5 in its image",
+      "title": "Audiobookshelf: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 10.2.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@10.2.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808216249Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@10.2.5 in its image",
+      "title": "Docmost: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 10.2.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@10.2.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808219314Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@9.0.9 in its image",
+      "title": "Ghost: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 9.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@9.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808220816Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@10.2.6 in its image",
+      "title": "HedgeDoc: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 10.2.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@10.2.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808233385Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@9.0.9 in its image",
+      "title": "Immich: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 9.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@9.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808239745Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@10.2.5 in its image",
+      "title": "Jotty: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 10.2.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@10.2.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808247526Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.4 in its image",
+      "title": "Kaneo: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 11.0.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808250751Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@9.0.9 in its image",
+      "title": "Linkwarden: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 9.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@9.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808253275Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@9.0.9 in its image",
+      "title": "Outline: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 9.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@9.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808255549Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@9.0.9 in its image",
+      "title": "Papra: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 9.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@9.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808258283Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Pingvin Share X: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "pingvin-share-x",
+      "affected": [
+        "2.1.1-roostack.1",
+        "2.2.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808261848Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@9.0.9 in its image",
+      "title": "Uptime Kuma: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 9.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@9.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808264642Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@10.2.5 in its image",
+      "title": "Wiki.js 2: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 10.2.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@10.2.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808284542Z"
+    },
+    {
+      "id": "GHSA-c859-jr93-m5j4",
+      "aliases": [
+        "CVE-2026-140006"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Wiki.js: minimatch: minimatch.escape() output matches more or less than the literal input (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-c859-jr93-m5j4",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.8",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00287,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.808287887Z"
+    },
+    {
+      "id": "GHSA-w73w-hhm4-q25p",
+      "aliases": [
+        "CVE-2026-140099"
+      ],
+      "source": "OSV, for pkg:npm/node-forge@1.4.0 in its image",
+      "title": "Papra: Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus (in node-forge 1.4.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-w73w-hhm4-q25p",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1"
+      ],
+      "fixed_upstream": "node-forge 1.4.4",
+      "purl": "pkg:npm/node-forge@1.4.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00281,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.38016221Z"
+    },
+    {
+      "id": "GHSA-w73w-hhm4-q25p",
+      "aliases": [
+        "CVE-2026-140099"
+      ],
+      "source": "OSV, for pkg:npm/node-forge@1.4.0 in its image",
+      "title": "Wiki.js 2: Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus (in node-forge 1.4.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-w73w-hhm4-q25p",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "node-forge 1.4.4",
+      "purl": "pkg:npm/node-forge@1.4.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00281,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.380166707Z"
+    },
+    {
+      "id": "GHSA-5jff-8h8q-r5qx",
+      "aliases": [
+        "CVE-2026-123824"
+      ],
+      "source": "OSV, for pkg:composer/symfony/config@v8.1.5 in its image",
+      "title": "Koillection: Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true (in config v8.1.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-5jff-8h8q-r5qx",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1"
+      ],
+      "fixed_upstream": "config 8.1.11",
+      "purl": "pkg:composer/symfony/config@v8.1.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00272,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.224763289Z"
+    },
+    {
+      "id": "GHSA-5w3m-mfwg-9f8r",
+      "aliases": [
+        "CVE-2026-118513"
+      ],
+      "source": "OSV, for pkg:composer/symfony/security-http@v8.0.13 in its image",
+      "title": "Koillection: Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries (in security-http v8.0.13)",
+      "link": "https://osv.dev/vulnerability/GHSA-5w3m-mfwg-9f8r",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1"
+      ],
+      "fixed_upstream": "security-http 8.1.11",
+      "purl": "pkg:composer/symfony/security-http@v8.0.13",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.0027,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.322152502Z"
+    },
+    {
+      "id": "GHSA-wg5q-m2ww-f3c9",
+      "aliases": [
+        "CVE-2026-123339"
+      ],
+      "source": "OSV, for pkg:composer/symfony/http-kernel@v7.4.21 in its image",
+      "title": "BookStack: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request (in http-kernel v7.4.21)",
+      "link": "https://osv.dev/vulnerability/GHSA-wg5q-m2ww-f3c9",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1"
+      ],
+      "fixed_upstream": "http-kernel 8.1.11",
+      "purl": "pkg:composer/symfony/http-kernel@v7.4.21",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00233,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.468963706Z"
+    },
+    {
+      "id": "GHSA-wg5q-m2ww-f3c9",
+      "aliases": [
+        "CVE-2026-123339"
+      ],
+      "source": "OSV, for pkg:composer/symfony/http-kernel@v8.0.13 in its image",
+      "title": "Koillection: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request (in http-kernel v8.0.13)",
+      "link": "https://osv.dev/vulnerability/GHSA-wg5q-m2ww-f3c9",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1"
+      ],
+      "fixed_upstream": "http-kernel 8.1.11",
+      "purl": "pkg:composer/symfony/http-kernel@v8.0.13",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00233,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.468969555Z"
+    },
+    {
+      "id": "GHSA-wg5q-m2ww-f3c9",
+      "aliases": [
+        "CVE-2026-123339"
+      ],
+      "source": "OSV, for pkg:composer/symfony/http-kernel@v8.1.8 in its image",
+      "title": "Lychee: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request (in http-kernel v8.1.8)",
+      "link": "https://osv.dev/vulnerability/GHSA-wg5q-m2ww-f3c9",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1"
+      ],
+      "fixed_upstream": "http-kernel 8.1.11",
+      "purl": "pkg:composer/symfony/http-kernel@v8.1.8",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00233,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.468972499Z"
+    },
+    {
+      "id": "GHSA-wg5q-m2ww-f3c9",
+      "aliases": [
+        "CVE-2026-123339"
+      ],
+      "source": "OSV, for pkg:composer/symfony/http-kernel@v7.4.14 in its image",
+      "title": "ProjectSend: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request (in http-kernel v7.4.14)",
+      "link": "https://osv.dev/vulnerability/GHSA-wg5q-m2ww-f3c9",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "http-kernel 8.1.11",
+      "purl": "pkg:composer/symfony/http-kernel@v7.4.14",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00233,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:21.468977747Z"
+    },
+    {
+      "id": "GHSA-c7hm-wqwp-f9v8",
+      "aliases": [
+        "CVE-2026-123119"
+      ],
+      "source": "OSV, for pkg:composer/symfony/http-client@v8.1.9 in its image",
+      "title": "Koillection: Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342 (in http-client v8.1.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-c7hm-wqwp-f9v8",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1"
+      ],
+      "fixed_upstream": "http-client 8.1.11",
+      "purl": "pkg:composer/symfony/http-client@v8.1.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00228,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.714379998Z"
+    },
+    {
+      "id": "GHSA-4qpf-57w4-m3wc",
+      "aliases": [
+        "CVE-2026-123125"
+      ],
+      "source": "OSV, for pkg:composer/symfony/validator@v8.1.9 in its image",
+      "title": "Koillection: Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass (in validator v8.1.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-4qpf-57w4-m3wc",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1"
+      ],
+      "fixed_upstream": "validator 8.1.11",
+      "purl": "pkg:composer/symfony/validator@v8.1.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00207,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.084321939Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Actual Budget: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800218365Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "AFFiNE: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800224124Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Audiobookshelf: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800226918Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Docmost: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800229882Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Ghost: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800231765Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "HedgeDoc: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800240348Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Immich: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "immich",
+      "affected": [
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800245456Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Jotty: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800249702Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Kaneo: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800251315Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Linkwarden: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "linkwarden",
+      "affected": [
+        "2.17.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800253268Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Outline: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800256072Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Papra: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800257484Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Uptime Kuma: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800259447Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Wiki.js 2: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800264154Z"
+    },
+    {
+      "id": "GHSA-25mm-r35j-6hgm",
+      "aliases": [
+        "CVE-2026-140252"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Wiki.js: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance) (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-25mm-r35j-6hgm",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.0.0",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:19.800266187Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.8.0 in its image",
+      "title": "AFFiNE: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.8.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.8.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.533961873Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.7.3 in its image",
+      "title": "Docmost: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.7.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.7.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.533970366Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.12.0 in its image",
+      "title": "Ghost: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.12.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.12.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.53397332Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.11.0 in its image",
+      "title": "HedgeDoc: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.11.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.11.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.533978558Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.2.5 in its image",
+      "title": "Kan: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.2.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "kan",
+      "affected": [
+        "0.7.0-roostack.1"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.2.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.533984066Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@4.2.5 in its image",
+      "title": "Linkwarden: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 4.2.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@4.2.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.53398649Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.11.1 in its image",
+      "title": "Papra: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.11.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.11.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.533989234Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.8.0 in its image",
+      "title": "Uptime Kuma: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.8.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.8.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.533992359Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.11.2 in its image",
+      "title": "Wiki.js 2: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.11.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.11.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.534001272Z"
+    },
+    {
+      "id": "GHSA-7cfw-w2rf-f3jc",
+      "aliases": [
+        "CVE-2026-141469"
+      ],
+      "source": "OSV, for pkg:npm/fast-xml-parser@5.11.0 in its image",
+      "title": "Wiki.js: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options (in fast-xml-parser 5.11.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-7cfw-w2rf-f3jc",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1"
+      ],
+      "fixed_upstream": "fast-xml-parser 5.12.1",
+      "purl": "pkg:npm/fast-xml-parser@5.11.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-02T00:16:20.534004087Z"
     }
   ]
 }
