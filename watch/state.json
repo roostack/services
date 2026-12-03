@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-02T21:58:51.632021216Z",
+  "last_run": "2026-12-03T21:45:34.463944815Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -918,7 +918,11 @@
     "CVE-2026-13149": "digest",
     "CVE-2026-13346": "digest",
     "CVE-2026-135388": "drafted 2026-0055",
+    "CVE-2026-135389": "drafted 2026-0055",
+    "CVE-2026-135390": "drafted 2026-0056",
+    "CVE-2026-135391": "digest",
     "CVE-2026-135392": "digest",
+    "CVE-2026-135393": "digest",
     "CVE-2026-13676": "digest",
     "CVE-2026-13697": "digest",
     "CVE-2026-137196": "digest",
@@ -950,8 +954,27 @@
     "CVE-2026-140250": "digest",
     "CVE-2026-140251": "digest",
     "CVE-2026-140252": "digest",
+    "CVE-2026-140391": "digest",
     "CVE-2026-141469": "digest",
+    "CVE-2026-141555": "digest",
+    "CVE-2026-141556": "digest",
     "CVE-2026-14257": "digest",
+    "CVE-2026-142611": "digest",
+    "CVE-2026-142612": "digest",
+    "CVE-2026-142623": "digest",
+    "CVE-2026-142624": "digest",
+    "CVE-2026-142625": "digest",
+    "CVE-2026-142626": "digest",
+    "CVE-2026-142634": "digest",
+    "CVE-2026-142635": "digest",
+    "CVE-2026-142636": "digest",
+    "CVE-2026-142638": "digest",
+    "CVE-2026-142641": "digest",
+    "CVE-2026-142642": "digest",
+    "CVE-2026-142643": "digest",
+    "CVE-2026-142644": "digest",
+    "CVE-2026-142645": "digest",
+    "CVE-2026-142647": "digest",
     "CVE-2026-14643": "digest",
     "CVE-2026-15157": "digest",
     "CVE-2026-15603": "digest",
@@ -1623,6 +1646,7 @@
     "GHSA-3gg2-335m-rxc6": "digest",
     "GHSA-3h5v-q93c-6h6q": "digest",
     "GHSA-3h95-x772-4765": "digest",
+    "GHSA-3hm7-69hm-4hf2": "digest",
     "GHSA-3j72-p6qg-6xp7": "digest",
     "GHSA-3jp2-3mrg-2vxc": "digest",
     "GHSA-3jxr-9vmj-r5cp": "digest",
@@ -1741,6 +1765,7 @@
     "GHSA-5528-5vmv-3xc2": "digest",
     "GHSA-5539-6c4x-464h": "digest",
     "GHSA-558c-9hv2-4prj": "digest",
+    "GHSA-559m-v249-7qw2": "digest",
     "GHSA-55q2-fjhq-7xh7": "digest",
     "GHSA-55wc-3pg8-jfw6": "digest",
     "GHSA-567q-5qvw-pf92": "digest",
@@ -1760,6 +1785,7 @@
     "GHSA-5cwg-6vw7-rj6p": "drafted 2026-0050",
     "GHSA-5fg8-2547-mr8q": "digest",
     "GHSA-5gjj-6r7v-ph3x": "digest",
+    "GHSA-5gvf-7wqf-r4cv": "digest",
     "GHSA-5j4v-rwqr-vpq7": "digest",
     "GHSA-5j98-mcp5-4vw2": "digest",
     "GHSA-5jff-8h8q-r5qx": "digest",
@@ -1785,6 +1811,7 @@
     "GHSA-5x38-2vff-x55p": "drafted 2026-0048",
     "GHSA-5x8w-8jj5-q52h": "drafted 2026-0009",
     "GHSA-5x94-69rx-g8h2": "digest",
+    "GHSA-5xc4-gpwg-p8wq": "digest",
     "GHSA-5xm2-6676-qcp9": "digest",
     "GHSA-5xmw-vc9v-4wf2": "digest",
     "GHSA-5xqc-xp78-3gch": "doesn't affect the registry's versions",
@@ -1851,12 +1878,14 @@
     "GHSA-6prh-2h8m-c8cw": "digest",
     "GHSA-6pv5-8rp7-8c75": "doesn't affect the registry's versions",
     "GHSA-6pwm-x34p-fvj2": "digest",
+    "GHSA-6pxv-c29g-cc5h": "digest",
     "GHSA-6q48-6c7w-9gw2": "drafted 2026-0036",
     "GHSA-6q6j-f24j-p477": "doesn't affect the registry's versions",
     "GHSA-6qrw-m8cv-hcxf": "drafted 2026-0044",
     "GHSA-6qxp-vccf-f47h": "digest",
     "GHSA-6r8x-57c9-28j4": "digest",
     "GHSA-6rq9-53c3-f7vj": "digest",
+    "GHSA-6rv8-qj5v-p8ch": "digest",
     "GHSA-6rvg-6v2m-4j46": "digest",
     "GHSA-6rw7-vpxm-498p": "digest",
     "GHSA-6v38-4h7w-rj9h": "drafted 2026-0014",
@@ -1955,6 +1984,7 @@
     "GHSA-8846-p9w9-5frf": "digest",
     "GHSA-8865-m66j-f2g9": "digest",
     "GHSA-88qc-6ch9-mc3j": "digest",
+    "GHSA-8957-8hcp-m77v": "digest",
     "GHSA-8988-9cw3-xx77": "digest",
     "GHSA-898c-q2cr-xwhg": "digest",
     "GHSA-89gr-r52h-f8rx": "digest",
@@ -1973,6 +2003,7 @@
     "GHSA-8g74-7x2p-wc6m": "doesn't affect the registry's versions",
     "GHSA-8g99-g36h-5p2w": "digest",
     "GHSA-8gc5-j5rx-235r": "digest",
+    "GHSA-8h64-cpq2-9h2g": "digest",
     "GHSA-8h8q-6873-q5fj": "digest",
     "GHSA-8hhh-mqpg-jpxc": "doesn't affect the registry's versions",
     "GHSA-8hrf-8g6f-7xwp": "digest",
@@ -2030,6 +2061,7 @@
     "GHSA-994c-84qf-j7q9": "digest",
     "GHSA-994j-5c83-r424": "digest",
     "GHSA-9965-vmph-33xx": "digest",
+    "GHSA-9966-43cq-4mpr": "digest",
     "GHSA-99f4-grh7-6pcq": "digest",
     "GHSA-99wf-32rc-2767": "doesn't affect the registry's versions",
     "GHSA-9c47-m6qq-7p4h": "digest",
@@ -2112,6 +2144,7 @@
     "GHSA-cfqx-5gg4-25m2": "digest",
     "GHSA-cg2g-xh64-v4q7": "digest",
     "GHSA-cg87-wmx4-v546": "digest",
+    "GHSA-cgwv-q695-mj8g": "digest",
     "GHSA-ch38-3q93-fwg8": "digest",
     "GHSA-cj63-jhhr-wcxv": "digest",
     "GHSA-cj8f-5fp3-6m88": "digest",
@@ -2121,13 +2154,16 @@
     "GHSA-cmwh-pvxp-8882": "digest",
     "GHSA-cp8g-96ch-wmqv": "drafted 2026-0001",
     "GHSA-cp9v-662q-vvx9": "digest",
+    "GHSA-cq3g-fj94-c8p3": "digest",
     "GHSA-cq5v-8q36-5273": "digest",
     "GHSA-cq8v-f236-94qc": "digest",
     "GHSA-cqg6-86p6-77jm": "digest",
+    "GHSA-cqhp-ggp7-58qj": "drafted 2026-0056",
     "GHSA-cr6m-qrr6-q3j8": "doesn't affect the registry's versions",
     "GHSA-crh6-fp67-6883": "digest",
     "GHSA-crv5-9vww-q3g8": "digest",
     "GHSA-cv27-6wvh-8x7j": "digest",
+    "GHSA-cvfq-f547-rv2g": "digest",
     "GHSA-cw65-gx24-rc82": "digest",
     "GHSA-cwm9-9q2w-55g8": "digest",
     "GHSA-cwq7-782w-pxcc": "digest",
@@ -2146,11 +2182,13 @@
     "GHSA-f38q-mgvj-vph7": "digest",
     "GHSA-f3gj-65x4-cx2m": "digest",
     "GHSA-f3mh-rxg3-f5g2": "digest",
+    "GHSA-f3ph-5p6j-34xr": "digest",
     "GHSA-f3qw-qg77-hmm4": "doesn't affect the registry's versions",
     "GHSA-f4gw-2p7v-4548": "digest",
     "GHSA-f596-whhp-79r4": "digest",
     "GHSA-f598-mfpv-gmfx": "digest",
     "GHSA-f5pg-7wfw-84q9": "digest",
+    "GHSA-f5v9-r3r2-225c": "digest",
     "GHSA-f5wc-c3c7-36mc": "digest",
     "GHSA-f5x3-32g6-xq36": "digest",
     "GHSA-f65p-4m7j-42xc": "digest",
@@ -2251,6 +2289,7 @@
     "GHSA-gj48-438w-jh9v": "digest",
     "GHSA-gjj9-fvfp-jw63": "digest",
     "GHSA-gm62-xv2j-4w53": "digest",
+    "GHSA-gp4g-w3gv-xx8j": "digest",
     "GHSA-gpj5-g38j-94v9": "digest",
     "GHSA-gpwc-27cw-rh9r": "digest",
     "GHSA-gq53-v8w2-gjhj": "drafted 2026-0057",
@@ -2266,6 +2305,7 @@
     "GHSA-gx5p-jg67-6x7h": "digest",
     "GHSA-gx76-c99x-2c96": "digest",
     "GHSA-gx83-3vf8-gh7j": "digest",
+    "GHSA-gx9x-2w9v-v2xp": "digest",
     "GHSA-gxpj-cx7g-858c": "digest",
     "GHSA-h25m-26qc-wcjf": "digest",
     "GHSA-h2v8-394m-p7vv": "digest",
@@ -2284,6 +2324,7 @@
     "GHSA-h73g-85mv-f42f": "digest",
     "GHSA-h7mg-cq63-vhpq": "digest",
     "GHSA-h7mw-gpvr-xq4m": "digest",
+    "GHSA-h84h-g58v-xg2h": "digest",
     "GHSA-h8r8-wccr-v5f2": "digest",
     "GHSA-h9p4-jmp2-c54v": "digest",
     "GHSA-hcc4-c3v8-rx92": "digest",
@@ -2298,6 +2339,7 @@
     "GHSA-hg6j-4rv6-33pg": "digest",
     "GHSA-hhhv-q57g-882q": "digest",
     "GHSA-hhph-xg49-mvxq": "digest",
+    "GHSA-hhpj-h56m-9f2p": "drafted 2026-0055",
     "GHSA-hhxq-47xx-j5xx": "digest",
     "GHSA-hj66-6f7g-4r5v": "digest",
     "GHSA-hjf4-fphr-2h65": "digest",
@@ -2321,9 +2363,11 @@
     "GHSA-hrr3-gc8f-f4qj": "digest",
     "GHSA-hrxh-6v49-42gf": "digest",
     "GHSA-hv27-723h-qfjq": "digest",
+    "GHSA-hv67-wfqj-w9xv": "digest",
     "GHSA-hvwc-w8fq-64gf": "digest",
     "GHSA-hw4g-2v3f-74x5": "digest",
     "GHSA-hwpq-hmq9-wj77": "digest",
+    "GHSA-hxc4-wvjf-r59p": "digest",
     "GHSA-hxh3-vqpv-xpqv": "digest",
     "GHSA-hxm8-2xgr-2p9m": "digest",
     "GHSA-hxxf-235m-72v3": "digest",
@@ -2370,6 +2414,7 @@
     "GHSA-jmj2-9c5q-vw73": "digest",
     "GHSA-jmr7-xgp7-cmfj": "digest",
     "GHSA-jmr9-qjv8-65gv": "digest",
+    "GHSA-jp25-wc3w-p9xp": "digest",
     "GHSA-jp2q-39xq-3w4g": "digest",
     "GHSA-jp3c-6v3g-mpxv": "digest",
     "GHSA-jp4c-xjxw-mgf9": "digest",
@@ -2399,6 +2444,7 @@
     "GHSA-m2h6-j472-rp4c": "digest",
     "GHSA-m2hx-wjxc-9fp4": "digest",
     "GHSA-m382-6jw4-fmp6": "doesn't affect the registry's versions",
+    "GHSA-m3j8-3976-825c": "digest",
     "GHSA-m462-7rxw-wvpg": "digest",
     "GHSA-m4p7-r5rc-7g4j": "digest",
     "GHSA-m4pr-6v3c-6fgr": "digest",
@@ -2448,6 +2494,7 @@
     "GHSA-mq44-7p77-q5h7": "digest",
     "GHSA-mqqc-3gqh-h2x8": "digest",
     "GHSA-mqqf-5wvp-8fh8": "digest",
+    "GHSA-mr2v-g4gx-px4m": "digest",
     "GHSA-mrfp-p49p-3hf2": "digest",
     "GHSA-mrhx-c7xc-m3w5": "digest",
     "GHSA-mrr8-934j-4g8m": "doesn't affect the registry's versions",
@@ -2470,6 +2517,7 @@
     "GHSA-p58f-9548-mpm2": "digest",
     "GHSA-p632-vh57-j6x4": "digest",
     "GHSA-p6gq-j5cr-w38f": "digest",
+    "GHSA-p6mr-46rr-2q46": "digest",
     "GHSA-p6pp-m3f8-5c89": "digest",
     "GHSA-p6v2-xcpg-h6xw": "digest",
     "GHSA-p6vx-979v-rg4c": "digest",
@@ -2483,6 +2531,7 @@
     "GHSA-p8hx-v2p6-rp84": "digest",
     "GHSA-p8p7-x288-28g6": "digest",
     "GHSA-p8wg-vrv2-v86f": "digest",
+    "GHSA-p925-5546-cm9h": "digest",
     "GHSA-p92q-9vqr-4j8v": "digest",
     "GHSA-p96f-8xj2-g85p": "digest",
     "GHSA-p98j-92pf-mc4p": "digest",
@@ -2565,9 +2614,11 @@
     "GHSA-qg35-44qx-7vrr": "drafted 2026-0042",
     "GHSA-qg66-h68v-5x2h": "doesn't affect the registry's versions",
     "GHSA-qhr7-859c-m2p7": "digest",
+    "GHSA-qm7q-q8h9-jg8q": "digest",
     "GHSA-qm7x-rc44-rrqw": "digest",
     "GHSA-qmgc-5h2g-mvrw": "digest",
     "GHSA-qmx5-4p3x-wvqf": "digest",
+    "GHSA-qpgj-64qg-5m4r": "digest",
     "GHSA-qpr2-cgrp-683r": "drafted 2026-0055",
     "GHSA-qpw4-5x99-6vjp": "digest",
     "GHSA-qpx9-hpmf-5gmw": "digest",
@@ -2575,6 +2626,7 @@
     "GHSA-qq8j-7v2v-3rwp": "digest",
     "GHSA-qq9h-g4jm-xgf3": "digest",
     "GHSA-qr28-fpjm-wq7f": "digest",
+    "GHSA-qr9q-rh4p-x3wh": "digest",
     "GHSA-qrmc-fj45-qfc2": "digest",
     "GHSA-qrrc-h266-v49p": "digest",
     "GHSA-qrxm-fqhp-jwvm": "digest",
@@ -2674,6 +2726,7 @@
     "GHSA-v53p-9fqp-m79j": "digest",
     "GHSA-v56q-mh7h-f735": "digest",
     "GHSA-v576-3wvq-xh3c": "digest",
+    "GHSA-v5ch-g375-82r6": "digest",
     "GHSA-v673-332q-cq35": "digest",
     "GHSA-v6h2-p8h4-qcjw": "digest",
     "GHSA-v6pj-gxxw-phfw": "digest",
@@ -2700,8 +2753,10 @@
     "GHSA-vf2m-468p-8v99": "digest",
     "GHSA-vffw-93wf-4j4q": "digest",
     "GHSA-vfgh-jcmw-g37q": "digest",
+    "GHSA-vfhw-gfwp-vxfj": "digest",
     "GHSA-vfrg-4mv4-26c3": "digest",
     "GHSA-vfv6-92ff-j949": "digest",
+    "GHSA-vfxr-r8f8-gfmp": "digest",
     "GHSA-vghf-hv5q-vc2g": "digest",
     "GHSA-vgwf-h737-ff37": "digest",
     "GHSA-vh3j-4gg7-7vjw": "digest",
@@ -2795,6 +2850,7 @@
     "GHSA-wrvr-8mpx-r7pp": "digest",
     "GHSA-wv8q-qhhj-9h54": "digest",
     "GHSA-wwfq-95jq-3m3c": "digest",
+    "GHSA-wwq3-m3j5-wv66": "digest",
     "GHSA-wx44-9m3m-rjqx": "digest",
     "GHSA-wxcq-p34j-7cjj": "digest",
     "GHSA-wxw3-q3m9-c3jr": "digest",
@@ -3876,6 +3932,32 @@
     "UBUNTU-CVE-2026-13858": "digest",
     "UBUNTU-CVE-2026-139880": "digest",
     "UBUNTU-CVE-2026-140038": "digest",
+    "UBUNTU-CVE-2026-140351": "digest",
+    "UBUNTU-CVE-2026-140352": "digest",
+    "UBUNTU-CVE-2026-140353": "digest",
+    "UBUNTU-CVE-2026-140354": "digest",
+    "UBUNTU-CVE-2026-140355": "digest",
+    "UBUNTU-CVE-2026-140356": "digest",
+    "UBUNTU-CVE-2026-140357": "digest",
+    "UBUNTU-CVE-2026-140359": "digest",
+    "UBUNTU-CVE-2026-140360": "digest",
+    "UBUNTU-CVE-2026-140361": "digest",
+    "UBUNTU-CVE-2026-140362": "digest",
+    "UBUNTU-CVE-2026-140363": "digest",
+    "UBUNTU-CVE-2026-140364": "digest",
+    "UBUNTU-CVE-2026-140366": "digest",
+    "UBUNTU-CVE-2026-140367": "digest",
+    "UBUNTU-CVE-2026-140368": "digest",
+    "UBUNTU-CVE-2026-140369": "digest",
+    "UBUNTU-CVE-2026-140370": "digest",
+    "UBUNTU-CVE-2026-140371": "digest",
+    "UBUNTU-CVE-2026-140372": "digest",
+    "UBUNTU-CVE-2026-140373": "digest",
+    "UBUNTU-CVE-2026-140374": "digest",
+    "UBUNTU-CVE-2026-140375": "digest",
+    "UBUNTU-CVE-2026-140376": "digest",
+    "UBUNTU-CVE-2026-140377": "digest",
+    "UBUNTU-CVE-2026-140378": "digest",
     "UBUNTU-CVE-2026-15003": "digest",
     "UBUNTU-CVE-2026-15310": "digest",
     "UBUNTU-CVE-2026-15806": "digest",
@@ -4253,6 +4335,9 @@
     "USN-9293-1": "digest",
     "USN-9303-1": "digest",
     "USN-9314-1": "digest",
+    "USN-9444-1": "digest",
+    "USN-9466-1": "digest",
+    "USN-9469-1": "digest",
     "X41-2026-002": "digest",
     "crowdsecurity/vpatch-CVE-2026-114509": "digest"
   },
@@ -6049,6 +6134,7 @@
     "CVE-2026-86950",
     "CVE-2026-87491",
     "CVE-2026-87886",
+    "CVE-2026-87887",
     "CVE-2026-87902",
     "CVE-2026-88771",
     "CVE-2026-88772",
@@ -19794,6 +19880,3096 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-02T21:59:56.199162592Z"
+    },
+    {
+      "id": "GHSA-8h64-cpq2-9h2g",
+      "aliases": [
+        "CVE-2026-142612"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Denial of service via crafted JSON request body (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-8h64-cpq2-9h2g",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.74.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00643,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.674073798Z"
+    },
+    {
+      "id": "GHSA-8h64-cpq2-9h2g",
+      "aliases": [
+        "CVE-2026-142612"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.37.0 in its image",
+      "title": "Lychee: Laravel: Denial of service via crafted JSON request body (in framework v13.37.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-8h64-cpq2-9h2g",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.74.0",
+      "purl": "pkg:composer/laravel/framework@v13.37.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00643,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.674077725Z"
+    },
+    {
+      "id": "GHSA-8h64-cpq2-9h2g",
+      "aliases": [
+        "CVE-2026-142612"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Denial of service via crafted JSON request body (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-8h64-cpq2-9h2g",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.74.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00643,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.674079879Z"
+    },
+    {
+      "id": "GHSA-qpgj-64qg-5m4r",
+      "aliases": [
+        "CVE-2026-135393"
+      ],
+      "source": "OSV, for pkg:golang/github.com/pion/dtls/v3@v3.0.10 in its image",
+      "title": "Frigate: Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes (in v3 v3.0.10)",
+      "link": "https://osv.dev/vulnerability/GHSA-qpgj-64qg-5m4r",
+      "package": "frigate",
+      "affected": [
+        "0.18.2-roostack.1",
+        "0.18.3-roostack.1"
+      ],
+      "fixed_upstream": "v3 4.0.0-rc.6",
+      "purl": "pkg:golang/github.com/pion/dtls/v3@v3.0.10",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00595,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.362083286Z"
+    },
+    {
+      "id": "GHSA-h84h-g58v-xg2h",
+      "aliases": [
+        "CVE-2026-142644"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-h84h-g58v-xg2h",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0059,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.455020687Z"
+    },
+    {
+      "id": "GHSA-h84h-g58v-xg2h",
+      "aliases": [
+        "CVE-2026-142644"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-h84h-g58v-xg2h",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0059,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.455024825Z"
+    },
+    {
+      "id": "GHSA-h84h-g58v-xg2h",
+      "aliases": [
+        "CVE-2026-142644"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-h84h-g58v-xg2h",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0059,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.45502791Z"
+    },
+    {
+      "id": "GHSA-cvfq-f547-rv2g",
+      "aliases": [
+        "CVE-2026-142625"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Denial of service in email validation via oversized Unicode domains (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-cvfq-f547-rv2g",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 13.43.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00538,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.237371732Z"
+    },
+    {
+      "id": "GHSA-cvfq-f547-rv2g",
+      "aliases": [
+        "CVE-2026-142625"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Denial of service in email validation via oversized Unicode domains (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-cvfq-f547-rv2g",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 13.43.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00538,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.237376621Z"
+    },
+    {
+      "id": "GHSA-cvfq-f547-rv2g",
+      "aliases": [
+        "CVE-2026-142625"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Denial of service in email validation via oversized Unicode domains (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-cvfq-f547-rv2g",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 13.43.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00538,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.237379928Z"
+    },
+    {
+      "id": "GHSA-cgwv-q695-mj8g",
+      "aliases": [
+        "CVE-2026-142623"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-cgwv-q695-mj8g",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 13.43.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.905316657Z"
+    },
+    {
+      "id": "GHSA-cgwv-q695-mj8g",
+      "aliases": [
+        "CVE-2026-142623"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-cgwv-q695-mj8g",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 13.43.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.905321476Z"
+    },
+    {
+      "id": "GHSA-cgwv-q695-mj8g",
+      "aliases": [
+        "CVE-2026-142623"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-cgwv-q695-mj8g",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 13.43.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.90532875Z"
+    },
+    {
+      "id": "GHSA-jp25-wc3w-p9xp",
+      "aliases": [
+        "CVE-2026-135391"
+      ],
+      "source": "OSV, for pkg:golang/github.com/pion/dtls/v3@v3.0.10 in its image",
+      "title": "Frigate: Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes (in v3 v3.0.10)",
+      "link": "https://osv.dev/vulnerability/GHSA-jp25-wc3w-p9xp",
+      "package": "frigate",
+      "affected": [
+        "0.18.2-roostack.1",
+        "0.18.3-roostack.1"
+      ],
+      "fixed_upstream": "v3 4.0.0-rc.6",
+      "purl": "pkg:golang/github.com/pion/dtls/v3@v3.0.10",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0051,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.161910473Z"
+    },
+    {
+      "id": "GHSA-qm7q-q8h9-jg8q",
+      "aliases": [
+        "CVE-2026-140391"
+      ],
+      "source": "OSV, for pkg:npm/dompurify@3.4.17 in its image",
+      "title": "Docmost: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested \u003cform\u003e and orphaned end tags) (in dompurify 3.4.17)",
+      "link": "https://osv.dev/vulnerability/GHSA-qm7q-q8h9-jg8q",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1"
+      ],
+      "fixed_upstream": "dompurify 3.4.18",
+      "purl": "pkg:npm/dompurify@3.4.17",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00505,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.267686402Z"
+    },
+    {
+      "id": "GHSA-qm7q-q8h9-jg8q",
+      "aliases": [
+        "CVE-2026-140391"
+      ],
+      "source": "OSV, for pkg:npm/dompurify@3.4.17 in its image",
+      "title": "Ghost: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested \u003cform\u003e and orphaned end tags) (in dompurify 3.4.17)",
+      "link": "https://osv.dev/vulnerability/GHSA-qm7q-q8h9-jg8q",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3"
+      ],
+      "fixed_upstream": "dompurify 3.4.18",
+      "purl": "pkg:npm/dompurify@3.4.17",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00505,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.267691321Z"
+    },
+    {
+      "id": "GHSA-qm7q-q8h9-jg8q",
+      "aliases": [
+        "CVE-2026-140391"
+      ],
+      "source": "OSV, for pkg:npm/dompurify@3.4.17 in its image",
+      "title": "HedgeDoc: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested \u003cform\u003e and orphaned end tags) (in dompurify 3.4.17)",
+      "link": "https://osv.dev/vulnerability/GHSA-qm7q-q8h9-jg8q",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1"
+      ],
+      "fixed_upstream": "dompurify 3.4.18",
+      "purl": "pkg:npm/dompurify@3.4.17",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00505,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.267695429Z"
+    },
+    {
+      "id": "GHSA-qm7q-q8h9-jg8q",
+      "aliases": [
+        "CVE-2026-140391"
+      ],
+      "source": "OSV, for pkg:npm/dompurify@3.4.14 in its image",
+      "title": "Linkwarden: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested \u003cform\u003e and orphaned end tags) (in dompurify 3.4.14)",
+      "link": "https://osv.dev/vulnerability/GHSA-qm7q-q8h9-jg8q",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1"
+      ],
+      "fixed_upstream": "dompurify 3.4.18",
+      "purl": "pkg:npm/dompurify@3.4.14",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00505,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.267698064Z"
+    },
+    {
+      "id": "GHSA-qm7q-q8h9-jg8q",
+      "aliases": [
+        "CVE-2026-140391"
+      ],
+      "source": "OSV, for pkg:npm/dompurify@3.3.1 in its image",
+      "title": "Wiki.js 2: DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested \u003cform\u003e and orphaned end tags) (in dompurify 3.3.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-qm7q-q8h9-jg8q",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "dompurify 3.4.18",
+      "purl": "pkg:npm/dompurify@3.3.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00505,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.267700439Z"
+    },
+    {
+      "id": "GHSA-vfhw-gfwp-vxfj",
+      "aliases": [
+        "CVE-2026-141555"
+      ],
+      "source": "OSV, for pkg:pypi/lxml-html-clean@0.4.6 in its image",
+      "title": "Mealie: lxml_html_clean: Cleaner(comments=False) keeps a comment that closes \u003cnoscript\u003e in the browser, which allows XSS (in lxml-html-clean 0.4.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-vfhw-gfwp-vxfj",
+      "package": "mealie",
+      "affected": [
+        "3.29.0-roostack.3",
+        "3.29.0-roostack.4",
+        "3.30.0-roostack.1",
+        "3.31.0-roostack.1",
+        "3.31.0-roostack.2",
+        "3.32.0-roostack.1"
+      ],
+      "fixed_upstream": "lxml-html-clean 0.4.7",
+      "purl": "pkg:pypi/lxml-html-clean@0.4.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00485,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.878907004Z"
+    },
+    {
+      "id": "GHSA-6pxv-c29g-cc5h",
+      "aliases": [
+        "CVE-2026-142634"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6pxv-c29g-cc5h",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00458,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.479231501Z"
+    },
+    {
+      "id": "GHSA-6pxv-c29g-cc5h",
+      "aliases": [
+        "CVE-2026-142634"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6pxv-c29g-cc5h",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00458,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.479236611Z"
+    },
+    {
+      "id": "GHSA-6pxv-c29g-cc5h",
+      "aliases": [
+        "CVE-2026-142634"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-6pxv-c29g-cc5h",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00458,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.479239537Z"
+    },
+    {
+      "id": "GHSA-wwq3-m3j5-wv66",
+      "aliases": [
+        "CVE-2026-142643"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-wwq3-m3j5-wv66",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0044,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:42.079959686Z"
+    },
+    {
+      "id": "GHSA-wwq3-m3j5-wv66",
+      "aliases": [
+        "CVE-2026-142643"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-wwq3-m3j5-wv66",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0044,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:42.079968363Z"
+    },
+    {
+      "id": "GHSA-wwq3-m3j5-wv66",
+      "aliases": [
+        "CVE-2026-142643"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-wwq3-m3j5-wv66",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0044,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:42.079973813Z"
+    },
+    {
+      "id": "GHSA-hxc4-wvjf-r59p",
+      "aliases": [
+        "CVE-2026-142641"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: File validation bypass via empty input field colliding with an upload in Request::all() (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-hxc4-wvjf-r59p",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00427,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.060130716Z"
+    },
+    {
+      "id": "GHSA-hxc4-wvjf-r59p",
+      "aliases": [
+        "CVE-2026-142641"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: File validation bypass via empty input field colliding with an upload in Request::all() (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-hxc4-wvjf-r59p",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00427,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.060135926Z"
+    },
+    {
+      "id": "GHSA-hxc4-wvjf-r59p",
+      "aliases": [
+        "CVE-2026-142641"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: File validation bypass via empty input field colliding with an upload in Request::all() (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-hxc4-wvjf-r59p",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00427,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.060140735Z"
+    },
+    {
+      "id": "GHSA-cq3g-fj94-c8p3",
+      "aliases": [
+        "CVE-2026-142611"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Empty array key validation bypass (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-cq3g-fj94-c8p3",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00426,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.004107399Z"
+    },
+    {
+      "id": "GHSA-cq3g-fj94-c8p3",
+      "aliases": [
+        "CVE-2026-142611"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Empty array key validation bypass (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-cq3g-fj94-c8p3",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00426,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.004112499Z"
+    },
+    {
+      "id": "GHSA-cq3g-fj94-c8p3",
+      "aliases": [
+        "CVE-2026-142611"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Empty array key validation bypass (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-cq3g-fj94-c8p3",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00426,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.004115154Z"
+    },
+    {
+      "id": "GHSA-vfxr-r8f8-gfmp",
+      "aliases": [
+        "CVE-2026-142636"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-vfxr-r8f8-gfmp",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00424,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.9836475Z"
+    },
+    {
+      "id": "GHSA-vfxr-r8f8-gfmp",
+      "aliases": [
+        "CVE-2026-142636"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-vfxr-r8f8-gfmp",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00424,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.98365258Z"
+    },
+    {
+      "id": "GHSA-f3ph-5p6j-34xr",
+      "aliases": [
+        "CVE-2026-142624"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Nested sometimes validation rules skipped when value is __missing__ (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3ph-5p6j-34xr",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.72.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00396,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.346407918Z"
+    },
+    {
+      "id": "GHSA-f3ph-5p6j-34xr",
+      "aliases": [
+        "CVE-2026-142624"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Nested sometimes validation rules skipped when value is __missing__ (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3ph-5p6j-34xr",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.72.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00396,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.346412787Z"
+    },
+    {
+      "id": "GHSA-f3ph-5p6j-34xr",
+      "aliases": [
+        "CVE-2026-142624"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Nested sometimes validation rules skipped when value is __missing__ (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3ph-5p6j-34xr",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.72.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00396,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.346415913Z"
+    },
+    {
+      "id": "GHSA-5gvf-7wqf-r4cv",
+      "aliases": [
+        "CVE-2026-141556"
+      ],
+      "source": "OSV, for pkg:pypi/lxml-html-clean@0.4.6 in its image",
+      "title": "Mealie: lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values (in lxml-html-clean 0.4.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-5gvf-7wqf-r4cv",
+      "package": "mealie",
+      "affected": [
+        "3.29.0-roostack.3",
+        "3.29.0-roostack.4",
+        "3.30.0-roostack.1",
+        "3.31.0-roostack.1",
+        "3.31.0-roostack.2",
+        "3.32.0-roostack.1"
+      ],
+      "fixed_upstream": "lxml-html-clean 0.4.7",
+      "purl": "pkg:pypi/lxml-html-clean@0.4.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00389,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.268789438Z"
+    },
+    {
+      "id": "GHSA-6rv8-qj5v-p8ch",
+      "aliases": [
+        "CVE-2026-142647"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6rv8-qj5v-p8ch",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 13.41.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00384,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.573391944Z"
+    },
+    {
+      "id": "GHSA-6rv8-qj5v-p8ch",
+      "aliases": [
+        "CVE-2026-142647"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6rv8-qj5v-p8ch",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 13.41.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00384,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.573395932Z"
+    },
+    {
+      "id": "GHSA-6rv8-qj5v-p8ch",
+      "aliases": [
+        "CVE-2026-142647"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-6rv8-qj5v-p8ch",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 13.41.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00384,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.573398767Z"
+    },
+    {
+      "id": "GHSA-v5ch-g375-82r6",
+      "aliases": [
+        "CVE-2026-142645"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Temporary signed URL expiration bypass (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-v5ch-g375-82r6",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 13.41.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00384,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.460955191Z"
+    },
+    {
+      "id": "GHSA-v5ch-g375-82r6",
+      "aliases": [
+        "CVE-2026-142645"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Temporary signed URL expiration bypass (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-v5ch-g375-82r6",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 13.41.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00384,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.460959409Z"
+    },
+    {
+      "id": "GHSA-v5ch-g375-82r6",
+      "aliases": [
+        "CVE-2026-142645"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Temporary signed URL expiration bypass (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-v5ch-g375-82r6",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 13.41.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00384,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:41.460962495Z"
+    },
+    {
+      "id": "GHSA-5xc4-gpwg-p8wq",
+      "aliases": [
+        "CVE-2026-142626"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Markdown secured encoding bypassed when Blade views are cached (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-5xc4-gpwg-p8wq",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00354,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.371970519Z"
+    },
+    {
+      "id": "GHSA-5xc4-gpwg-p8wq",
+      "aliases": [
+        "CVE-2026-142626"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Markdown secured encoding bypassed when Blade views are cached (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-5xc4-gpwg-p8wq",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00354,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.371978545Z"
+    },
+    {
+      "id": "GHSA-5xc4-gpwg-p8wq",
+      "aliases": [
+        "CVE-2026-142626"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Markdown secured encoding bypassed when Blade views are cached (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-5xc4-gpwg-p8wq",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00354,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.371981881Z"
+    },
+    {
+      "id": "GHSA-hv67-wfqj-w9xv",
+      "aliases": [
+        "CVE-2026-142642"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: XSS via unescaped Stringable values in Blade component attribute bag (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-hv67-wfqj-w9xv",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00299,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.716958547Z"
+    },
+    {
+      "id": "GHSA-hv67-wfqj-w9xv",
+      "aliases": [
+        "CVE-2026-142642"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: XSS via unescaped Stringable values in Blade component attribute bag (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-hv67-wfqj-w9xv",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00299,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.716970189Z"
+    },
+    {
+      "id": "GHSA-hv67-wfqj-w9xv",
+      "aliases": [
+        "CVE-2026-142642"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: XSS via unescaped Stringable values in Blade component attribute bag (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-hv67-wfqj-w9xv",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00299,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:40.716973375Z"
+    },
+    {
+      "id": "GHSA-9966-43cq-4mpr",
+      "aliases": [
+        "CVE-2026-142638"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-9966-43cq-4mpr",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00292,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.792862893Z"
+    },
+    {
+      "id": "GHSA-9966-43cq-4mpr",
+      "aliases": [
+        "CVE-2026-142638"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-9966-43cq-4mpr",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00292,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.792868203Z"
+    },
+    {
+      "id": "GHSA-9966-43cq-4mpr",
+      "aliases": [
+        "CVE-2026-142638"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-9966-43cq-4mpr",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00292,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.792872581Z"
+    },
+    {
+      "id": "GHSA-559m-v249-7qw2",
+      "aliases": [
+        "CVE-2026-142635"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.71.0 in its image",
+      "title": "BookStack: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection (in framework v12.71.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-559m-v249-7qw2",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.71.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00206,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.161681406Z"
+    },
+    {
+      "id": "GHSA-559m-v249-7qw2",
+      "aliases": [
+        "CVE-2026-142635"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v13.39.0 in its image",
+      "title": "Lychee: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection (in framework v13.39.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-559m-v249-7qw2",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v13.39.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00206,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.161686636Z"
+    },
+    {
+      "id": "GHSA-559m-v249-7qw2",
+      "aliases": [
+        "CVE-2026-142635"
+      ],
+      "source": "OSV, for pkg:composer/laravel/framework@v12.69.3 in its image",
+      "title": "ProjectSend: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection (in framework v12.69.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-559m-v249-7qw2",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "framework 12.73.0",
+      "purl": "pkg:composer/laravel/framework@v12.69.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00206,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:39.161690052Z"
+    },
+    {
+      "id": "GHSA-f5v9-r3r2-225c",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: Plugin KVStore size validation does not include key size",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-f5v9-r3r2-225c",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.60.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 2.3
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 2.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590623616Z"
+    },
+    {
+      "id": "GHSA-p6mr-46rr-2q46",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: Subsonic getAvatar exposed other users' Gravatar email hashes and confirmed usernames",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-p6mr-46rr-2q46",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.38.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590639546Z"
+    },
+    {
+      "id": "GHSA-mr2v-g4gx-px4m",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: Jukebox loaded tracks without the per-user library filter, exposing track metadata from other libraries",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-mr2v-g4gx-px4m",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.58.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 3.1
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 3.1).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590659794Z"
+    },
+    {
+      "id": "GHSA-gp4g-w3gv-xx8j",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: Jellyfin API /socket has no WebSocket message size limit, so a signed-in user can exhaust server memory",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-gp4g-w3gv-xx8j",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.64.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 6.5
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.5).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590675894Z"
+    },
+    {
+      "id": "GHSA-m3j8-3976-825c",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Authenticated M3U playlist import can exhaust memory and terminate Navidrome",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-m3j8-3976-825c",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.50.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 6.5
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.5).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590681695Z"
+    },
+    {
+      "id": "GHSA-p925-5546-cm9h",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: Stored XSS through non-image artwork files in the music library",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-p925-5546-cm9h",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 6.8
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.8).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590690191Z"
+    },
+    {
+      "id": "GHSA-gx9x-2w9v-v2xp",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: SQL injection through an admin-created user ID",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-gx9x-2w9v-v2xp",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.5.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 6.5
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.5).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590698196Z"
+    },
+    {
+      "id": "GHSA-8957-8hcp-m77v",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: Non-admin users can overwrite or delete admin-managed radio cover images (authorization checked after the file operation)",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-8957-8hcp-m77v",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.61.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.59070549Z"
+    },
+    {
+      "id": "GHSA-qr9q-rh4p-x3wh",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: Path traversal in the radio image field lets an admin read and delete arbitrary files",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-qr9q-rh4p-x3wh",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.61.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 6.7
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.7).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590711431Z"
+    },
+    {
+      "id": "GHSA-3hm7-69hm-4hf2",
+      "source": "GitHub's advisories for navidrome/navidrome",
+      "title": "Navidrome: Reverse-proxy authentication (ExtAuth) is accepted on cross-site requests, so a web page can act as the signed-in user",
+      "link": "https://github.com/navidrome/navidrome/security/advisories/GHSA-3hm7-69hm-4hf2",
+      "package": "navidrome",
+      "affected": [
+        "0.64.2-roostack.1",
+        "0.64.2-roostack.2",
+        "0.64.2-roostack.3"
+      ],
+      "fixed": "0.65.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.65.0",
+      "ranges": [
+        "\u003e= 0.44.0, \u003c= 0.64.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 6.8
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.8).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:45:49.590733803Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140351",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140351 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140351",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:46.721698694Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140352",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140352 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140352",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:46.839399317Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140353",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140353 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140353",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:46.944416169Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140354",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140354 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140354",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:47.073682343Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140355",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140355 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140355",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:47.185110312Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140356",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140356 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140356",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:47.291122568Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140357",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140357 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140357",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:47.543768572Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140359",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140359 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140359",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:47.699381345Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140360",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140360 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140360",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:48.189624043Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140361",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140361 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140361",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:48.296622104Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140362",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140362 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140362",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:48.405019757Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140363",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140363 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140363",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:48.560123181Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140364",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140364 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140364",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:48.662227843Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140366",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140366 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140366",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:48.980130333Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140367",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140367 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140367",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:49.089188935Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140368",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140368 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140368",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:49.198493278Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140369",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140369 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140369",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:49.298369172Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140370",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140370 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140370",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:49.401327807Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140371",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140371 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140371",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:49.521966176Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140372",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140372 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140372",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:49.625775826Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140373",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140373 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140373",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:49.729422746Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140374",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140374 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140374",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:49.853440925Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140375",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140375 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140375",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.000905106Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140376",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140376 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140376",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.120133601Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140377",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140377 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140377",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.226173603Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140378",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140378 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140378",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.338527274Z"
+    },
+    {
+      "id": "USN-9444-1",
+      "source": "OSV, for pkg:deb/ubuntu/util-linux@2.41.3-3ubuntu2.2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: util-linux vulnerabilities (in util-linux 2.41.3-3ubuntu2.2)",
+      "link": "https://osv.dev/vulnerability/USN-9444-1",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "fixed_upstream": "util-linux 2.41.3-3ubuntu2.4",
+      "purl": "pkg:deb/ubuntu/util-linux@2.41.3-3ubuntu2.2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-03T21:46:50.438980255Z"
+    },
+    {
+      "id": "USN-9444-1",
+      "source": "OSV, for pkg:deb/ubuntu/util-linux@2.39.3-9ubuntu6.6?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: util-linux vulnerabilities (in util-linux 2.39.3-9ubuntu6.6)",
+      "link": "https://osv.dev/vulnerability/USN-9444-1",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "fixed_upstream": "util-linux 2.41.3-3ubuntu2.4",
+      "purl": "pkg:deb/ubuntu/util-linux@2.39.3-9ubuntu6.6?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-03T21:46:50.438986507Z"
+    },
+    {
+      "id": "USN-9444-1",
+      "source": "OSV, for pkg:deb/ubuntu/util-linux@2.39.3-9ubuntu6.6?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: util-linux vulnerabilities (in util-linux 2.39.3-9ubuntu6.6)",
+      "link": "https://osv.dev/vulnerability/USN-9444-1",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2"
+      ],
+      "fixed_upstream": "util-linux 2.41.3-3ubuntu2.4",
+      "purl": "pkg:deb/ubuntu/util-linux@2.39.3-9ubuntu6.6?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-03T21:46:50.438989542Z"
+    },
+    {
+      "id": "USN-9444-1",
+      "source": "OSV, for pkg:deb/ubuntu/util-linux@2.39.3-9ubuntu6.6?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: util-linux vulnerabilities (in util-linux 2.39.3-9ubuntu6.6)",
+      "link": "https://osv.dev/vulnerability/USN-9444-1",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "fixed_upstream": "util-linux 2.41.3-3ubuntu2.4",
+      "purl": "pkg:deb/ubuntu/util-linux@2.39.3-9ubuntu6.6?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-03T21:46:50.43899366Z"
+    },
+    {
+      "id": "USN-9466-1",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: openssl vulnerabilities (in openssl 3.5.5-1ubuntu3.7)",
+      "link": "https://osv.dev/vulnerability/USN-9466-1",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "fixed_upstream": "openssl 3.5.5-1ubuntu3.8",
+      "purl": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.553512697Z"
+    },
+    {
+      "id": "USN-9466-1",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: openssl vulnerabilities (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/USN-9466-1",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "fixed_upstream": "openssl 3.5.5-1ubuntu3.8",
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.553517466Z"
+    },
+    {
+      "id": "USN-9466-1",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: openssl vulnerabilities (in openssl 3.0.13-0ubuntu3.16)",
+      "link": "https://osv.dev/vulnerability/USN-9466-1",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2"
+      ],
+      "fixed_upstream": "openssl 3.5.5-1ubuntu3.8",
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.553522606Z"
+    },
+    {
+      "id": "USN-9466-1",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.12?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: openssl vulnerabilities (in openssl 3.0.13-0ubuntu3.12)",
+      "link": "https://osv.dev/vulnerability/USN-9466-1",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "fixed_upstream": "openssl 3.5.5-1ubuntu3.8",
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.12?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.553530932Z"
+    },
+    {
+      "id": "USN-9469-1",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: imagemagick vulnerabilities (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/USN-9469-1",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "fixed_upstream": "imagemagick 8:7.1.2.18+dfsg1-1ubuntu0.1~esm6",
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-03T21:46:50.672336893Z"
     }
   ]
 }
