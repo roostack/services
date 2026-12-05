@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-05T02:37:55.16573279Z",
+  "last_run": "2026-12-05T11:07:57.834294578Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -3949,6 +3949,7 @@
     "UBUNTU-CVE-2026-140355": "digest",
     "UBUNTU-CVE-2026-140356": "digest",
     "UBUNTU-CVE-2026-140357": "digest",
+    "UBUNTU-CVE-2026-140358": "digest",
     "UBUNTU-CVE-2026-140359": "digest",
     "UBUNTU-CVE-2026-140360": "digest",
     "UBUNTU-CVE-2026-140361": "digest",
@@ -4348,6 +4349,7 @@
     "USN-9444-1": "digest",
     "USN-9466-1": "digest",
     "USN-9469-1": "digest",
+    "USN-9471-1": "digest",
     "X41-2026-002": "digest",
     "crowdsecurity/vpatch-CVE-2026-114509": "digest"
   },
@@ -23412,6 +23414,61 @@
       "why": "the source rates it medium (CVSS 4.2).",
       "weak": "it isn't critical, and nothing says it's being used in attacks",
       "found": "2026-12-05T02:38:15.852195151Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-140358",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-140358 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-140358",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-05T11:09:01.662545379Z"
+    },
+    {
+      "id": "USN-9471-1",
+      "source": "OSV, for pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: perl vulnerabilities (in perl 5.40.1-7ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/USN-9471-1",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "fixed_upstream": "perl 5.40.1-7ubuntu0.5",
+      "purl": "pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-05T11:09:01.752089203Z"
     }
   ]
 }
