@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-08T08:32:03.882602552Z",
+  "last_run": "2026-12-08T20:48:45.450576408Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -2556,6 +2556,7 @@
     "GHSA-mf6p-vqpw-3r7x": "digest",
     "GHSA-mf9v-mfxr-j63j": "digest",
     "GHSA-mf9w-mj56-hr94": "digest",
+    "GHSA-mfpr-ww27-42p4": "drafted 2026-0055",
     "GHSA-mfr8-8qww-v76h": "digest",
     "GHSA-mfx4-hv73-q22v": "digest",
     "GHSA-mg66-mrh9-m8jx": "digest",
@@ -4055,6 +4056,12 @@
     "UBUNTU-CVE-2026-140376": "digest",
     "UBUNTU-CVE-2026-140377": "digest",
     "UBUNTU-CVE-2026-140378": "digest",
+    "UBUNTU-CVE-2026-144455": "digest",
+    "UBUNTU-CVE-2026-144456": "digest",
+    "UBUNTU-CVE-2026-145314": "digest",
+    "UBUNTU-CVE-2026-145576": "digest",
+    "UBUNTU-CVE-2026-145577": "digest",
+    "UBUNTU-CVE-2026-145754": "digest",
     "UBUNTU-CVE-2026-15003": "digest",
     "UBUNTU-CVE-2026-15310": "digest",
     "UBUNTU-CVE-2026-15806": "digest",
@@ -4436,6 +4443,8 @@
     "USN-9466-1": "digest",
     "USN-9469-1": "digest",
     "USN-9471-1": "digest",
+    "USN-9585-1": "digest",
+    "USN-9627-1": "digest",
     "X41-2026-002": "digest",
     "crowdsecurity/vpatch-CVE-2026-114509": "digest"
   },
@@ -7571,6 +7580,229 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-08T08:33:01.375338402Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-144455",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-144455 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-144455",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-08T20:49:45.550739337Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-144456",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-144456 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-144456",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-08T20:49:45.668402361Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-145314",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-145314 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-145314",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-08T20:49:45.744457471Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-145576",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-145576 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-145576",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-08T20:49:45.832099701Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-145577",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-145577 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-145577",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-08T20:49:45.971150093Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-145754",
+      "source": "OSV, for pkg:deb/ubuntu/less@590-2ubuntu2.1?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-145754 (in less 590-2ubuntu2.1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-145754",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2"
+      ],
+      "purl": "pkg:deb/ubuntu/less@590-2ubuntu2.1?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-08T20:49:46.14710961Z"
+    },
+    {
+      "id": "USN-9585-1",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: imagemagick vulnerabilities (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/USN-9585-1",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "fixed_upstream": "imagemagick 8:7.1.2.18+dfsg1-1ubuntu0.1~esm7",
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-08T20:49:46.295100699Z"
+    },
+    {
+      "id": "USN-9627-1",
+      "source": "OSV, for pkg:deb/Ubuntu/libzstd@1.5.5%2Bdfsg2-2build1.1?distro=Ubuntu in its image",
+      "title": "Stirling-PDF: libzstd vulnerability (in libzstd 1.5.5%2Bdfsg2-2build1.1)",
+      "link": "https://osv.dev/vulnerability/USN-9627-1",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "fixed_upstream": "libzstd 1.5.7+dfsg-3ubuntu0.1",
+      "purl": "pkg:deb/Ubuntu/libzstd@1.5.5%2Bdfsg2-2build1.1?distro=Ubuntu",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-08T20:49:46.375133785Z"
     }
   ]
 }
