@@ -3,10 +3,13 @@
 #
 # The image's entrypoint runs as the container's root (Roostack's own user
 # on the host): it migrates the database, makes the API's signing keys,
-# gives /uploads to its own user (1001), and starts FrankenPHP. The keys
-# are made again at each start, with a new passphrase, so API tokens last
-# until the next restart; the web app's sessions are signed with
-# APP_SECRET, which Roostack keeps.
+# gives /uploads to its own user (1001), and starts FrankenPHP with
+# Koillection's two background workers (imports and scheduled tasks).
+# The keys live in the container's own files, so they're made again
+# whenever the container is made again, and API tokens last until then.
+# Since 1.9 the image refuses to start without APP_SECRET (which signs
+# the web app's sessions) and JWT_PASSPHRASE (which protects the keys),
+# so Roostack keeps both.
 #
 # Koillection can fetch an item's details from a web page someone gives
 # it (scrapers, off until a person sets one up), through
@@ -59,6 +62,10 @@ settings:
     title: Sign-in secret
     type: secret
     generate: true               # signs sessions; kept across restarts
+  - key: jwt_passphrase
+    title: API key passphrase
+    type: secret
+    generate: true               # required since 1.9; protects the API's signing keys
 
 containers:
   app:
@@ -80,6 +87,7 @@ containers:
     secrets:
       DB_PASSWORD: databases.main.password
       APP_SECRET: app_secret
+      JWT_PASSPHRASE: jwt_passphrase
     mounts:
       - { storage: uploads, path: /uploads }
     health:
