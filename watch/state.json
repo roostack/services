@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T21:37:25.91194376Z",
+  "last_run": "2026-12-10T09:56:47.273416958Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -897,6 +897,7 @@
     "CVE-2026-128138": "drafted 2026-0042",
     "CVE-2026-128139": "digest",
     "CVE-2026-128140": "digest",
+    "CVE-2026-128145": "digest",
     "CVE-2026-128359": "digest",
     "CVE-2026-128365": "digest",
     "CVE-2026-129221": "digest",
@@ -917,6 +918,10 @@
     "CVE-2026-129341": "digest",
     "CVE-2026-129525": "digest",
     "CVE-2026-13149": "digest",
+    "CVE-2026-133285": "digest",
+    "CVE-2026-133297": "drafted 2026-0055",
+    "CVE-2026-133298": "digest",
+    "CVE-2026-133299": "digest",
     "CVE-2026-13346": "digest",
     "CVE-2026-135388": "drafted 2026-0055",
     "CVE-2026-135389": "drafted 2026-0055",
@@ -924,8 +929,12 @@
     "CVE-2026-135391": "digest",
     "CVE-2026-135392": "digest",
     "CVE-2026-135393": "digest",
+    "CVE-2026-136568": "digest",
+    "CVE-2026-136581": "digest",
     "CVE-2026-13676": "digest",
     "CVE-2026-13697": "digest",
+    "CVE-2026-137193": "digest",
+    "CVE-2026-137194": "digest",
     "CVE-2026-137196": "digest",
     "CVE-2026-137197": "digest",
     "CVE-2026-137198": "drafted 2026-0065",
@@ -960,7 +969,12 @@
     "CVE-2026-140250": "digest",
     "CVE-2026-140251": "digest",
     "CVE-2026-140252": "digest",
+    "CVE-2026-140253": "digest",
     "CVE-2026-140391": "digest",
+    "CVE-2026-141398": "digest",
+    "CVE-2026-141399": "digest",
+    "CVE-2026-141400": "digest",
+    "CVE-2026-141401": "digest",
     "CVE-2026-141469": "digest",
     "CVE-2026-141514": "digest",
     "CVE-2026-141555": "digest",
@@ -1642,6 +1656,7 @@
     "GHSA-2v35-w6hq-6mfw": "digest",
     "GHSA-2v37-7h3g-55p8": "digest",
     "GHSA-2v4p-qf9q-27wj": "digest",
+    "GHSA-2v85-79j8-g549": "digest",
     "GHSA-2vg6-77g8-24mp": "digest",
     "GHSA-2vgq-wchc-25w7": "digest",
     "GHSA-2vhx-h58r-jc35": "digest",
@@ -1649,6 +1664,7 @@
     "GHSA-2vrm-gr82-f7m5": "digest",
     "GHSA-2x7j-588g-ccc2": "digest",
     "GHSA-2xf4-7cpj-c6rq": "doesn't affect the registry's versions",
+    "GHSA-2xp8-p559-r942": "digest",
     "GHSA-2xp9-vwfh-vxw4": "digest",
     "GHSA-2xpw-w6gg-jr37": "digest",
     "GHSA-322m-ff4g-9vx9": "doesn't affect the registry's versions",
@@ -1656,6 +1672,7 @@
     "GHSA-32p6-cwhc-8r78": "digest",
     "GHSA-332p-7hrc-92wf": "drafted 2026-0005",
     "GHSA-333x-w4r6-6crp": "digest",
+    "GHSA-33rp-vg57-m8mm": "drafted 2026-0055",
     "GHSA-33wh-fxxf-88vv": "digest",
     "GHSA-343g-5v7x-x325": "digest",
     "GHSA-347q-26qq-h2p6": "doesn't affect the registry's versions",
@@ -1746,6 +1763,8 @@
     "GHSA-474x-hrwr-fgx4": "digest",
     "GHSA-478x-7v3h-xrc9": "doesn't affect the registry's versions",
     "GHSA-47c8-3859-4ccf": "digest",
+    "GHSA-47j5-f64q-w7xc": "digest",
+    "GHSA-47mj-p88x-hjwc": "digest",
     "GHSA-48c2-rrv3-qjmp": "digest",
     "GHSA-48m4-24cq-37qf": "digest",
     "GHSA-48qf-xh34-q73r": "drafted 2026-0015",
@@ -1791,6 +1810,7 @@
     "GHSA-4w7w-5xrc-9h26": "drafted 2026-0029",
     "GHSA-4x4j-2g7c-83w6": "digest",
     "GHSA-4x5r-pxfx-6jf8": "digest",
+    "GHSA-4x64-245j-54h4": "digest",
     "GHSA-4xg4-54hm-9j77": "digest",
     "GHSA-4xh5-x5gv-qwph": "digest",
     "GHSA-4xr6-hc3h-f6jq": "digest",
@@ -1840,6 +1860,7 @@
     "GHSA-5j98-mcp5-4vw2": "digest",
     "GHSA-5jff-8h8q-r5qx": "digest",
     "GHSA-5jgf-p345-68v8": "digest",
+    "GHSA-5m4p-gmwq-gpww": "digest",
     "GHSA-5mx6-8rwm-52wf": "drafted 2026-0041",
     "GHSA-5p2g-fcmc-qvqq": "digest",
     "GHSA-5p39-cfhj-2xmp": "digest",
@@ -2030,6 +2051,7 @@
     "GHSA-8575-cr6v-7jh4": "doesn't affect the registry's versions",
     "GHSA-858h-whjf-mvg5": "drafted 2026-0010",
     "GHSA-859w-9wv7-c5x9": "digest",
+    "GHSA-85hq-9rm8-3w8q": "digest",
     "GHSA-85x2-q946-cp5h": "digest",
     "GHSA-866g-f22w-33x8": "digest",
     "GHSA-869p-cjfg-cm3x": "digest",
@@ -2145,6 +2167,7 @@
     "GHSA-9hjg-9r4m-mvj7": "digest",
     "GHSA-9hmx-4f52-v64x": "digest",
     "GHSA-9hw9-ch79-4vh6": "digest",
+    "GHSA-9j36-46c5-8qff": "digest",
     "GHSA-9j54-fg26-wv3r": "digest",
     "GHSA-9j6q-wvj5-jgjg": "digest",
     "GHSA-9jj7-4m8r-rfcm": "digest",
@@ -2174,6 +2197,7 @@
     "GHSA-c29m-xwm3-cm6r": "digest",
     "GHSA-c2c7-rcm5-vvqj": "digest",
     "GHSA-c2j3-45gr-mqc4": "digest",
+    "GHSA-c35g-x539-955v": "digest",
     "GHSA-c36c-7pc2-f2ph": "digest",
     "GHSA-c38w-74pg-36hr": "digest",
     "GHSA-c399-9853-6jmj": "digest",
@@ -2487,6 +2511,7 @@
     "GHSA-jggg-4jg4-v7c6": "digest",
     "GHSA-jh2m-fhpj-3vr7": "digest",
     "GHSA-jh8p-x4ch-389q": "digest",
+    "GHSA-jhxf-6qff-p2jg": "digest",
     "GHSA-jj3x-wxrx-4x23": "digest",
     "GHSA-jj5r-9rpc-8h6h": "doesn't affect the registry's versions",
     "GHSA-jj74-hc2q-xrvm": "doesn't affect the registry's versions",
@@ -2797,6 +2822,7 @@
     "GHSA-rq7h-c2jc-7f22": "digest",
     "GHSA-rqc4-2hc7-8c8v": "digest",
     "GHSA-rqf8-2568-r7mc": "digest",
+    "GHSA-rqwp-67g9-2w53": "digest",
     "GHSA-rrfc-gjm9-cgrj": "digest",
     "GHSA-rv73-9c8w-jp4c": "digest",
     "GHSA-rv95-896h-c2vc": "digest",
@@ -2820,6 +2846,7 @@
     "GHSA-v576-3wvq-xh3c": "digest",
     "GHSA-v5ch-g375-82r6": "digest",
     "GHSA-v673-332q-cq35": "digest",
+    "GHSA-v6gj-8rrw-2vg5": "digest",
     "GHSA-v6h2-p8h4-qcjw": "digest",
     "GHSA-v6pj-gxxw-phfw": "digest",
     "GHSA-v6q3-xqxm-6f5v": "doesn't affect the registry's versions",
@@ -2866,6 +2893,7 @@
     "GHSA-vp96-hxj8-p424": "digest",
     "GHSA-vpq2-c234-7xj6": "digest",
     "GHSA-vqfx-gj96-3w95": "digest",
+    "GHSA-vr58-973w-rrxh": "digest",
     "GHSA-vvf4-9x63-8xvv": "digest",
     "GHSA-vvgj-x9jq-8cj9": "digest",
     "GHSA-vvgp-ww4w-46vf": "digest",
@@ -8150,6 +8178,1214 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-09T06:05:26.020726681Z"
+    },
+    {
+      "id": "GHSA-jhxf-6qff-p2jg",
+      "aliases": [
+        "CVE-2026-128145"
+      ],
+      "source": "OSV, for pkg:nuget/Microsoft.NETCore.App.Runtime.linux-musl-x64@10.0.15 in its image",
+      "title": "AliasVault: Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability (in Microsoft.NETCore.App.Runtime.linux-musl-x64 10.0.15)",
+      "link": "https://osv.dev/vulnerability/GHSA-jhxf-6qff-p2jg",
+      "package": "aliasvault",
+      "affected": [
+        "0.31.1-roostack.1",
+        "0.31.2-roostack.1",
+        "0.31.3-roostack.1",
+        "0.31.4-roostack.1",
+        "0.32.0-roostack.1"
+      ],
+      "fixed_upstream": "Microsoft.NETCore.App.Runtime.linux-musl-x64 11.0.1",
+      "purl": "pkg:nuget/Microsoft.NETCore.App.Runtime.linux-musl-x64@10.0.15",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.02386,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.713248546Z"
+    },
+    {
+      "id": "GHSA-rqwp-67g9-2w53",
+      "aliases": [
+        "CVE-2026-136568"
+      ],
+      "source": "OSV, for pkg:nuget/Microsoft.AspNetCore.App.Runtime.linux-musl-x64@10.0.15 in its image",
+      "title": "AliasVault: Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability (in Microsoft.AspNetCore.App.Runtime.linux-musl-x64 10.0.15)",
+      "link": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
+      "package": "aliasvault",
+      "affected": [
+        "0.31.1-roostack.1",
+        "0.31.2-roostack.1",
+        "0.31.3-roostack.1",
+        "0.31.4-roostack.1",
+        "0.32.0-roostack.1"
+      ],
+      "fixed_upstream": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64 10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.linux-musl-x64@10.0.15",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01976,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.816153216Z"
+    },
+    {
+      "id": "GHSA-47j5-f64q-w7xc",
+      "aliases": [
+        "CVE-2026-136581"
+      ],
+      "source": "OSV, for pkg:nuget/Microsoft.Extensions.Identity.Core@10.0.14 in its image",
+      "title": "AliasVault: Microsoft Security Advisory CVE-2026-136581 - ASP.NET Core Denial of Service Vulnerability (in Microsoft.Extensions.Identity.Core 10.0.14)",
+      "link": "https://osv.dev/vulnerability/GHSA-47j5-f64q-w7xc",
+      "package": "aliasvault",
+      "affected": [
+        "0.31.1-roostack.1",
+        "0.31.2-roostack.1",
+        "0.31.3-roostack.1",
+        "0.31.4-roostack.1",
+        "0.32.0-roostack.1"
+      ],
+      "fixed_upstream": "Microsoft.Extensions.Identity.Core 11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Identity.Core@10.0.14",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01875,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.339259939Z"
+    },
+    {
+      "id": "GHSA-c35g-x539-955v",
+      "aliases": [
+        "CVE-2026-133298"
+      ],
+      "source": "OSV, for pkg:nuget/Microsoft.AspNetCore.App.Runtime.linux-musl-x64@10.0.15 in its image",
+      "title": "AliasVault: Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability (in Microsoft.AspNetCore.App.Runtime.linux-musl-x64 10.0.15)",
+      "link": "https://osv.dev/vulnerability/GHSA-c35g-x539-955v",
+      "package": "aliasvault",
+      "affected": [
+        "0.31.1-roostack.1",
+        "0.31.2-roostack.1",
+        "0.31.3-roostack.1",
+        "0.31.4-roostack.1",
+        "0.32.0-roostack.1"
+      ],
+      "fixed_upstream": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64 2.3.15",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.linux-musl-x64@10.0.15",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01359,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.664749008Z"
+    },
+    {
+      "id": "GHSA-v6gj-8rrw-2vg5",
+      "aliases": [
+        "CVE-2026-133285"
+      ],
+      "source": "OSV, for pkg:nuget/Microsoft.NETCore.App.Runtime.linux-musl-x64@10.0.15 in its image",
+      "title": "AliasVault: Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability (in Microsoft.NETCore.App.Runtime.linux-musl-x64 10.0.15)",
+      "link": "https://osv.dev/vulnerability/GHSA-v6gj-8rrw-2vg5",
+      "package": "aliasvault",
+      "affected": [
+        "0.31.1-roostack.1",
+        "0.31.2-roostack.1",
+        "0.31.3-roostack.1",
+        "0.31.4-roostack.1",
+        "0.32.0-roostack.1"
+      ],
+      "fixed_upstream": "Microsoft.NETCore.App.Runtime.linux-musl-x64 11.0.1",
+      "purl": "pkg:nuget/Microsoft.NETCore.App.Runtime.linux-musl-x64@10.0.15",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.012,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.864320532Z"
+    },
+    {
+      "id": "GHSA-47mj-p88x-hjwc",
+      "aliases": [
+        "CVE-2026-133299"
+      ],
+      "source": "OSV, for pkg:nuget/Microsoft.AspNetCore.App.Runtime.linux-musl-x64@10.0.15 in its image",
+      "title": "AliasVault: Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability (in Microsoft.AspNetCore.App.Runtime.linux-musl-x64 10.0.15)",
+      "link": "https://osv.dev/vulnerability/GHSA-47mj-p88x-hjwc",
+      "package": "aliasvault",
+      "affected": [
+        "0.31.1-roostack.1",
+        "0.31.2-roostack.1",
+        "0.31.3-roostack.1",
+        "0.31.4-roostack.1",
+        "0.32.0-roostack.1"
+      ],
+      "fixed_upstream": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64 11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.linux-musl-x64@10.0.15",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00804,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.388763299Z"
+    },
+    {
+      "id": "GHSA-2xp8-p559-r942",
+      "aliases": [
+        "CVE-2026-141400"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.1.0 in its image",
+      "title": "Docmost: css-what: Deeply nested selectors overflow the parser call stack (in css-what 6.1.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.1.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00797,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.236951972Z"
+    },
+    {
+      "id": "GHSA-2xp8-p559-r942",
+      "aliases": [
+        "CVE-2026-141400"
+      ],
+      "source": "OSV, for pkg:npm/css-what@8.0.0 in its image",
+      "title": "Ghost: css-what: Deeply nested selectors overflow the parser call stack (in css-what 8.0.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@8.0.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00797,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.236955998Z"
+    },
+    {
+      "id": "GHSA-2xp8-p559-r942",
+      "aliases": [
+        "CVE-2026-141400"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "HedgeDoc: css-what: Deeply nested selectors overflow the parser call stack (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00797,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.236964691Z"
+    },
+    {
+      "id": "GHSA-2xp8-p559-r942",
+      "aliases": [
+        "CVE-2026-141400"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "Uptime Kuma: css-what: Deeply nested selectors overflow the parser call stack (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00797,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.236967054Z"
+    },
+    {
+      "id": "GHSA-2xp8-p559-r942",
+      "aliases": [
+        "CVE-2026-141400"
+      ],
+      "source": "OSV, for pkg:npm/css-what@4.0.0 in its image",
+      "title": "Wiki.js 2: css-what: Deeply nested selectors overflow the parser call stack (in css-what 4.0.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@4.0.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00797,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.236971511Z"
+    },
+    {
+      "id": "GHSA-2xp8-p559-r942",
+      "aliases": [
+        "CVE-2026-141400"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "Wiki.js: css-what: Deeply nested selectors overflow the parser call stack (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-2xp8-p559-r942",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00797,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.236973885Z"
+    },
+    {
+      "id": "GHSA-2v85-79j8-g549",
+      "aliases": [
+        "CVE-2026-141398"
+      ],
+      "source": "OSV, for pkg:composer/nesbot/carbon@3.15.0 in its image",
+      "title": "BookStack: Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string (in carbon 3.15.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-2v85-79j8-g549",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "carbon 3.15.2",
+      "purl": "pkg:composer/nesbot/carbon@3.15.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00793,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.192989068Z"
+    },
+    {
+      "id": "GHSA-2v85-79j8-g549",
+      "aliases": [
+        "CVE-2026-141398"
+      ],
+      "source": "OSV, for pkg:composer/nesbot/carbon@3.14.2 in its image",
+      "title": "Lychee: Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string (in carbon 3.14.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-2v85-79j8-g549",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "carbon 3.15.2",
+      "purl": "pkg:composer/nesbot/carbon@3.14.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00793,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.192994516Z"
+    },
+    {
+      "id": "GHSA-2v85-79j8-g549",
+      "aliases": [
+        "CVE-2026-141398"
+      ],
+      "source": "OSV, for pkg:composer/nesbot/carbon@3.13.1 in its image",
+      "title": "ProjectSend: Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string (in carbon 3.13.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-2v85-79j8-g549",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "carbon 3.15.2",
+      "purl": "pkg:composer/nesbot/carbon@3.13.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00793,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.192998422Z"
+    },
+    {
+      "id": "GHSA-vr58-973w-rrxh",
+      "aliases": [
+        "CVE-2026-137194"
+      ],
+      "source": "OSV, for pkg:npm/protobufjs@7.6.5 in its image",
+      "title": "AFFiNE: protobufjs: Unbounded recursion in Any.fromObject conversion (in protobufjs 7.6.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-vr58-973w-rrxh",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1"
+      ],
+      "fixed_upstream": "protobufjs 7.6.6",
+      "purl": "pkg:npm/protobufjs@7.6.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00651,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.923034103Z"
+    },
+    {
+      "id": "GHSA-vr58-973w-rrxh",
+      "aliases": [
+        "CVE-2026-137194"
+      ],
+      "source": "OSV, for pkg:npm/protobufjs@7.6.5 in its image",
+      "title": "Immich: protobufjs: Unbounded recursion in Any.fromObject conversion (in protobufjs 7.6.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-vr58-973w-rrxh",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1"
+      ],
+      "fixed_upstream": "protobufjs 7.6.6",
+      "purl": "pkg:npm/protobufjs@7.6.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00651,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.923035916Z"
+    },
+    {
+      "id": "GHSA-vr58-973w-rrxh",
+      "aliases": [
+        "CVE-2026-137194"
+      ],
+      "source": "OSV, for pkg:npm/protobufjs@7.2.6 in its image",
+      "title": "Uptime Kuma: protobufjs: Unbounded recursion in Any.fromObject conversion (in protobufjs 7.2.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-vr58-973w-rrxh",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "protobufjs 7.6.6",
+      "purl": "pkg:npm/protobufjs@7.2.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00651,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.923039161Z"
+    },
+    {
+      "id": "GHSA-4x64-245j-54h4",
+      "aliases": [
+        "CVE-2026-141401"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.1.0 in its image",
+      "title": "Docmost: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (in css-what 6.1.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.1.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00604,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.479974179Z"
+    },
+    {
+      "id": "GHSA-4x64-245j-54h4",
+      "aliases": [
+        "CVE-2026-141401"
+      ],
+      "source": "OSV, for pkg:npm/css-what@8.0.0 in its image",
+      "title": "Ghost: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (in css-what 8.0.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@8.0.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00604,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.479978786Z"
+    },
+    {
+      "id": "GHSA-4x64-245j-54h4",
+      "aliases": [
+        "CVE-2026-141401"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "HedgeDoc: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00604,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.479986548Z"
+    },
+    {
+      "id": "GHSA-4x64-245j-54h4",
+      "aliases": [
+        "CVE-2026-141401"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "Uptime Kuma: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00604,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.479988891Z"
+    },
+    {
+      "id": "GHSA-4x64-245j-54h4",
+      "aliases": [
+        "CVE-2026-141401"
+      ],
+      "source": "OSV, for pkg:npm/css-what@4.0.0 in its image",
+      "title": "Wiki.js 2: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (in css-what 4.0.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@4.0.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00604,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.479994229Z"
+    },
+    {
+      "id": "GHSA-4x64-245j-54h4",
+      "aliases": [
+        "CVE-2026-141401"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "Wiki.js: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers) (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-4x64-245j-54h4",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00604,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.479998886Z"
+    },
+    {
+      "id": "GHSA-5m4p-gmwq-gpww",
+      "aliases": [
+        "CVE-2026-140253"
+      ],
+      "source": "OSV, for pkg:composer/nesbot/carbon@3.15.0 in its image",
+      "title": "BookStack: Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string) (in carbon 3.15.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-5m4p-gmwq-gpww",
+      "package": "bookstack",
+      "affected": [
+        "26.09.2-roostack.1",
+        "26.09.3-roostack.1",
+        "26.09.3-roostack.2"
+      ],
+      "fixed_upstream": "carbon 3.15.2",
+      "purl": "pkg:composer/nesbot/carbon@3.15.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.525625936Z"
+    },
+    {
+      "id": "GHSA-5m4p-gmwq-gpww",
+      "aliases": [
+        "CVE-2026-140253"
+      ],
+      "source": "OSV, for pkg:composer/nesbot/carbon@3.14.2 in its image",
+      "title": "Lychee: Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string) (in carbon 3.14.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5m4p-gmwq-gpww",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1"
+      ],
+      "fixed_upstream": "carbon 3.15.2",
+      "purl": "pkg:composer/nesbot/carbon@3.14.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.525631835Z"
+    },
+    {
+      "id": "GHSA-5m4p-gmwq-gpww",
+      "aliases": [
+        "CVE-2026-140253"
+      ],
+      "source": "OSV, for pkg:composer/nesbot/carbon@3.13.1 in its image",
+      "title": "ProjectSend: Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string) (in carbon 3.13.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-5m4p-gmwq-gpww",
+      "package": "projectsend",
+      "affected": [
+        "2.8.0-roostack.1",
+        "2.8.0-roostack.2",
+        "2.8.1-roostack.1",
+        "2.9.0-roostack.1",
+        "2.10.0-roostack.1"
+      ],
+      "fixed_upstream": "carbon 3.15.2",
+      "purl": "pkg:composer/nesbot/carbon@3.13.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.525634769Z"
+    },
+    {
+      "id": "GHSA-9j36-46c5-8qff",
+      "aliases": [
+        "CVE-2026-141399"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.1.0 in its image",
+      "title": "Docmost: css-what: Serializing deeply nested selector ASTs exhausts the call stack (in css-what 6.1.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.1.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.613729301Z"
+    },
+    {
+      "id": "GHSA-9j36-46c5-8qff",
+      "aliases": [
+        "CVE-2026-141399"
+      ],
+      "source": "OSV, for pkg:npm/css-what@8.0.0 in its image",
+      "title": "Ghost: css-what: Serializing deeply nested selector ASTs exhausts the call stack (in css-what 8.0.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@8.0.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.613734108Z"
+    },
+    {
+      "id": "GHSA-9j36-46c5-8qff",
+      "aliases": [
+        "CVE-2026-141399"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "HedgeDoc: css-what: Serializing deeply nested selector ASTs exhausts the call stack (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.613746557Z"
+    },
+    {
+      "id": "GHSA-9j36-46c5-8qff",
+      "aliases": [
+        "CVE-2026-141399"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "Uptime Kuma: css-what: Serializing deeply nested selector ASTs exhausts the call stack (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.613750042Z"
+    },
+    {
+      "id": "GHSA-9j36-46c5-8qff",
+      "aliases": [
+        "CVE-2026-141399"
+      ],
+      "source": "OSV, for pkg:npm/css-what@4.0.0 in its image",
+      "title": "Wiki.js 2: css-what: Serializing deeply nested selector ASTs exhausts the call stack (in css-what 4.0.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@4.0.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.613755711Z"
+    },
+    {
+      "id": "GHSA-9j36-46c5-8qff",
+      "aliases": [
+        "CVE-2026-141399"
+      ],
+      "source": "OSV, for pkg:npm/css-what@6.2.2 in its image",
+      "title": "Wiki.js: css-what: Serializing deeply nested selector ASTs exhausts the call stack (in css-what 6.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-9j36-46c5-8qff",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1"
+      ],
+      "fixed_upstream": "css-what 8.1.0",
+      "purl": "pkg:npm/css-what@6.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.0053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.61376147Z"
+    },
+    {
+      "id": "GHSA-85hq-9rm8-3w8q",
+      "aliases": [
+        "CVE-2026-137193"
+      ],
+      "source": "OSV, for pkg:npm/protobufjs@7.6.5 in its image",
+      "title": "AFFiNE: protobufjs: Malformed protobuf input can be decoded across field and message boundaries (in protobufjs 7.6.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-85hq-9rm8-3w8q",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1"
+      ],
+      "fixed_upstream": "protobufjs 7.6.6",
+      "purl": "pkg:npm/protobufjs@7.6.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00528,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.570882454Z"
+    },
+    {
+      "id": "GHSA-85hq-9rm8-3w8q",
+      "aliases": [
+        "CVE-2026-137193"
+      ],
+      "source": "OSV, for pkg:npm/protobufjs@7.6.5 in its image",
+      "title": "Immich: protobufjs: Malformed protobuf input can be decoded across field and message boundaries (in protobufjs 7.6.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-85hq-9rm8-3w8q",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1"
+      ],
+      "fixed_upstream": "protobufjs 7.6.6",
+      "purl": "pkg:npm/protobufjs@7.6.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00528,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.570884417Z"
+    },
+    {
+      "id": "GHSA-85hq-9rm8-3w8q",
+      "aliases": [
+        "CVE-2026-137193"
+      ],
+      "source": "OSV, for pkg:npm/protobufjs@7.2.6 in its image",
+      "title": "Uptime Kuma: protobufjs: Malformed protobuf input can be decoded across field and message boundaries (in protobufjs 7.2.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-85hq-9rm8-3w8q",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "protobufjs 7.6.6",
+      "purl": "pkg:npm/protobufjs@7.2.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00528,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-10T09:57:40.570887312Z"
     }
   ]
 }
