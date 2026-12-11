@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T03:47:52.128782Z",
+  "last_run": "2026-12-11T21:20:20.711671864Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -3833,7 +3833,18 @@
     "UBUNTU-CVE-2026-109964": "digest",
     "UBUNTU-CVE-2026-110133": "digest",
     "UBUNTU-CVE-2026-111272": "digest",
+    "UBUNTU-CVE-2026-111480": "digest",
+    "UBUNTU-CVE-2026-111481": "digest",
+    "UBUNTU-CVE-2026-111482": "digest",
+    "UBUNTU-CVE-2026-111483": "digest",
+    "UBUNTU-CVE-2026-111484": "digest",
     "UBUNTU-CVE-2026-111760": "digest",
+    "UBUNTU-CVE-2026-111878": "digest",
+    "UBUNTU-CVE-2026-111950": "digest",
+    "UBUNTU-CVE-2026-111951": "digest",
+    "UBUNTU-CVE-2026-111952": "digest",
+    "UBUNTU-CVE-2026-111953": "digest",
+    "UBUNTU-CVE-2026-111954": "digest",
     "UBUNTU-CVE-2026-112922": "digest",
     "UBUNTU-CVE-2026-113408": "digest",
     "UBUNTU-CVE-2026-114466": "digest",
@@ -3846,6 +3857,8 @@
     "UBUNTU-CVE-2026-115207": "digest",
     "UBUNTU-CVE-2026-115455": "digest",
     "UBUNTU-CVE-2026-115456": "digest",
+    "UBUNTU-CVE-2026-115528": "digest",
+    "UBUNTU-CVE-2026-115529": "digest",
     "UBUNTU-CVE-2026-115557": "digest",
     "UBUNTU-CVE-2026-115559": "digest",
     "UBUNTU-CVE-2026-115791": "digest",
@@ -3910,6 +3923,10 @@
     "UBUNTU-CVE-2026-12345": "digest",
     "UBUNTU-CVE-2026-123780": "digest",
     "UBUNTU-CVE-2026-124249": "digest",
+    "UBUNTU-CVE-2026-124332": "digest",
+    "UBUNTU-CVE-2026-124333": "digest",
+    "UBUNTU-CVE-2026-124334": "digest",
+    "UBUNTU-CVE-2026-124335": "digest",
     "UBUNTU-CVE-2026-124709": "digest",
     "UBUNTU-CVE-2026-124851": "digest",
     "UBUNTU-CVE-2026-125064": "digest",
@@ -4034,6 +4051,8 @@
     "UBUNTU-CVE-2026-125269": "digest",
     "UBUNTU-CVE-2026-125270": "digest",
     "UBUNTU-CVE-2026-125396": "digest",
+    "UBUNTU-CVE-2026-125700": "digest",
+    "UBUNTU-CVE-2026-125701": "digest",
     "UBUNTU-CVE-2026-125709": "digest",
     "UBUNTU-CVE-2026-126054": "digest",
     "UBUNTU-CVE-2026-12706": "digest",
@@ -4167,6 +4186,8 @@
     "UBUNTU-CVE-2026-145576": "digest",
     "UBUNTU-CVE-2026-145577": "digest",
     "UBUNTU-CVE-2026-145754": "digest",
+    "UBUNTU-CVE-2026-148636": "digest",
+    "UBUNTU-CVE-2026-149763": "digest",
     "UBUNTU-CVE-2026-15003": "digest",
     "UBUNTU-CVE-2026-15310": "digest",
     "UBUNTU-CVE-2026-15806": "digest",
@@ -4551,6 +4572,10 @@
     "USN-9585-1": "digest",
     "USN-9627-1": "digest",
     "USN-9728-1": "digest",
+    "USN-9755-1": "digest",
+    "USN-9762-1": "digest",
+    "USN-9782-1": "digest",
+    "USN-9783-1": "digest",
     "X41-2026-002": "digest",
     "codeberg.org/forgejo/forgejo@v15.0.13": "digest",
     "codeberg.org/forgejo/forgejo@v17.0.3": "doesn't affect the registry's versions",
@@ -6195,6 +6220,7 @@
     "CVE-2026-136716",
     "CVE-2026-136858",
     "CVE-2026-139934",
+    "CVE-2026-140097",
     "CVE-2026-142748",
     "CVE-2026-144435",
     "CVE-2026-145693",
@@ -15676,6 +15702,2462 @@
       "why": "the source rates it unrated.",
       "weak": "it isn't critical, and nothing says it's being used in attacks",
       "found": "2026-12-11T03:48:57.592263238Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111480",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111480 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111480",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.755849384Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111480",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111480 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111480",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.755853831Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111480",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111480 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111480",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.755859099Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111480",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111480 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111480",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.75586687Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111481",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111481 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111481",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.836858361Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111481",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111481 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111481",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.836864771Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111481",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111481 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111481",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.836867355Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111481",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111481 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111481",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.836871431Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111482",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111482 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111482",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.934275117Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111482",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111482 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111482",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.934278902Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111482",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111482 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111482",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.934283429Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111482",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111482 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111482",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:24.934287475Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111483",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111483 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111483",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.015079917Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111483",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111483 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111483",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.015084003Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111483",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111483 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111483",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.015086427Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111483",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111483 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111483",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.015090553Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111484",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111484 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111484",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.097919268Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111484",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111484 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111484",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.097923584Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111484",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111484 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111484",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.097926018Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111484",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111484 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111484",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.09793414Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111878",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111878 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111878",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.189460977Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111878",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111878 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111878",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.189464963Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111878",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111878 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111878",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.189467337Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111878",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111878 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111878",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.189471373Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111950",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111950 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111950",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.27994827Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111950",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111950 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111950",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.279952567Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111950",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111950 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111950",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.279955121Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111950",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111950 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111950",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.279958776Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111951",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111951 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111951",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.367380008Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111951",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111951 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111951",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.367385686Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111951",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111951 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111951",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.367388891Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111951",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111951 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111951",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.367393358Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111952",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111952 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111952",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.451582489Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111952",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111952 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111952",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.451586635Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111952",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111952 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111952",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.451589029Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111952",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111952 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111952",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.451593135Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111953",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111953 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111953",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.531685164Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111953",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111953 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111953",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.531693446Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111953",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111953 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111953",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.53169587Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111953",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111953 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111953",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.531699535Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111954",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-111954 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111954",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.634366777Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111954",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-111954 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111954",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.634371484Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111954",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-111954 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111954",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.634374128Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-111954",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-111954 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-111954",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.634378414Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-115528",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-115528 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-115528",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.718930421Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-115528",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-115528 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-115528",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.718934467Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-115528",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-115528 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-115528",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.718937232Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-115528",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-115528 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-115528",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.718940857Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-115529",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-115529 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-115529",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.892953012Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-115529",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-115529 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-115529",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.892957428Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-115529",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-115529 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-115529",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.892959892Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-115529",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-115529 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-115529",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.892963658Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124332",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-124332 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124332",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.972851719Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124332",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-124332 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124332",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.972855866Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124332",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-124332 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124332",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.97285838Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124332",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-124332 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124332",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:25.972862265Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124333",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-124333 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124333",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.080443558Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124333",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-124333 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124333",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.080447704Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124333",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-124333 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124333",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.080450298Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124333",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-124333 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124333",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.080455887Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124334",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-124334 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124334",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.165290559Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124334",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-124334 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124334",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.165297819Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124334",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-124334 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124334",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.165302446Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124334",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-124334 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124334",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.165308055Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124335",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-124335 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124335",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.248773807Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124335",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-124335 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124335",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.248777493Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124335",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-124335 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124335",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.248779896Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-124335",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-124335 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-124335",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.248783602Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-125700",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-125700 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-125700",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.352643362Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-125700",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-125700 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-125700",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.352647459Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-125700",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-125700 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-125700",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.352649652Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-125700",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-125700 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-125700",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.352653468Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-125701",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-125701 (in curl 8.18.0-1ubuntu2.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-125701",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.454885966Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-125701",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-125701 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-125701",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.454889962Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-125701",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-125701 (in curl 8.5.0-2ubuntu10.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-125701",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.454900047Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-125701",
+      "source": "OSV, for pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-125701 (in curl 8.5.0-2ubuntu10.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-125701",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/curl@8.5.0-2ubuntu10.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.454903843Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-148636",
+      "source": "OSV, for pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-148636 (in perl 5.40.1-7ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-148636",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.559983312Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-148636",
+      "source": "OSV, for pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.6?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-148636 (in perl 5.38.2-3.2ubuntu0.6)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-148636",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.6?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.559987889Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-149763",
+      "source": "OSV, for pkg:deb/ubuntu/sudo@1.9.17p2-1ubuntu3.1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-149763 (in sudo 1.9.17p2-1ubuntu3.1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-149763",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sudo@1.9.17p2-1ubuntu3.1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.645245012Z"
+    },
+    {
+      "id": "USN-9755-1",
+      "source": "OSV, for pkg:deb/ubuntu/tar@1.35%2Bdfsg-4ubuntu0.4?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: tar vulnerabilities (in tar 1.35%2Bdfsg-4ubuntu0.4)",
+      "link": "https://osv.dev/vulnerability/USN-9755-1",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "fixed_upstream": "tar 1.35+dfsg-4ubuntu0.5",
+      "purl": "pkg:deb/ubuntu/tar@1.35%2Bdfsg-4ubuntu0.4?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.732973476Z"
+    },
+    {
+      "id": "USN-9755-1",
+      "source": "OSV, for pkg:deb/ubuntu/tar@1.35%2Bdfsg-3ubuntu0.4?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: tar vulnerabilities (in tar 1.35%2Bdfsg-3ubuntu0.4)",
+      "link": "https://osv.dev/vulnerability/USN-9755-1",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "fixed_upstream": "tar 1.35+dfsg-4ubuntu0.5",
+      "purl": "pkg:deb/ubuntu/tar@1.35%2Bdfsg-3ubuntu0.4?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.732978393Z"
+    },
+    {
+      "id": "USN-9755-1",
+      "source": "OSV, for pkg:deb/ubuntu/tar@1.35%2Bdfsg-3ubuntu0.4?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: tar vulnerabilities (in tar 1.35%2Bdfsg-3ubuntu0.4)",
+      "link": "https://osv.dev/vulnerability/USN-9755-1",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2"
+      ],
+      "fixed_upstream": "tar 1.35+dfsg-4ubuntu0.5",
+      "purl": "pkg:deb/ubuntu/tar@1.35%2Bdfsg-3ubuntu0.4?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.732981007Z"
+    },
+    {
+      "id": "USN-9755-1",
+      "source": "OSV, for pkg:deb/ubuntu/tar@1.35%2Bdfsg-3ubuntu0.4?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: tar vulnerabilities (in tar 1.35%2Bdfsg-3ubuntu0.4)",
+      "link": "https://osv.dev/vulnerability/USN-9755-1",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 1.35+dfsg-4ubuntu0.5",
+      "purl": "pkg:deb/ubuntu/tar@1.35%2Bdfsg-3ubuntu0.4?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.732984753Z"
+    },
+    {
+      "id": "USN-9762-1",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: imagemagick vulnerabilities (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/USN-9762-1",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "fixed_upstream": "imagemagick 8:7.1.2.18+dfsg1-1ubuntu0.1~esm9",
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:26.895719651Z"
+    },
+    {
+      "id": "USN-9782-1",
+      "source": "OSV, for pkg:deb/ubuntu/jq@1.8.1-4ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: jq vulnerabilities (in jq 1.8.1-4ubuntu2)",
+      "link": "https://osv.dev/vulnerability/USN-9782-1",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "fixed_upstream": "jq 1.8.1-4ubuntu2.2",
+      "purl": "pkg:deb/ubuntu/jq@1.8.1-4ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:27.01917606Z"
+    },
+    {
+      "id": "USN-9783-1",
+      "source": "OSV, for pkg:deb/ubuntu/patch@2.7.6-7build3?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: patch vulnerabilities (in patch 2.7.6-7build3)",
+      "link": "https://osv.dev/vulnerability/USN-9783-1",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "fixed_upstream": "patch 2.8-2ubuntu0.26.04.1",
+      "purl": "pkg:deb/ubuntu/patch@2.7.6-7build3?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-11T21:21:27.123857842Z"
     }
   ]
 }
