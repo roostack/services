@@ -1,0 +1,18 @@
+# Drafted on 2026-12-15 from GitHub's advisory for Django, found going through the digest of
+# 2026-12-15 (roostack/services#251). Paperless-ngx 3.4.2 to 3.5.1 carry Django 5.2.18, and 3.3.2
+# and 3.3.4 carry 5.2.17 (from their bills of materials; 3.3.2-roostack.1 and .2 have none, so they're
+# left out but are very likely affected too); the fix is in Django 5.2.20. Paperless-ngx
+# 3.6.1 requires Django 5.2.20, and its update is roostack/services#249 (tests passed): add
+# `fixed: 3.6.1-roostack.1` once it is merged. Not known to be used in attacks. Roostack runs
+# Paperless private (exposure: private), so only people who can sign in can reach it.
+# Check every line before merging: the title (what it lets someone do), the
+# severity in Roostack's meaning, and the versions (docs/RED-BUTTON-PLAN.md §10.1.3).
+title: 'Paperless-ngx: Django flaw may let someone who can use Paperless read or change its database'
+cves: [CVE-2026-132092]
+severity: critical
+exploited: false
+published: "2026-12-15"
+link: https://github.com/advisories/GHSA-c7wh-8726-4mmj
+affects:
+    paperless-ngx:
+        versions: [3.3.2-roostack.3, 3.3.4-roostack.1, 3.4.2-roostack.1, 3.5.0-roostack.1, 3.5.1-roostack.1, 3.5.1-roostack.2]
