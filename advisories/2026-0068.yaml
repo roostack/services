@@ -1,0 +1,12 @@
+# Drafted by roostack registry watch on 2026-12-18 from GitHub's advisories for LycheeOrg/Lychee.
+# Check every line before merging: the title (what it lets someone do), the
+# severity in Roostack's meaning, and the versions (docs/RED-BUTTON-PLAN.md §10.1.3).
+title: 'Lychee: Webshop checkout: client-supplied additional_data can override trusted Omnipay purchase parameters (payment a…'
+severity: critical
+exploited: false
+published: "2026-12-18"
+link: https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-8rx6-rphm-387g
+affects:
+    lychee:
+        versions: [7.11.1-roostack.1, 7.11.1-roostack.2, 7.12.0-roostack.1, 7.12.0-roostack.2, 7.12.2-roostack.1, 7.13.0-roostack.1, 7.13.1-roostack.1]
+        fixed: 7.13.2-roostack.1
