@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-20T18:46:35.915843604Z",
+  "last_run": "2026-12-20T22:44:56.759763261Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -1336,6 +1336,7 @@
     "CVE-2026-46602": "digest",
     "CVE-2026-46603": "digest",
     "CVE-2026-46604": "digest",
+    "CVE-2026-46672": "digest",
     "CVE-2026-47160": "digest",
     "CVE-2026-47265": "digest",
     "CVE-2026-4800": "digest",
@@ -4263,6 +4264,15 @@
     "DEBIAN-CVE-2026-15534": "digest",
     "DEBIAN-CVE-2026-155675": "digest",
     "DEBIAN-CVE-2026-155918": "digest",
+    "DEBIAN-CVE-2026-156327": "digest",
+    "DEBIAN-CVE-2026-156328": "digest",
+    "DEBIAN-CVE-2026-156329": "digest",
+    "DEBIAN-CVE-2026-156330": "digest",
+    "DEBIAN-CVE-2026-156331": "digest",
+    "DEBIAN-CVE-2026-156332": "digest",
+    "DEBIAN-CVE-2026-156333": "digest",
+    "DEBIAN-CVE-2026-156334": "digest",
+    "DEBIAN-CVE-2026-156335": "digest",
     "DEBIAN-CVE-2026-15806": "digest",
     "DEBIAN-CVE-2026-16052": "digest",
     "DEBIAN-CVE-2026-16599": "digest",
@@ -4771,6 +4781,7 @@
     "GHSA-3h95-x772-4765": "digest",
     "GHSA-3hm7-69hm-4hf2": "digest",
     "GHSA-3j72-p6qg-6xp7": "digest",
+    "GHSA-3jjw-2hq7-mmm2": "digest",
     "GHSA-3jp2-3mrg-2vxc": "digest",
     "GHSA-3jxr-9vmj-r5cp": "digest",
     "GHSA-3mh5-gqfm-phgj": "digest",
@@ -5047,6 +5058,7 @@
     "GHSA-72rm-x7xr-v679": "digest",
     "GHSA-72xf-g2v4-qvf3": "digest",
     "GHSA-7356-3q55-jvxm": "digest",
+    "GHSA-7363-3qq5-2frj": "digest",
     "GHSA-737v-mqg7-c878": "digest",
     "GHSA-73rr-hh4g-fpgx": "digest",
     "GHSA-73wf-gq98-2v4g": "digest",
@@ -5082,6 +5094,7 @@
     "GHSA-7cqx-w4gp-37v7": "digest",
     "GHSA-7f33-f4f5-xwgw": "digest",
     "GHSA-7f5h-v6xp-fcq8": "digest",
+    "GHSA-7fr5-fjj8-hwjq": "digest",
     "GHSA-7g44-g9rc-x53w": "digest",
     "GHSA-7gcm-g887-7qv7": "digest",
     "GHSA-7h2j-956f-4vf2": "digest",
@@ -5090,6 +5103,7 @@
     "GHSA-7j23-rprg-3g5q": "digest",
     "GHSA-7jg8-8m5x-6j9r": "digest",
     "GHSA-7jj5-hg2g-pm3c": "digest",
+    "GHSA-7jvc-qfpw-85g2": "digest",
     "GHSA-7mr2-v9gc-4467": "digest",
     "GHSA-7mwm-ghpf-9vrm": "digest",
     "GHSA-7mx3-vvmw-hjmv": "digest",
@@ -5097,6 +5111,7 @@
     "GHSA-7mxv-7h3q-9324": "digest",
     "GHSA-7p6g-mhrh-286p": "digest",
     "GHSA-7p8r-x3mc-p8w7": "digest",
+    "GHSA-7pf2-w24j-p6h2": "digest",
     "GHSA-7pqw-9j4j-h8q3": "digest",
     "GHSA-7q8q-rj6j-mhjq": "digest",
     "GHSA-7qx7-33qx-rqx2": "digest",
@@ -5218,6 +5233,7 @@
     "GHSA-96gv-2xc4-4hxj": "doesn't affect the registry's versions",
     "GHSA-96hv-2xvq-fx4p": "digest",
     "GHSA-96qg-qxxj-r8xq": "doesn't affect the registry's versions",
+    "GHSA-97j5-6g5r-42v5": "digest",
     "GHSA-97r2-qh9m-474h": "digest",
     "GHSA-9827-6wh6-634q": "digest",
     "GHSA-984p-xq9m-4rjw": "digest",
@@ -5260,6 +5276,7 @@
     "GHSA-9m75-vc3g-4x39": "digest",
     "GHSA-9p4q-fw28-pgx8": "digest",
     "GHSA-9pg5-8c7x-5hfx": "digest",
+    "GHSA-9pjj-f9g5-3x4c": "digest",
     "GHSA-9ppj-qmqm-q256": "digest",
     "GHSA-9q82-xgwf-vj6h": "digest",
     "GHSA-9qc3-h48f-7h96": "digest",
@@ -5737,6 +5754,7 @@
     "GHSA-mxcg-2f2x-4q92": "digest",
     "GHSA-p293-qw3h-jr36": "digest",
     "GHSA-p34h-wq7j-h5v6": "digest",
+    "GHSA-p34v-m2gp-w3jm": "digest",
     "GHSA-p3c6-wpxw-w7mx": "doesn't affect the registry's versions",
     "GHSA-p3jp-9v83-76w9": "digest",
     "GHSA-p3m5-59mp-jv5r": "digest",
@@ -5788,6 +5806,7 @@
     "GHSA-pmwg-cvhr-8vh7": "digest",
     "GHSA-pp6c-gr5w-3c5g": "digest",
     "GHSA-pp9g-47g3-f789": "doesn't affect the registry's versions",
+    "GHSA-ppcp-hx2h-fm35": "digest",
     "GHSA-ppp5-5v6c-4jwp": "digest",
     "GHSA-pq67-2wwv-3xjx": "digest",
     "GHSA-pq67-6m6q-mj2v": "digest",
@@ -6148,6 +6167,7 @@
     "GHSA-x8rm-f576-gq67": "digest",
     "GHSA-x94g-w73q-hpcw": "digest",
     "GHSA-x97p-jq2g-jp4f": "digest",
+    "GHSA-x9cq-f669-vrr4": "digest",
     "GHSA-x9r2-wh7w-h4qc": "digest",
     "GHSA-xcgm-r5h9-7989": "digest",
     "GHSA-xcq7-p3pf-p88h": "digest",
@@ -201665,6 +201685,624 @@
       "why": "the source rates it unrated.",
       "weak": "it isn't critical, and nothing says it's being used in attacks",
       "found": "2026-12-20T13:44:24.087260599Z"
+    },
+    {
+      "id": "GHSA-7jvc-qfpw-85g2",
+      "aliases": [
+        "CVE-2026-46672"
+      ],
+      "source": "GitHub's advisories for actualbudget/actual",
+      "title": "CSV formula injection vulnerability in Actual Budget",
+      "link": "https://github.com/actualbudget/actual/security/advisories/GHSA-7jvc-qfpw-85g2",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.1",
+        "26.10.0-roostack.2",
+        "26.10.0-roostack.3"
+      ],
+      "fixed": "26.11.0-roostack.1",
+      "fixed_upstream": "\u003e= 26.11.0",
+      "ranges": [
+        "\u003e= 26.6.0, \u003c 26.11.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0.00184,
+      "severity": "low",
+      "why": "the source rates it medium.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:44:57.833258249Z"
+    },
+    {
+      "id": "GHSA-ppcp-hx2h-fm35",
+      "source": "GitHub's advisories for actualbudget/actual",
+      "title": "Actual Budget: One-time OAuth authorization codes logged verbatim to stdout via requestLoggerMiddleware",
+      "link": "https://github.com/actualbudget/actual/security/advisories/GHSA-ppcp-hx2h-fm35",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.1",
+        "26.10.0-roostack.2",
+        "26.10.0-roostack.3"
+      ],
+      "fixed": "26.11.0-roostack.1",
+      "fixed_upstream": "\u003e= 26.11.0",
+      "ranges": [
+        "\u003c 26.11.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:44:57.8332344Z"
+    },
+    {
+      "id": "GHSA-97j5-6g5r-42v5",
+      "source": "GitHub's advisories for actualbudget/actual",
+      "title": "Actual Budget: SSRF Guard Bypass via IPv6 Transition Addresses (NAT64/6to4/Teredo)",
+      "link": "https://github.com/actualbudget/actual/security/advisories/GHSA-97j5-6g5r-42v5",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.1",
+        "26.10.0-roostack.2",
+        "26.10.0-roostack.3"
+      ],
+      "fixed": "26.11.0-roostack.1",
+      "fixed_upstream": "\u003e= 26.11.0",
+      "ranges": [
+        "\u003c 26.11.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:44:57.833269636Z"
+    },
+    {
+      "id": "GHSA-7fr5-fjj8-hwjq",
+      "source": "GitHub's advisories for actualbudget/actual",
+      "title": "Actual Budget: Cloud Sync Import Trusts Remote `metadata.id` and Overwrites Existing Local Budgets",
+      "link": "https://github.com/actualbudget/actual/security/advisories/GHSA-7fr5-fjj8-hwjq",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.1",
+        "26.10.0-roostack.2",
+        "26.10.0-roostack.3"
+      ],
+      "fixed": "26.11.0-roostack.1",
+      "fixed_upstream": "\u003e= 26.11.0",
+      "ranges": [
+        "\u003c 26.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 8.7
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in (CVSS 8.7).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:44:57.833275048Z"
+    },
+    {
+      "id": "GHSA-7pf2-w24j-p6h2",
+      "source": "GitHub's advisories for actualbudget/actual",
+      "title": "Actual Budget: Actual Desktop Arbitrary External Protocol Launch via User-Controlled Note Links",
+      "link": "https://github.com/actualbudget/actual/security/advisories/GHSA-7pf2-w24j-p6h2",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.1",
+        "26.10.0-roostack.2",
+        "26.10.0-roostack.3"
+      ],
+      "fixed": "26.11.0-roostack.1",
+      "fixed_upstream": "\u003e= 26.11.0",
+      "ranges": [
+        "\u003c 26.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 4.1
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.1).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:44:57.833282402Z"
+    },
+    {
+      "id": "GHSA-7363-3qq5-2frj",
+      "source": "GitHub's advisories for actualbudget/actual",
+      "title": "Actual Budget: Password change does not revoke existing session tokens",
+      "link": "https://github.com/actualbudget/actual/security/advisories/GHSA-7363-3qq5-2frj",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.1",
+        "26.10.0-roostack.2",
+        "26.10.0-roostack.3"
+      ],
+      "fixed": "26.11.0-roostack.1",
+      "fixed_upstream": "\u003e= 26.11.0",
+      "ranges": [
+        "\u003c 26.11.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:44:57.833290403Z"
+    },
+    {
+      "id": "GHSA-p34v-m2gp-w3jm",
+      "source": "GitHub's advisories for actualbudget/actual",
+      "title": "Actual Budget: A Commerzbank payee name made of spaces hangs the whole sync server",
+      "link": "https://github.com/actualbudget/actual/security/advisories/GHSA-p34v-m2gp-w3jm",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.1",
+        "26.10.0-roostack.2",
+        "26.10.0-roostack.3"
+      ],
+      "fixed": "26.11.0-roostack.1",
+      "fixed_upstream": "\u003e= 26.11.0",
+      "ranges": [
+        "\u003c 26.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 4.8
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.8).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:44:57.833294151Z"
+    },
+    {
+      "id": "GHSA-3jjw-2hq7-mmm2",
+      "source": "GitHub's advisories for actualbudget/actual",
+      "title": "Actual Budget: Unauthenticated denial of service via a single HTTP request",
+      "link": "https://github.com/actualbudget/actual/security/advisories/GHSA-3jjw-2hq7-mmm2",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.1",
+        "26.10.0-roostack.2",
+        "26.10.0-roostack.3"
+      ],
+      "fixed": "26.11.0-roostack.1",
+      "fixed_upstream": "\u003e= 26.11.0",
+      "ranges": [
+        "\u003c 26.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 7.5
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in (CVSS 7.5).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:44:57.833302296Z"
+    },
+    {
+      "id": "GHSA-x9cq-f669-vrr4",
+      "source": "GitHub's advisories for dani-garcia/vaultwarden",
+      "title": "Vaultwarden: Unauthenticated remote memory exhaustion via icon cookie jar (DoS)",
+      "link": "https://github.com/dani-garcia/vaultwarden/security/advisories/GHSA-x9cq-f669-vrr4",
+      "package": "vaultwarden",
+      "affected": [
+        "1.34.3-roostack.1",
+        "1.34.3-roostack.2",
+        "1.37.4-roostack.1",
+        "1.37.4-roostack.2",
+        "1.37.4-roostack.3",
+        "1.37.4-roostack.4",
+        "1.37.4-roostack.5"
+      ],
+      "fixed": "1.37.5-roostack.1",
+      "fixed_upstream": "\u003e= 1.37.5",
+      "ranges": [
+        "\u003e= 1.22.0, \u003c= 1.37.4"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 5.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 5.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:15.819920315Z"
+    },
+    {
+      "id": "GHSA-9pjj-f9g5-3x4c",
+      "source": "GitHub's advisories for dani-garcia/vaultwarden",
+      "title": "Vaultwarden: Out-of-range emergency access wait time stalls automatic approval of other recoveries",
+      "link": "https://github.com/dani-garcia/vaultwarden/security/advisories/GHSA-9pjj-f9g5-3x4c",
+      "package": "vaultwarden",
+      "affected": [
+        "1.34.3-roostack.1",
+        "1.34.3-roostack.2",
+        "1.37.4-roostack.1",
+        "1.37.4-roostack.2",
+        "1.37.4-roostack.3",
+        "1.37.4-roostack.4",
+        "1.37.4-roostack.5"
+      ],
+      "fixed": "1.37.5-roostack.1",
+      "fixed_upstream": "\u003e= 1.37.5",
+      "ranges": [
+        "\u003e= 1.23.0, \u003c= 1.37.4"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:15.819940289Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156327",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156327 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156327",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.144864159Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156328",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156328 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156328",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.224013931Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156329",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156329 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156329",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.300205043Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156330",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156330 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156330",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.382947333Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156331",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156331 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156331",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.455442753Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156332",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156332 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156332",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.523317351Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156333",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156333 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156333",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.703368231Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156334",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156334 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156334",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.776500874Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-156335",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-156335 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-156335",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-20T22:45:48.849101145Z"
     }
   ]
 }
