@@ -1,6 +1,13 @@
 # Immich: several containers, its own Postgres image, Redis, optional
-# machine learning, GPU, large media. Image digests looked up 2026-12-18;
-# the database image is the one Immich 3.3.3's own compose file pins.
+# machine learning, GPU, large media. Image digests looked up 2026-12-18
+# (Postgres 19's 2026-12-20).
+#
+# Immich 4 changes three things here: Postgres 19 (from 14), a cache
+# folder, and settings from environment variables, which single sign-on
+# now uses instead of a hook and a kept key. Postgres 14's data isn't
+# upgraded: no lab ran Immich yet (the maintainer, 2026-12-20), so an
+# Immich installed with an earlier version won't start its database.
+# The next Postgres version will use Immich's -upgrade image instead.
 schema: roostack/v1alpha1
 name: immich
 title: Immich
@@ -36,14 +43,6 @@ settings:
     type: secret
     min_length: 8
     install_only: true           # deleted once the install hooks succeed
-  # A key Immich makes at install, which can only read and change Immich's
-  # settings: single sign-on's hook sets Immich's sign-in with it (Immich
-  # takes it only through its API). Roostack keeps it like a password.
-  - key: settings_key
-    title: Roostack's key to Immich's settings
-    description: Immich makes it at install, so Roostack can set up single sign-on. It can only read and change Immich's settings, and is never shown.
-    type: secret
-    from_hook: true
   - key: machine_learning
     title: Smart search and face recognition
     description: Uses more CPU and RAM (~1-2 GB)
@@ -63,14 +62,17 @@ containers:
       DB_USERNAME: "{{ .Databases.main.User }}"
       DB_DATABASE_NAME: "{{ .Databases.main.Name }}"
       REDIS_HOSTNAME: "{{ .Databases.cache.Host }}"
-      IMMICH_MACHINE_LEARNING_ENABLED: "{{ .Settings.machine_learning }}"
-      IMMICH_MACHINE_LEARNING_URL: 'http://{{ (index .Containers "machine-learning").Host }}:3003'
+      # Immich 4's settings from environment variables: each one is
+      # locked in Immich's Administration, with the variable's name.
+      IMMICH_CONFIG_MACHINE_LEARNING_ENABLED: "{{ .Settings.machine_learning }}"
+      IMMICH_CONFIG_MACHINE_LEARNING_URLS: 'http://{{ (index .Containers "machine-learning").Host }}:3003'
     secrets:
       DB_PASSWORD: databases.main.password   # created by Roostack
     mounts:
       - { storage: library, path: /data }
       - { storage: thumbs,  path: /data/thumbs }
       - { storage: encoded, path: /data/encoded-video }
+      - { storage: cache,   path: /cache }
     devices:
       - gpu: intel               # abstract; Roostack maps /dev/dri and groups
         when: "{{ .Settings.hardware_acceleration }}"
@@ -103,14 +105,23 @@ storage:
   model-cache:
     title: Smart search models
     class: replaceable           # ML models, downloaded again when needed
+  cache:
+    title: Downloaded data
+    class: replaceable           # Immich will download it again (place names, first)
 
 databases:
   main:
     type: postgres
-    image: ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@sha256:bcf63357191b76a916ae5eb93464d65c07511da41e3bf7a8416db519b40b1c23
+    image: ghcr.io/immich-app/postgres:19-vectorchord1.5.0@sha256:a1c18549fff597b92a7b7dbe25aac3f0a284195b2ca49d89a5fb15a1a226e0c3
     quadlet:                     # raw Quadlet passthrough
       Container:
         ShmSize: 128m
+        # Postgres 18 and later keep their data in a folder below the
+        # mount (Immich's entrypoint picks /var/lib/postgresql/data/19),
+        # which its postgres user can't reach: Roostack's folder for it is
+        # the container's root's, mode 0750. In the mount itself, as with
+        # Postgres 14, the entrypoint makes it postgres's (ASSUMPTIONS I1).
+        Environment: PGDATA=/var/lib/postgresql/data
   cache:
     type: redis                  # the valkey image by default
     backup: false                # job queue only, safe to lose
@@ -145,121 +156,6 @@ hooks:
         req.on('error', (e) => { console.error('Immich is not answering yet:', e.message); process.exit(1) })
         req.end(body)
 
-  # A key for Roostack, which can only read and change Immich's settings
-  # (for single sign-on). It prints the key, and only the key, on standard
-  # output, which Roostack keeps as settings_key; everything else goes to
-  # standard error, the log. An older key named Roostack is deleted first,
-  # so Immich holds one. The Connect action below runs the same script.
-  - on: install
-    title: Make a key for Roostack
-    container: server
-    env:
-      ADMIN_EMAIL: "{{ .Settings.admin_email }}"
-    secrets:
-      ADMIN_PASSWORD: admin_password
-    saves: settings_key
-    command: &make-key
-      - node
-      - -e
-      - |
-        const http = require('node:http')
-        const call = (method, path, body, headers = {}) => new Promise((resolve, reject) => {
-          const data = body === undefined ? '' : JSON.stringify(body)
-          const req = http.request({ host: '127.0.0.1', port: 2283, path, method,
-            headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ...headers } }, (res) => {
-            let out = ''
-            res.on('data', (c) => { out += c })
-            res.on('end', () => { let json = null; try { json = JSON.parse(out) } catch {}; resolve({ status: res.statusCode, json }) })
-          })
-          req.on('error', reject)
-          req.end(data)
-        })
-        const fail = (what, r) => { console.error(what, r.status, String((r.json && r.json.message) || '')); process.exit(1) }
-        ;(async () => {
-          const login = await call('POST', '/api/auth/login', { email: process.env.ADMIN_EMAIL, password: process.env.ADMIN_PASSWORD })
-          if (login.status !== 201 || !login.json || !login.json.accessToken) fail('Signing in as the administrator failed:', login)
-          if (!login.json.isAdmin) { console.error(process.env.ADMIN_EMAIL + " isn't Immich's administrator."); process.exit(1) }
-          const auth = { Authorization: 'Bearer ' + login.json.accessToken }
-          const keys = await call('GET', '/api/api-keys', undefined, auth)
-          for (const k of (keys.json || [])) {
-            if (k.name === 'Roostack') await call('DELETE', '/api/api-keys/' + k.id, undefined, auth)
-          }
-          const made = await call('POST', '/api/api-keys', { name: 'Roostack', permissions: ['adminConfig.read', 'adminConfig.update'] }, auth)
-          if (made.status !== 201 || !made.json || !made.json.secret) fail('Making the key failed:', made)
-          await call('POST', '/api/auth/logout', undefined, auth)
-          console.error("Made a key named Roostack, which can only read and change Immich's settings.")
-          process.stdout.write(made.json.secret + '\n')
-        })().catch((e) => { console.error('Immich is not answering yet:', e.message); process.exit(1) })
-
-  # For an Immich installed before Roostack kept a key, or whose key is
-  # gone (deleted in Immich, say): the Single sign-on card offers it.
-  - on: action
-    name: connect
-    title: Connect Roostack to Immich
-    description: Makes a key Roostack keeps, which can only read and change Immich's settings, so Roostack can set up single sign-on. Type Immich's administrator email and password once; Roostack keeps only the key.
-    container: server
-    inputs:
-      - { key: email, title: Administrator email, type: string }
-      - { key: password, title: Administrator password, type: secret }
-    env:
-      ADMIN_EMAIL: "{{ .Inputs.email }}"
-    secrets:
-      ADMIN_PASSWORD: inputs.password
-    saves: settings_key
-    command: *make-key
-
-  # Single sign-on (SPEC.md §5.2): Immich keeps its sign-in settings in its
-  # database, changed only through its API, all of them at once: read them,
-  # change the OAuth part, write them back. Safe to run again. Off turns
-  # Immich's OAuth off and forgets the secret; accounts it made keep their
-  # photos, and their owners need a password (Immich's Administration).
-  - on: sso
-    title: Set Immich's sign-in
-    container: server
-    env:
-      ISSUER: "{{ .SSO.Issuer }}"
-      CLIENT_ID: "{{ .SSO.ClientID }}"
-      BUTTON: "{{ .SSO.ButtonText }}"
-    secrets:
-      API_KEY: settings_key
-      CLIENT_SECRET: sso.client_secret
-    command:
-      - node
-      - -e
-      - |
-        const http = require('node:http')
-        const call = (method, path, body) => new Promise((resolve, reject) => {
-          const data = body === undefined ? '' : JSON.stringify(body)
-          const req = http.request({ host: '127.0.0.1', port: 2283, path, method,
-            headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), 'x-api-key': process.env.API_KEY } }, (res) => {
-            let out = ''
-            res.on('data', (c) => { out += c })
-            res.on('end', () => { let json = null; try { json = JSON.parse(out) } catch {}; resolve({ status: res.statusCode, json }) })
-          })
-          req.on('error', reject)
-          req.end(data)
-        })
-        const fail = (what, r) => { console.error(what, r.status, String((r.json && r.json.message) || '')); process.exit(1) }
-        ;(async () => {
-          const got = await call('GET', '/api/admin/config')
-          if (got.status !== 200 || !got.json || !got.json.oauth) fail("Reading Immich's settings failed:", got)
-          const config = got.json
-          if (process.env.ROOSTACK_SSO === 'on') {
-            Object.assign(config.oauth, { enabled: true, issuerUrl: process.env.ISSUER, clientId: process.env.CLIENT_ID,
-              clientSecret: process.env.CLIENT_SECRET, scope: 'openid email profile groups', buttonText: process.env.BUTTON,
-              autoRegister: true, autoLaunch: false, roleClaim: 'groups', signingAlgorithm: 'RS256',
-              tokenEndpointAuthMethod: 'client_secret_post' })
-          } else if (!config.oauth.enabled && !config.oauth.clientSecret) {
-            console.log('Immich has no single sign-on to turn off.')
-            return
-          } else {
-            Object.assign(config.oauth, { enabled: false, clientSecret: '' })
-          }
-          const put = await call('PUT', '/api/admin/config', config)
-          if (put.status !== 200) fail("Changing Immich's settings failed:", put)
-          console.log(process.env.ROOSTACK_SSO === 'on' ? "Immich's sign-in now uses the lab's sign-in page." : "Immich's single sign-on is off.")
-        })().catch((e) => { console.error('Immich is not answering yet:', e.message); process.exit(1) })
-
 routes:
   web:
     container: server
@@ -271,10 +167,12 @@ routes:
       login_paths:
         - /api/auth/login
 
-# Single sign-on (SPEC.md §5.2): set through Immich's API by the sso hook
-# above, with the key Roostack keeps. Immich links an account with the same
-# email (its administrator, made at install) and makes the rest at first
-# sign-in; "admin" in the groups claim makes someone Immich's admin.
+# Single sign-on (SPEC.md §5.2): Immich 4's settings from environment
+# variables, set only while it's on, which override what's saved in
+# Immich's database and are locked in its Administration. Immich links an
+# account with the same email (its administrator, made at install) and
+# makes the rest at first sign-in; "admin" in the groups claim makes
+# someone Immich's admin. Turning it on or off will restart Immich's server.
 sso:
   oidc:
     route: web
@@ -282,4 +180,19 @@ sso:
     start_path: /auth/login?autoLaunch=1  # Immich's login page starts it at once
     redirect_uris: ["app.immich:///oauth-callback"]   # Immich's phone app
     groups: { users: user, admins: admin }
+  env:
+    server:
+      IMMICH_CONFIG_OAUTH_ENABLED: "true"
+      IMMICH_CONFIG_OAUTH_ISSUER_URL: "{{ .SSO.Issuer }}"
+      IMMICH_CONFIG_OAUTH_CLIENT_ID: "{{ .SSO.ClientID }}"
+      IMMICH_CONFIG_OAUTH_SCOPE: openid email profile groups
+      IMMICH_CONFIG_OAUTH_BUTTON_TEXT: "{{ .SSO.ButtonText }}"
+      IMMICH_CONFIG_OAUTH_AUTO_REGISTER: "true"
+      IMMICH_CONFIG_OAUTH_AUTO_LAUNCH: "false"
+      IMMICH_CONFIG_OAUTH_ROLE_CLAIM: groups
+      IMMICH_CONFIG_OAUTH_SIGNING_ALGORITHM: RS256
+      IMMICH_CONFIG_OAUTH_TOKEN_ENDPOINT_AUTH_METHOD: client_secret_post
+  secrets:
+    server:
+      IMMICH_CONFIG_OAUTH_CLIENT_SECRET: sso.client_secret
   note: Immich's phone app signs in with single sign-on too; API keys stay Immich's own.
