@@ -31,7 +31,7 @@ about:
     it's back, so keep a second DNS server in the router only if you accept that it lets ads through.
 built_with: [go]
 requires:
-  roostack: "0.1.15"              # .Lab.HomeNames
+  roostack: "0.2.0"               # .Lab.HomeNames
 
 settings:
   - key: admin_password

@@ -28,7 +28,7 @@ about:
     it lets ads through.
 built_with: [c, php]
 requires:
-  roostack: "0.1.15"              # .Lab.HomeNames
+  roostack: "0.2.0"               # .Lab.HomeNames
 
 settings:
   - key: admin_password
