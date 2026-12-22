@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T09:29:14.753425601Z",
+  "last_run": "2026-12-22T17:10:14.017263215Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -5505,6 +5505,7 @@
     "GHSA-fxqj-rqcc-2cmp": "digest",
     "GHSA-fxw3-8676-67fm": "digest",
     "GHSA-fxxr-gqx3-p253": "drafted 2026-0041",
+    "GHSA-g326-5q8j-fcjv": "digest",
     "GHSA-g357-x5c3-c72p": "digest",
     "GHSA-g38m-r43w-p2q7": "digest",
     "GHSA-g3cq-j2xw-wf74": "digest",
@@ -5610,6 +5611,7 @@
     "GHSA-hcx6-2vmx-xm7p": "digest",
     "GHSA-hf55-9cwq-2x64": "doesn't affect the registry's versions",
     "GHSA-hffm-xvc3-vprc": "digest",
+    "GHSA-hfhq-7frc-jjgr": "digest",
     "GHSA-hfvc-g4fc-pqhx": "digest",
     "GHSA-hfxv-24rg-xrqf": "digest",
     "GHSA-hfxx-qc34-gqcw": "digest",
@@ -15136,6 +15138,68 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-22T09:30:09.372793247Z"
+    },
+    {
+      "id": "GHSA-hfhq-7frc-jjgr",
+      "source": "GitHub's advisories for root-gg/plik",
+      "title": "Plik: UploadWhitelist can be bypassed with a forged source IP header",
+      "link": "https://github.com/root-gg/plik/security/advisories/GHSA-hfhq-7frc-jjgr",
+      "package": "plik",
+      "affected": [
+        "1.4.3-roostack.1",
+        "1.4.3-roostack.2",
+        "1.4.3-roostack.3",
+        "1.4.4-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.4.5",
+      "ranges": [
+        "\u003c= 1.4.4"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T17:10:29.094760477Z"
+    },
+    {
+      "id": "GHSA-g326-5q8j-fcjv",
+      "source": "GitHub's advisories for root-gg/plik",
+      "title": "Plik: Files added to an end-to-end encrypted upload were stored unencrypted",
+      "link": "https://github.com/root-gg/plik/security/advisories/GHSA-g326-5q8j-fcjv",
+      "package": "plik",
+      "affected": [
+        "1.4.3-roostack.1",
+        "1.4.3-roostack.2",
+        "1.4.3-roostack.3",
+        "1.4.4-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.4.5",
+      "ranges": [
+        "\u003e= 1.4.0, \u003c= 1.4.4"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T17:10:29.094779201Z"
     }
   ]
 }
