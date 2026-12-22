@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T17:10:14.017263215Z",
+  "last_run": "2026-12-22T22:23:55.234190847Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -644,6 +644,7 @@
     "CVE-2026-111771": "digest",
     "CVE-2026-111943": "digest",
     "CVE-2026-111997": "digest",
+    "CVE-2026-112307": "digest",
     "CVE-2026-112366": "digest",
     "CVE-2026-112390": "digest",
     "CVE-2026-112391": "digest",
@@ -957,6 +958,7 @@
     "CVE-2026-134164": "digest",
     "CVE-2026-134165": "digest",
     "CVE-2026-134166": "digest",
+    "CVE-2026-134322": "digest",
     "CVE-2026-135388": "drafted 2026-0055",
     "CVE-2026-135389": "drafted 2026-0055",
     "CVE-2026-135390": "drafted 2026-0056",
@@ -978,6 +980,7 @@
     "CVE-2026-137200": "digest",
     "CVE-2026-137201": "digest",
     "CVE-2026-137940": "digest",
+    "CVE-2026-139876": "digest",
     "CVE-2026-139877": "drafted 2026-0072",
     "CVE-2026-140006": "digest",
     "CVE-2026-140007": "digest",
@@ -1011,6 +1014,7 @@
     "CVE-2026-140252": "digest",
     "CVE-2026-140253": "digest",
     "CVE-2026-140391": "digest",
+    "CVE-2026-141323": "digest",
     "CVE-2026-141398": "digest",
     "CVE-2026-141399": "digest",
     "CVE-2026-141400": "digest",
@@ -1076,9 +1080,20 @@
     "CVE-2026-144406": "digest",
     "CVE-2026-144407": "digest",
     "CVE-2026-144408": "digest",
+    "CVE-2026-144684": "digest",
+    "CVE-2026-144776": "drafted 2026-0072",
+    "CVE-2026-145156": "digest",
+    "CVE-2026-145158": "digest",
+    "CVE-2026-145164": "digest",
+    "CVE-2026-145165": "digest",
+    "CVE-2026-145166": "digest",
+    "CVE-2026-145167": "digest",
+    "CVE-2026-145168": "digest",
+    "CVE-2026-145650": "drafted 2026-0069",
     "CVE-2026-145808": "digest",
     "CVE-2026-14643": "digest",
     "CVE-2026-149192": "digest",
+    "CVE-2026-150361": "drafted 2026-0073",
     "CVE-2026-150442": "digest",
     "CVE-2026-150502": "digest",
     "CVE-2026-151447": "digest",
@@ -1093,6 +1108,7 @@
     "CVE-2026-154311": "digest",
     "CVE-2026-154316": "digest",
     "CVE-2026-154332": "digest",
+    "CVE-2026-154431": "digest",
     "CVE-2026-154985": "digest",
     "CVE-2026-154986": "digest",
     "CVE-2026-155477": "digest",
@@ -3249,6 +3265,7 @@
     "DEBIAN-CVE-2026-120246": "digest",
     "DEBIAN-CVE-2026-120247": "digest",
     "DEBIAN-CVE-2026-12064": "digest",
+    "DEBIAN-CVE-2026-120664": "digest",
     "DEBIAN-CVE-2026-120666": "digest",
     "DEBIAN-CVE-2026-120749": "digest",
     "DEBIAN-CVE-2026-12087": "digest",
@@ -4728,6 +4745,7 @@
     "GHSA-267c-6grr-h53f": "digest",
     "GHSA-268h-hp4c-crq3": "digest",
     "GHSA-26hh-7cqf-hhc6": "digest",
+    "GHSA-26xg-pprf-xrpv": "drafted 2026-0073",
     "GHSA-27h8-gf7j-v5hc": "digest",
     "GHSA-27p8-2357-5qqv": "digest",
     "GHSA-27r3-jxmh-p828": "digest",
@@ -4847,6 +4865,7 @@
     "GHSA-3xgq-45jj-v275": "digest",
     "GHSA-3xpg-4rpp-hhhm": "digest",
     "GHSA-3xq5-wjfh-ppjc": "digest",
+    "GHSA-42h4-gpjh-8xhf": "digest",
     "GHSA-42h9-826w-cgv3": "digest",
     "GHSA-42vr-xj54-vc7v": "digest",
     "GHSA-4374-p667-p6c8": "digest",
@@ -4985,6 +5004,7 @@
     "GHSA-5p4m-2wfm-xmqj": "digest",
     "GHSA-5pv8-vvhc-h7jv": "digest",
     "GHSA-5pvv-vjm6-v952": "doesn't affect the registry's versions",
+    "GHSA-5pwf-qwq7-cwxj": "digest",
     "GHSA-5pwr-322w-8jr4": "digest",
     "GHSA-5q59-fhxv-4r9x": "digest",
     "GHSA-5qxg-3g64-7g62": "digest",
@@ -5028,11 +5048,14 @@
     "GHSA-66ff-xgx4-vchm": "digest",
     "GHSA-66m4-5jjr-2rg5": "doesn't affect the registry's versions",
     "GHSA-66mm-25pp-rfff": "digest",
+    "GHSA-6746-99mh-37fc": "digest",
     "GHSA-677m-j7p3-52f9": "digest",
     "GHSA-67c8-pqhq-4rmx": "digest",
     "GHSA-67hx-6x53-jw92": "digest",
     "GHSA-67mh-4wv8-2f99": "digest",
+    "GHSA-67qx-9g9r-35qr": "digest",
     "GHSA-67wp-ghc2-fw2g": "digest",
+    "GHSA-67xj-gfww-g738": "digest",
     "GHSA-685m-2w69-288q": "digest",
     "GHSA-6889-vf6x-f3g5": "digest",
     "GHSA-68fv-2mgg-jv7q": "digest",
@@ -5219,6 +5242,7 @@
     "GHSA-8fx7-8jr8-84rv": "digest",
     "GHSA-8g5g-8vmr-9782": "digest",
     "GHSA-8g5w-8wjf-8gmg": "digest",
+    "GHSA-8g6g-w2rq-xcmc": "digest",
     "GHSA-8g74-7x2p-wc6m": "doesn't affect the registry's versions",
     "GHSA-8g99-g36h-5p2w": "digest",
     "GHSA-8gc5-j5rx-235r": "digest",
@@ -5437,6 +5461,7 @@
     "GHSA-f3mh-rxg3-f5g2": "digest",
     "GHSA-f3ph-5p6j-34xr": "digest",
     "GHSA-f3qw-qg77-hmm4": "doesn't affect the registry's versions",
+    "GHSA-f3vc-4w2g-4762": "digest",
     "GHSA-f4gw-2p7v-4548": "digest",
     "GHSA-f596-whhp-79r4": "digest",
     "GHSA-f598-mfpv-gmfx": "digest",
@@ -5463,6 +5488,7 @@
     "GHSA-fc5w-88r3-f59w": "digest",
     "GHSA-fc9g-5qg7-mf45": "digest",
     "GHSA-fch4-3c6x-j4gc": "digest",
+    "GHSA-fchq-xxfc-3c5m": "digest",
     "GHSA-fcq7-f2fm-cm85": "digest",
     "GHSA-ffc3-869f-jxw9": "digest",
     "GHSA-fff3-xpx8-wvvv": "digest",
@@ -5691,6 +5717,7 @@
     "GHSA-jfc7-64v2-mr8c": "digest",
     "GHSA-jfhm-5ghh-2f97": "digest",
     "GHSA-jg22-mg44-37j8": "digest",
+    "GHSA-jg5c-8mvg-5wph": "drafted 2026-0069",
     "GHSA-jg86-v3jv-hrpm": "digest",
     "GHSA-jggg-4jg4-v7c6": "digest",
     "GHSA-jh2m-fhpj-3vr7": "digest",
@@ -5765,6 +5792,7 @@
     "GHSA-m978-hrwp-8xg5": "digest",
     "GHSA-m99w-x7hq-7vfj": "digest",
     "GHSA-m9gg-hp2v-232j": "digest",
+    "GHSA-mc5p-3gj7-h877": "drafted 2026-0072",
     "GHSA-mcj8-r9mp-w47p": "digest",
     "GHSA-mf5v-w3w3-f6cg": "digest",
     "GHSA-mf69-7pqq-86vx": "digest",
@@ -5877,6 +5905,7 @@
     "GHSA-prgh-xp8r-p3m5": "digest",
     "GHSA-pv5w-4p9q-p3v2": "digest",
     "GHSA-pvjf-7jrm-6w9g": "doesn't affect the registry's versions",
+    "GHSA-pvqx-4ghw-x6gp": "digest",
     "GHSA-pw86-h8fm-j323": "digest",
     "GHSA-pw9m-5jxm-xr6h": "digest",
     "GHSA-pw9p-v7r6-gx4p": "digest",
@@ -5907,6 +5936,7 @@
     "GHSA-q69g-f4f5-v8m7": "digest",
     "GHSA-q6h2-pfjj-xmc9": "digest",
     "GHSA-q6x5-8v7m-xcrf": "digest",
+    "GHSA-q747-mqgr-4gh7": "digest",
     "GHSA-q7gw-24fr-5p69": "digest",
     "GHSA-q7pp-wcgr-pffx": "digest",
     "GHSA-q7qp-rjg7-q26m": "digest",
@@ -5966,6 +5996,7 @@
     "GHSA-qwph-4952-7xr6": "digest",
     "GHSA-qwx4-wcv4-mpcv": "digest",
     "GHSA-qx2v-qp2m-jg93": "digest",
+    "GHSA-qx47-vpjg-465w": "digest",
     "GHSA-qxg6-89mg-rqv8": "digest",
     "GHSA-qxhj-xxq3-m4w2": "digest",
     "GHSA-qxp5-gwg8-xv66": "digest",
@@ -6262,6 +6293,7 @@
     "GHSA-xmfc-hqq8-33wh": "doesn't affect the registry's versions",
     "GHSA-xmfg-f9cm-w86q": "digest",
     "GHSA-xmj3-9gf7-h52w": "digest",
+    "GHSA-xmww-55xg-h3vc": "digest",
     "GHSA-xp26-3454-mjgp": "digest",
     "GHSA-xpv3-w29h-x7cv": "digest",
     "GHSA-xq3m-2v4x-88gg": "digest",
@@ -7898,6 +7930,7 @@
     "USN-9851-1": "digest",
     "USN-9884-1": "digest",
     "USN-9886-1": "digest",
+    "USN-9889-1": "digest",
     "X41-2026-002": "digest",
     "codeberg.org/forgejo/forgejo@v15.0.13": "digest",
     "codeberg.org/forgejo/forgejo@v15.0.14": "digest",
@@ -9561,12 +9594,14 @@
     "CVE-2026-134624",
     "CVE-2026-136716",
     "CVE-2026-136858",
+    "CVE-2026-138442",
     "CVE-2026-139934",
     "CVE-2026-140097",
     "CVE-2026-142119",
     "CVE-2026-142383",
     "CVE-2026-142748",
     "CVE-2026-144435",
+    "CVE-2026-145459",
     "CVE-2026-145693",
     "CVE-2026-145705",
     "CVE-2026-145717",
@@ -15200,6 +15235,3917 @@
       "why": "the source rates it medium.",
       "weak": "it isn't critical, and nothing says it's being used in attacks",
       "found": "2026-12-22T17:10:29.094779201Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.0.1 in its image",
+      "title": "Audiobookshelf: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.0.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.0.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712352371Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Docmost: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712359505Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Ghost: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.71236232Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "HedgeDoc: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712375755Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Immich: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.71238922Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kan: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "kan",
+      "affected": [
+        "0.7.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712397996Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kaneo: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712400421Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Outline: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712404598Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Papra: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712407444Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Uptime Kuma: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712409948Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@2.8.0 in its image",
+      "title": "Wiki.js 2: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 2.8.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@2.8.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712415709Z"
+    },
+    {
+      "id": "GHSA-42h4-gpjh-8xhf",
+      "aliases": [
+        "CVE-2026-145165"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Wiki.js: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01365,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.712418404Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "Actual Budget: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1",
+        "26.12.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007384375Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.1 in its image",
+      "title": "AFFiNE: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007389454Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "Audiobookshelf: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007391398Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.1 in its image",
+      "title": "Ghost: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007395045Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "HedgeDoc: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.00740355Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "Immich: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007407147Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "Jotty: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1",
+        "1.31.0-roostack.1",
+        "1.32.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007416835Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "Kaneo: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.00741934Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.1 in its image",
+      "title": "Linkwarden: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007422055Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "Outline: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007424469Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "Papra: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007426463Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.1 in its image",
+      "title": "Uptime Kuma: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007428747Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.4 in its image",
+      "title": "Wiki.js 2: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.00743579Z"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "aliases": [
+        "CVE-2026-144684"
+      ],
+      "source": "OSV, for pkg:npm/postcss-selector-parser@7.1.6 in its image",
+      "title": "Wiki.js: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion (in postcss-selector-parser 7.1.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-67xj-gfww-g738",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "postcss-selector-parser 7.1.8",
+      "purl": "pkg:npm/postcss-selector-parser@7.1.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01124,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.007444937Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.0.1 in its image",
+      "title": "Audiobookshelf: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.0.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.0.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.940483231Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Docmost: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.940489132Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Ghost: domutils: Nested feed items multiply media objects in getFeed() (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.940492148Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "HedgeDoc: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.94050416Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Immich: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.940507737Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kan: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "kan",
+      "affected": [
+        "0.7.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.940512015Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kaneo: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.94051487Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Outline: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.940517004Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Papra: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.940518607Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Uptime Kuma: domutils: Nested feed items multiply media objects in getFeed() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.94052042Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@2.8.0 in its image",
+      "title": "Wiki.js 2: domutils: Nested feed items multiply media objects in getFeed() (in domutils 2.8.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@2.8.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.94052553Z"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "aliases": [
+        "CVE-2026-145164"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Wiki.js: domutils: Nested feed items multiply media objects in getFeed() (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-67qx-9g9r-35qr",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.01077,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.940528185Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.0.1 in its image",
+      "title": "Audiobookshelf: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.0.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.0.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145285656Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Docmost: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145291417Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Ghost: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145295074Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "HedgeDoc: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.14530908Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Immich: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145312686Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kan: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "kan",
+      "affected": [
+        "0.7.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145318116Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kaneo: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145319309Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Outline: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145322976Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Papra: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145329778Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Uptime Kuma: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145333144Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@2.8.0 in its image",
+      "title": "Wiki.js 2: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 2.8.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@2.8.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.145342482Z"
+    },
+    {
+      "id": "GHSA-f3vc-4w2g-4762",
+      "aliases": [
+        "CVE-2026-145167"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Wiki.js: domutils: Deeply nested documents overflow the call stack during text extraction (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-f3vc-4w2g-4762",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01053,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.1453469Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.0.1 in its image",
+      "title": "Audiobookshelf: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.0.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.0.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.788974526Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Docmost: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.788980918Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Ghost: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.788984174Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "HedgeDoc: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.78899825Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Immich: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.789002288Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kan: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "kan",
+      "affected": [
+        "0.7.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.789007498Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kaneo: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.789009231Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Outline: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.789011826Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Papra: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.789013669Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Uptime Kuma: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.789017306Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@2.8.0 in its image",
+      "title": "Wiki.js 2: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 2.8.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@2.8.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.789026593Z"
+    },
+    {
+      "id": "GHSA-5pwf-qwq7-cwxj",
+      "aliases": [
+        "CVE-2026-145166"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Wiki.js: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5pwf-qwq7-cwxj",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.789029919Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Docmost: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644186529Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Ghost: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644190806Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "HedgeDoc: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644205393Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Immich: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644210543Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kan: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "kan",
+      "affected": [
+        "0.7.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644215723Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kaneo: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644216975Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Outline: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644219139Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Papra: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644250778Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Uptime Kuma: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644254495Z"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "aliases": [
+        "CVE-2026-145168"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Wiki.js: domutils: Deeply nested documents make find() and findAll() take quadratic time (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qx47-vpjg-465w",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00971,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.644261838Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.0.1 in its image",
+      "title": "Audiobookshelf: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.0.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.0.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.494994942Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Docmost: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495007455Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Ghost: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495012164Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "HedgeDoc: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495033513Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Immich: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495038192Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kan: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "kan",
+      "affected": [
+        "0.7.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495044224Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Kaneo: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495045586Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Outline: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495048081Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Papra: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495049884Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@3.2.2 in its image",
+      "title": "Uptime Kuma: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 3.2.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@3.2.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495052008Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@2.8.0 in its image",
+      "title": "Wiki.js 2: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 2.8.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@2.8.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495058079Z"
+    },
+    {
+      "id": "GHSA-pvqx-4ghw-x6gp",
+      "aliases": [
+        "CVE-2026-145158"
+      ],
+      "source": "OSV, for pkg:npm/domutils@4.0.2 in its image",
+      "title": "Wiki.js: domutils: Comparing the positions of deeply nested nodes takes quadratic time (in domutils 4.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-pvqx-4ghw-x6gp",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "domutils 4.1.0",
+      "purl": "pkg:npm/domutils@4.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00882,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.495060784Z"
+    },
+    {
+      "id": "GHSA-fchq-xxfc-3c5m",
+      "aliases": [
+        "CVE-2026-154431"
+      ],
+      "source": "OSV, for pkg:npm/hono@4.13.23 in its image",
+      "title": "Ghost: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (in hono 4.13.23)",
+      "link": "https://osv.dev/vulnerability/GHSA-fchq-xxfc-3c5m",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1"
+      ],
+      "fixed_upstream": "hono 4.13.26",
+      "purl": "pkg:npm/hono@4.13.23",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00729,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.220256061Z"
+    },
+    {
+      "id": "GHSA-fchq-xxfc-3c5m",
+      "aliases": [
+        "CVE-2026-154431"
+      ],
+      "source": "OSV, for pkg:npm/hono@4.13.18 in its image",
+      "title": "Kaneo: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (in hono 4.13.18)",
+      "link": "https://osv.dev/vulnerability/GHSA-fchq-xxfc-3c5m",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "hono 4.13.26",
+      "purl": "pkg:npm/hono@4.13.18",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00729,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.220267171Z"
+    },
+    {
+      "id": "GHSA-fchq-xxfc-3c5m",
+      "aliases": [
+        "CVE-2026-154431"
+      ],
+      "source": "OSV, for pkg:npm/hono@4.13.5 in its image",
+      "title": "Papra: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer (in hono 4.13.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-fchq-xxfc-3c5m",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "hono 4.13.26",
+      "purl": "pkg:npm/hono@4.13.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00729,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.220269876Z"
+    },
+    {
+      "id": "GHSA-q747-mqgr-4gh7",
+      "aliases": [
+        "CVE-2026-134322",
+        "CVE-2026-141323"
+      ],
+      "source": "OSV, for pkg:npm/better-auth@1.4.6 in its image",
+      "title": "Kan: better-auth: Phone numbers can be claimed before they are verified (in better-auth 1.4.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-q747-mqgr-4gh7",
+      "package": "kan",
+      "affected": [
+        "0.7.0-roostack.1"
+      ],
+      "fixed_upstream": "better-auth 1.8.0-beta.5",
+      "purl": "pkg:npm/better-auth@1.4.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00626,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.569971876Z"
+    },
+    {
+      "id": "GHSA-q747-mqgr-4gh7",
+      "aliases": [
+        "CVE-2026-134322",
+        "CVE-2026-141323"
+      ],
+      "source": "OSV, for pkg:npm/better-auth@1.7.14 in its image",
+      "title": "Kaneo: better-auth: Phone numbers can be claimed before they are verified (in better-auth 1.7.14)",
+      "link": "https://osv.dev/vulnerability/GHSA-q747-mqgr-4gh7",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "better-auth 1.8.0-beta.5",
+      "purl": "pkg:npm/better-auth@1.7.14",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00626,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.569975033Z"
+    },
+    {
+      "id": "GHSA-q747-mqgr-4gh7",
+      "aliases": [
+        "CVE-2026-134322",
+        "CVE-2026-141323"
+      ],
+      "source": "OSV, for pkg:npm/better-auth@1.6.11 in its image",
+      "title": "Papra: better-auth: Phone numbers can be claimed before they are verified (in better-auth 1.6.11)",
+      "link": "https://osv.dev/vulnerability/GHSA-q747-mqgr-4gh7",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "better-auth 1.8.0-beta.5",
+      "purl": "pkg:npm/better-auth@1.6.11",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00626,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.569978399Z"
+    },
+    {
+      "id": "GHSA-6746-99mh-37fc",
+      "aliases": [
+        "CVE-2026-139876"
+      ],
+      "source": "OSV, for pkg:npm/axios@1.20.0 in its image",
+      "title": "Actual Budget: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (in axios 1.20.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1"
+      ],
+      "fixed_upstream": "axios 1.21.0",
+      "purl": "pkg:npm/axios@1.20.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00533,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.866045284Z"
+    },
+    {
+      "id": "GHSA-6746-99mh-37fc",
+      "aliases": [
+        "CVE-2026-139876"
+      ],
+      "source": "OSV, for pkg:npm/axios@1.20.0 in its image",
+      "title": "Docmost: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (in axios 1.20.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "axios 1.21.0",
+      "purl": "pkg:npm/axios@1.20.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00533,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.866048731Z"
+    },
+    {
+      "id": "GHSA-6746-99mh-37fc",
+      "aliases": [
+        "CVE-2026-139876"
+      ],
+      "source": "OSV, for pkg:npm/axios@1.20.0 in its image",
+      "title": "Ghost: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (in axios 1.20.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1"
+      ],
+      "fixed_upstream": "axios 1.21.0",
+      "purl": "pkg:npm/axios@1.20.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00533,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.866051776Z"
+    },
+    {
+      "id": "GHSA-6746-99mh-37fc",
+      "aliases": [
+        "CVE-2026-139876"
+      ],
+      "source": "OSV, for pkg:npm/axios@1.19.0 in its image",
+      "title": "HedgeDoc: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (in axios 1.19.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4"
+      ],
+      "fixed_upstream": "axios 1.21.0",
+      "purl": "pkg:npm/axios@1.19.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00533,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.866056345Z"
+    },
+    {
+      "id": "GHSA-6746-99mh-37fc",
+      "aliases": [
+        "CVE-2026-139876"
+      ],
+      "source": "OSV, for pkg:npm/axios@1.20.0 in its image",
+      "title": "Linkwarden: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (in axios 1.20.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1"
+      ],
+      "fixed_upstream": "axios 1.21.0",
+      "purl": "pkg:npm/axios@1.20.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00533,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.866057838Z"
+    },
+    {
+      "id": "GHSA-6746-99mh-37fc",
+      "aliases": [
+        "CVE-2026-139876"
+      ],
+      "source": "OSV, for pkg:npm/axios@1.20.0 in its image",
+      "title": "Outline: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (in axios 1.20.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "axios 1.21.0",
+      "purl": "pkg:npm/axios@1.20.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00533,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.866059902Z"
+    },
+    {
+      "id": "GHSA-6746-99mh-37fc",
+      "aliases": [
+        "CVE-2026-139876"
+      ],
+      "source": "OSV, for pkg:npm/axios@1.20.0 in its image",
+      "title": "Pingvin Share X: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (in axios 1.20.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+      "package": "pingvin-share-x",
+      "affected": [
+        "2.1.1-roostack.1",
+        "2.2.0-roostack.1",
+        "2.2.1-roostack.1",
+        "2.3.0-roostack.1"
+      ],
+      "fixed_upstream": "axios 1.21.0",
+      "purl": "pkg:npm/axios@1.20.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00533,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.866061505Z"
+    },
+    {
+      "id": "GHSA-6746-99mh-37fc",
+      "aliases": [
+        "CVE-2026-139876"
+      ],
+      "source": "OSV, for pkg:npm/axios@1.20.0 in its image",
+      "title": "Wiki.js 2: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup (in axios 1.20.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "axios 1.21.0",
+      "purl": "pkg:npm/axios@1.20.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00533,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:49.866063738Z"
+    },
+    {
+      "id": "GHSA-8g6g-w2rq-xcmc",
+      "aliases": [
+        "CVE-2026-145156"
+      ],
+      "source": "OSV, for pkg:npm/sanitize-html@2.18.1 in its image",
+      "title": "Ghost: sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 (in sanitize-html 2.18.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-8g6g-w2rq-xcmc",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1"
+      ],
+      "fixed_upstream": "sanitize-html 2.18.2",
+      "purl": "pkg:npm/sanitize-html@2.18.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00532,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.077744165Z"
+    },
+    {
+      "id": "GHSA-8g6g-w2rq-xcmc",
+      "aliases": [
+        "CVE-2026-145156"
+      ],
+      "source": "OSV, for pkg:npm/sanitize-html@2.18.1 in its image",
+      "title": "Wiki.js: sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 (in sanitize-html 2.18.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-8g6g-w2rq-xcmc",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1"
+      ],
+      "fixed_upstream": "sanitize-html 2.18.2",
+      "purl": "pkg:npm/sanitize-html@2.18.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00532,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.077761507Z"
+    },
+    {
+      "id": "GHSA-xmww-55xg-h3vc",
+      "aliases": [
+        "CVE-2026-112307"
+      ],
+      "source": "OSV, for pkg:pypi/sqlparse@0.6.0 in its image",
+      "title": "Paperless-ngx: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation (in sqlparse 0.6.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-xmww-55xg-h3vc",
+      "package": "paperless-ngx",
+      "affected": [
+        "3.3.2-roostack.3",
+        "3.3.4-roostack.1",
+        "3.4.2-roostack.1",
+        "3.5.0-roostack.1",
+        "3.5.1-roostack.1",
+        "3.5.1-roostack.2"
+      ],
+      "fixed_upstream": "sqlparse 0.6.1",
+      "purl": "pkg:pypi/sqlparse@0.6.0",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00198,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.715442355Z"
+    },
+    {
+      "id": "GHSA-xmww-55xg-h3vc",
+      "aliases": [
+        "CVE-2026-112307"
+      ],
+      "source": "OSV, for pkg:pypi/sqlparse@0.6.0 in its image",
+      "title": "Seafile: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation (in sqlparse 0.6.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-xmww-55xg-h3vc",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2"
+      ],
+      "fixed_upstream": "sqlparse 0.6.1",
+      "purl": "pkg:pypi/sqlparse@0.6.0",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00198,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-22T22:24:50.715447826Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.0.20-1~deb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "AFFiNE: DEBIAN-CVE-2026-120664 (in openssl 3.0.20-1~deb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.0.20-1~deb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435874406Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7 in its image",
+      "title": "AliasVault: DEBIAN-CVE-2026-120664 (in openssl 3.5.7-1~deb13u3)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "aliasvault",
+      "affected": [
+        "0.31.1-roostack.1",
+        "0.31.2-roostack.1",
+        "0.31.3-roostack.1",
+        "0.31.4-roostack.1",
+        "0.32.0-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435877622Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.0.22-1~deb12u2?arch=amd64\u0026distro=debian-13.8 in its image",
+      "title": "Frigate: DEBIAN-CVE-2026-120664 (in openssl 3.0.22-1~deb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "frigate",
+      "affected": [
+        "0.18.2-roostack.1",
+        "0.18.3-roostack.1",
+        "0.18.4-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.0.22-1~deb12u2?arch=amd64\u0026distro=debian-13.8",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435882751Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.0.17-1~deb12u2?arch=amd64\u0026distro=debian-12.11 in its image",
+      "title": "Immich: DEBIAN-CVE-2026-120664 (in openssl 3.0.17-1~deb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.0.17-1~deb12u2?arch=amd64\u0026distro=debian-12.11",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435885106Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7 in its image",
+      "title": "Jellyfin: DEBIAN-CVE-2026-120664 (in openssl 3.5.7-1~deb13u3)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "jellyfin",
+      "affected": [
+        "12.2-roostack.2",
+        "12.4-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435895175Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8 in its image",
+      "title": "Koillection: DEBIAN-CVE-2026-120664 (in openssl 3.5.9-1~deb13u1)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1",
+        "1.8.6-roostack.1",
+        "1.8.6-roostack.2",
+        "1.8.6-roostack.3",
+        "1.8.6-roostack.4",
+        "1.9.1-roostack.1",
+        "1.9.1-roostack.2",
+        "1.9.1-roostack.3",
+        "1.9.1-roostack.4"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64\u0026distro=debian-13.8",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.43589808Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.0.22-1~deb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Linkwarden: DEBIAN-CVE-2026-120664 (in openssl 3.0.22-1~deb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.0.22-1~deb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435903941Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7 in its image",
+      "title": "Lychee: DEBIAN-CVE-2026-120664 (in openssl 3.5.7-1~deb13u3)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1",
+        "7.13.2-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435905674Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7 in its image",
+      "title": "Mealie: DEBIAN-CVE-2026-120664 (in openssl 3.5.7-1~deb13u3)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "mealie",
+      "affected": [
+        "3.29.0-roostack.3",
+        "3.29.0-roostack.4",
+        "3.30.0-roostack.1",
+        "3.31.0-roostack.1",
+        "3.31.0-roostack.2",
+        "3.32.0-roostack.1",
+        "3.33.0-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435909301Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7 in its image",
+      "title": "Outline: DEBIAN-CVE-2026-120664 (in openssl 3.5.7-1~deb13u3)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435912697Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7 in its image",
+      "title": "Paperless-ngx: DEBIAN-CVE-2026-120664 (in openssl 3.5.7-1~deb13u3)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "paperless-ngx",
+      "affected": [
+        "3.3.2-roostack.3",
+        "3.3.4-roostack.1",
+        "3.4.2-roostack.1",
+        "3.5.0-roostack.1",
+        "3.5.1-roostack.1",
+        "3.5.1-roostack.2",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1",
+        "3.6.3-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435915392Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.0.22-1~deb12u1?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-120664 (in openssl 3.0.22-1~deb12u1)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.0.22-1~deb12u1?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435920221Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7 in its image",
+      "title": "Vaultwarden: DEBIAN-CVE-2026-120664 (in openssl 3.5.7-1~deb13u3)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "vaultwarden",
+      "affected": [
+        "1.37.4-roostack.4",
+        "1.37.4-roostack.5",
+        "1.37.5-roostack.1",
+        "1.37.5-roostack.2"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64\u0026distro=debian-13.7",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435925491Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/debian/openssl@3.5.10-1~deb13u1?arch=amd64\u0026distro=debian-13.8 in its image",
+      "title": "Wiki.js: DEBIAN-CVE-2026-120664 (in openssl 3.5.10-1~deb13u1)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-120664",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "purl": "pkg:deb/debian/openssl@3.5.10-1~deb13u1?arch=amd64\u0026distro=debian-13.8",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:49.435928086Z"
+    },
+    {
+      "id": "USN-9889-1",
+      "source": "OSV, for pkg:deb/ubuntu/liberror-perl@0.17029-2?arch=all\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: liberror-perl vulnerability (in liberror-perl 0.17029-2)",
+      "link": "https://osv.dev/vulnerability/USN-9889-1",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "fixed_upstream": "liberror-perl 0.17030-1ubuntu0.26.04.1",
+      "purl": "pkg:deb/ubuntu/liberror-perl@0.17029-2?arch=all\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-22T22:24:55.065934728Z"
     }
   ]
 }
