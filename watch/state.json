@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T22:23:55.234190847Z",
+  "last_run": "2026-12-23T02:51:38.927684732Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -4843,6 +4843,7 @@
     "GHSA-3h95-x772-4765": "digest",
     "GHSA-3hm7-69hm-4hf2": "digest",
     "GHSA-3j72-p6qg-6xp7": "digest",
+    "GHSA-3jj5-g2pv-fxfj": "digest",
     "GHSA-3jjw-2hq7-mmm2": "digest",
     "GHSA-3jp2-3mrg-2vxc": "digest",
     "GHSA-3jxr-9vmj-r5cp": "digest",
@@ -4927,6 +4928,7 @@
     "GHSA-4p89-xcq8-xfhm": "digest",
     "GHSA-4pf9-5fpx-xmr6": "digest",
     "GHSA-4pg4-qvpc-4q3h": "digest",
+    "GHSA-4pr5-275x-9ppc": "digest",
     "GHSA-4pvx-fwjj-8gpc": "doesn't affect the registry's versions",
     "GHSA-4qpf-57w4-m3wc": "digest",
     "GHSA-4qv8-2p9j-2685": "digest",
@@ -5090,6 +5092,7 @@
     "GHSA-6jmv-gmv6-hjgj": "digest",
     "GHSA-6jpm-p5cq-9q44": "digest",
     "GHSA-6jv3-5f52-599m": "digest",
+    "GHSA-6m33-29j6-356c": "digest",
     "GHSA-6m4f-m9vc-7946": "digest",
     "GHSA-6m8p-37cv-c4f5": "digest",
     "GHSA-6mp9-8xrw-74r4": "digest",
@@ -5140,6 +5143,7 @@
     "GHSA-7648-jmwf-vw7j": "drafted 2026-0018",
     "GHSA-76c9-3jph-rj3q": "digest",
     "GHSA-76g2-x83x-73r7": "digest",
+    "GHSA-76jc-9f5j-rhgg": "digest",
     "GHSA-76mc-f452-cxcm": "digest",
     "GHSA-772v-jx77-qh34": "digest",
     "GHSA-7769-9pr9-m24h": "doesn't affect the registry's versions",
@@ -5239,6 +5243,7 @@
     "GHSA-8cpq-38p9-67gx": "digest",
     "GHSA-8f2v-28m2-26xx": "digest",
     "GHSA-8f57-m8wj-x65w": "digest",
+    "GHSA-8ffr-p26f-47gx": "digest",
     "GHSA-8fx7-8jr8-84rv": "digest",
     "GHSA-8g5g-8vmr-9782": "digest",
     "GHSA-8g5w-8wjf-8gmg": "digest",
@@ -5277,6 +5282,7 @@
     "GHSA-8v84-f9pq-wr9x": "digest",
     "GHSA-8v8h-hg4w-mvq2": "digest",
     "GHSA-8vvx-rff5-p5rq": "digest",
+    "GHSA-8vx3-q6qw-5mcj": "digest",
     "GHSA-8w9h-qcf8-jg86": "digest",
     "GHSA-8wjv-2p76-3863": "digest",
     "GHSA-8wmf-6v46-5gfg": "digest",
@@ -5352,6 +5358,7 @@
     "GHSA-9ppj-qmqm-q256": "digest",
     "GHSA-9q82-xgwf-vj6h": "digest",
     "GHSA-9qc3-h48f-7h96": "digest",
+    "GHSA-9v69-35r8-g9m3": "digest",
     "GHSA-9v6p-xpcp-7488": "digest",
     "GHSA-9v7f-9g4p-ffgj": "digest",
     "GHSA-9v8h-qqgm-4m35": "digest",
@@ -5425,6 +5432,7 @@
     "GHSA-cmwh-pvxp-8882": "digest",
     "GHSA-cp8g-96ch-wmqv": "drafted 2026-0001",
     "GHSA-cp9v-662q-vvx9": "digest",
+    "GHSA-cpcq-wpf2-5pvq": "digest",
     "GHSA-cpj4-jxpq-hfcm": "digest",
     "GHSA-cq3g-fj94-c8p3": "digest",
     "GHSA-cq5v-8q36-5273": "digest",
@@ -5547,6 +5555,7 @@
     "GHSA-g58v-j9g9-5gfg": "digest",
     "GHSA-g5g7-gfr5-f89m": "digest",
     "GHSA-g5hg-p3ph-g8qg": "digest",
+    "GHSA-g5xw-qrq5-52fc": "digest",
     "GHSA-g6cj-pr64-35w5": "digest",
     "GHSA-g6qx-68p2-c77g": "doesn't affect the registry's versions",
     "GHSA-g6x2-hccm-hh4m": "digest",
@@ -5607,6 +5616,7 @@
     "GHSA-gxwc-9pfr-x84p": "digest",
     "GHSA-h25m-26qc-wcjf": "digest",
     "GHSA-h2v8-394m-p7vv": "digest",
+    "GHSA-h32r-r2v3-xp62": "digest",
     "GHSA-h35f-9h28-mq5c": "digest",
     "GHSA-h36j-8vv3-cj52": "digest",
     "GHSA-h38r-xrmh-cwhr": "drafted 2026-0056",
@@ -5915,8 +5925,10 @@
     "GHSA-q2hr-2g5m-vwhr": "digest",
     "GHSA-q2r9-w6xv-rcm6": "digest",
     "GHSA-q2wp-rjmx-x6x9": "digest",
+    "GHSA-q3c4-q79x-38wx": "digest",
     "GHSA-q3j6-qgpj-74h6": "digest",
     "GHSA-q3jh-wrc6-jgq8": "digest",
+    "GHSA-q3pj-h7h5-43xf": "digest",
     "GHSA-q3q9-39vr-q35j": "digest",
     "GHSA-q45j-58j2-45rg": "digest",
     "GHSA-q4c8-9gwf-255x": "digest",
@@ -5954,6 +5966,7 @@
     "GHSA-qc2q-p7wx-3px3": "digest",
     "GHSA-qccp-gfcp-xxvc": "digest",
     "GHSA-qcgm-ggp8-22qc": "digest",
+    "GHSA-qcmm-wc65-w7ch": "digest",
     "GHSA-qcp2-7vph-gq64": "digest",
     "GHSA-qcw8-j2j8-fjg6": "digest",
     "GHSA-qf5h-rvv9-mq7h": "digest",
@@ -6150,6 +6163,7 @@
     "GHSA-vvm8-gf78-28g4": "digest",
     "GHSA-vvpx-j8f3-3w6h": "digest",
     "GHSA-vvqw-mjq8-x248": "doesn't affect the registry's versions",
+    "GHSA-vwhg-x5pj-4479": "digest",
     "GHSA-vx6w-vv9f-6gvg": "digest",
     "GHSA-vx7w-mqq6-6x2r": "digest",
     "GHSA-vxj4-q4g9-crj7": "digest",
@@ -6261,6 +6275,7 @@
     "GHSA-x6wf-f3px-wcqx": "digest",
     "GHSA-x746-7m8f-x49c": "digest",
     "GHSA-x78j-v8h9-3j2q": "digest",
+    "GHSA-x82q-jrpc-vjpw": "digest",
     "GHSA-x869-hccf-fv7r": "digest",
     "GHSA-x8c3-3rp8-2j46": "doesn't affect the registry's versions",
     "GHSA-x8q7-6c7m-52gw": "drafted 2026-0042",
@@ -6283,6 +6298,7 @@
     "GHSA-xgw8-8ccx-rmqh": "digest",
     "GHSA-xh39-mxw9-34pp": "doesn't affect the registry's versions",
     "GHSA-xhj5-c3g8-pfj8": "digest",
+    "GHSA-xhjc-hcwp-mxgf": "digest",
     "GHSA-xhjh-pmcv-23jw": "digest",
     "GHSA-xhq7-xmqj-769h": "digest",
     "GHSA-xj96-63gp-2gmr": "digest",
@@ -19146,6 +19162,468 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-22T22:24:55.065934728Z"
+    },
+    {
+      "id": "GHSA-xhjc-hcwp-mxgf",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Missing draft-visibility check in `stars.list` and `relationships.list` discloses document content",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-xhjc-hcwp-mxgf",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 6.5
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.5).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868380676Z"
+    },
+    {
+      "id": "GHSA-g5xw-qrq5-52fc",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Share events and collection activity reach collection members who cannot read draft",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-g5xw-qrq5-52fc",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868399176Z"
+    },
+    {
+      "id": "GHSA-8ffr-p26f-47gx",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Read-Only Member Can Publish Collectionless Draft as Public Share",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-8ffr-p26f-47gx",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868405277Z"
+    },
+    {
+      "id": "GHSA-9v69-35r8-g9m3",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: A \"create\"-only API key or OAuth grant can read any document and publish it to the internet through `shares.create`",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-9v69-35r8-g9m3",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 5
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 5.0).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868410605Z"
+    },
+    {
+      "id": "GHSA-6m33-29j6-356c",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Missing scope authorization in `webhookSubscriptions.list`",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-6m33-29j6-356c",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868415821Z"
+    },
+    {
+      "id": "GHSA-qcmm-wc65-w7ch",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: JSON collection export exposes author email addresses",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-qcmm-wc65-w7ch",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868423649Z"
+    },
+    {
+      "id": "GHSA-q3c4-q79x-38wx",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Share page HTML for bot User-Agents carries comment ids and commenter user ids",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-q3c4-q79x-38wx",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003e= 1.10.0, \u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 5.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 5.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868429584Z"
+    },
+    {
+      "id": "GHSA-h32r-r2v3-xp62",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Guests receive collection-created notifications",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-h32r-r2v3-xp62",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003e= 0.76.0, \u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.86843622Z"
+    },
+    {
+      "id": "GHSA-3jj5-g2pv-fxfj",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Unbounded FlateDecode Expansion in PDF Import",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-3jj5-g2pv-fxfj",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 6.5
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.5).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868441649Z"
+    },
+    {
+      "id": "GHSA-4pr5-275x-9ppc",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: MHTML import copies an inlined part into every reference to it",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-4pr5-275x-9ppc",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003e= 1.10.0, \u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.86844963Z"
+    },
+    {
+      "id": "GHSA-76jc-9f5j-rhgg",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: CSV import trims trailing columns in quadratic time",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-76jc-9f5j-rhgg",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003e= 1.5.0, \u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 6.5
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.5).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868456334Z"
+    },
+    {
+      "id": "GHSA-q3pj-h7h5-43xf",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Comments with more than 10,000 images fetch remote images with no timeout inside a database transaction",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-q3pj-h7h5-43xf",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "ranges": [
+        "\u003e= 0.79.0, \u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 6.5
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.5).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868460952Z"
+    },
+    {
+      "id": "GHSA-cpcq-wpf2-5pvq",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: users.list accepts any user column as the sort key",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-cpcq-wpf2-5pvq",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c= 1.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 3.1
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 3.1).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868466321Z"
+    },
+    {
+      "id": "GHSA-x82q-jrpc-vjpw",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Race condition in /auth/redirect allows a single-use transfer token to create multiple valid sessions",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-x82q-jrpc-vjpw",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c1.14.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 3.7
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 3.7).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868470177Z"
+    },
+    {
+      "id": "GHSA-vwhg-x5pj-4479",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Iframely API key is written to the log when a request to Iframely fails",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-vwhg-x5pj-4479",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c 1.14.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868475231Z"
+    },
+    {
+      "id": "GHSA-8vx3-q6qw-5mcj",
+      "source": "GitHub's advisories for outline/outline",
+      "title": "Outline: Exposure of Email Authentication and Account Deletion Codes in Production Worker Logs (CWE-532)",
+      "link": "https://github.com/outline/outline/security/advisories/GHSA-8vx3-q6qw-5mcj",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.14.0",
+      "ranges": [
+        "\u003c 1.14.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-23T02:51:50.868478097Z"
     }
   ]
 }
