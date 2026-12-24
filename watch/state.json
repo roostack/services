@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T23:27:57.883081323Z",
+  "last_run": "2026-12-24T10:54:10.470439608Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -1171,6 +1171,8 @@
     "CVE-2026-27448": "digest",
     "CVE-2026-27459": "digest",
     "CVE-2026-27489": "digest",
+    "CVE-2026-27585": "digest",
+    "CVE-2026-27587": "digest",
     "CVE-2026-27601": "digest",
     "CVE-2026-27761": "digest",
     "CVE-2026-27783": "digest",
@@ -1403,6 +1405,7 @@
     "CVE-2026-50269": "digest",
     "CVE-2026-5079": "digest",
     "CVE-2026-5241": "digest",
+    "CVE-2026-52844": "digest",
     "CVE-2026-53512": "digest",
     "CVE-2026-53514": "digest",
     "CVE-2026-53516": "digest",
@@ -5113,6 +5116,7 @@
     "GHSA-6pxv-c29g-cc5h": "digest",
     "GHSA-6q48-6c7w-9gw2": "drafted 2026-0036",
     "GHSA-6q6j-f24j-p477": "doesn't affect the registry's versions",
+    "GHSA-6qr9-fhx7-7qgg": "digest",
     "GHSA-6qrw-m8cv-hcxf": "drafted 2026-0044",
     "GHSA-6qxp-vccf-f47h": "digest",
     "GHSA-6r8x-57c9-28j4": "digest",
@@ -5164,6 +5168,7 @@
     "GHSA-78h2-9frx-2jm8": "digest",
     "GHSA-78mq-xcr3-xm33": "digest",
     "GHSA-78xj-cgh5-2h22": "digest",
+    "GHSA-78xx-29qj-496p": "digest",
     "GHSA-793v-988c-3v53": "doesn't affect the registry's versions",
     "GHSA-7984-qgvg-3j9c": "digest",
     "GHSA-79v4-65xg-pq4g": "digest",
@@ -5186,6 +5191,7 @@
     "GHSA-7jg8-8m5x-6j9r": "digest",
     "GHSA-7jj5-hg2g-pm3c": "digest",
     "GHSA-7jvc-qfpw-85g2": "digest",
+    "GHSA-7m8w-4v4r-m52x": "digest",
     "GHSA-7mr2-v9gc-4467": "digest",
     "GHSA-7mwm-ghpf-9vrm": "digest",
     "GHSA-7mx3-vvmw-hjmv": "digest",
@@ -5235,6 +5241,7 @@
     "GHSA-87m5-mch4-5f2q": "digest",
     "GHSA-8846-p9w9-5frf": "digest",
     "GHSA-8865-m66j-f2g9": "digest",
+    "GHSA-88g7-23pf-hgq3": "digest",
     "GHSA-88qc-6ch9-mc3j": "digest",
     "GHSA-88rh-whxp-6rv3": "digest",
     "GHSA-8957-8hcp-m77v": "digest",
@@ -5383,6 +5390,7 @@
     "GHSA-9xw5-w5jj-pvcg": "digest",
     "GHSA-c25c-x5r7-2v5m": "digest",
     "GHSA-c272-v6vq-3624": "digest",
+    "GHSA-c293-7rw2-3gwv": "digest",
     "GHSA-c29m-xwm3-cm6r": "digest",
     "GHSA-c2c7-rcm5-vvqj": "digest",
     "GHSA-c2j3-45gr-mqc4": "digest",
@@ -5718,6 +5726,7 @@
     "GHSA-j5g9-f88f-gfj3": "digest",
     "GHSA-j5w8-q4qc-rx2x": "digest",
     "GHSA-j67c-p28v-3372": "digest",
+    "GHSA-j6fx-96vq-9fwp": "digest",
     "GHSA-j6jp-78w8-34x6": "digest",
     "GHSA-j6qf-3m9c-vwj3": "digest",
     "GHSA-j6r3-76f7-8jcv": "digest",
@@ -5771,6 +5780,7 @@
     "GHSA-jpxq-7h8p-2q76": "digest",
     "GHSA-jq2g-h4xr-4mcr": "doesn't affect the registry's versions",
     "GHSA-jq35-7prp-9v3f": "digest",
+    "GHSA-jq3r-fm75-36v3": "digest",
     "GHSA-jqcg-44mw-7w3h": "digest",
     "GHSA-jqff-g426-hqxp": "digest",
     "GHSA-jr27-m4p2-rc6r": "digest",
@@ -5863,6 +5873,7 @@
     "GHSA-mw6q-qj47-9g5q": "doesn't affect the registry's versions",
     "GHSA-mwcw-c2x4-8c55": "digest",
     "GHSA-mwh4-6h8g-pg8w": "digest",
+    "GHSA-mwj6-mfrc-8vvq": "digest",
     "GHSA-mwp4-54f8-5fhr": "digest",
     "GHSA-mxcg-2f2x-4q92": "digest",
     "GHSA-mxx8-3h9h-2gc8": "doesn't affect the registry's versions",
@@ -5942,6 +5953,7 @@
     "GHSA-q2hr-2g5m-vwhr": "digest",
     "GHSA-q2r9-w6xv-rcm6": "digest",
     "GHSA-q2wp-rjmx-x6x9": "digest",
+    "GHSA-q34h-28rj-5hjm": "digest",
     "GHSA-q3c4-q79x-38wx": "digest",
     "GHSA-q3j6-qgpj-74h6": "digest",
     "GHSA-q3jh-wrc6-jgq8": "digest",
@@ -6017,6 +6029,7 @@
     "GHSA-qvfw-j98x-7q72": "digest",
     "GHSA-qw65-cvwx-89v3": "digest",
     "GHSA-qw6h-vgh9-j6wx": "digest",
+    "GHSA-qw7g-g9v8-j26g": "digest",
     "GHSA-qw7v-58c3-f84x": "doesn't affect the registry's versions",
     "GHSA-qwc6-vc2v-2ggj": "digest",
     "GHSA-qwcr-r2fm-qrc7": "digest",
@@ -6103,6 +6116,7 @@
     "GHSA-rvq5-wwqv-78pq": "digest",
     "GHSA-rwwr-mcmf-whxp": "digest",
     "GHSA-rx4f-c7p8-82vq": "digest",
+    "GHSA-rx8w-7x75-f52f": "digest",
     "GHSA-rxhg-2pw9-vf25": "digest",
     "GHSA-rxp7-6hxx-x8q5": "digest",
     "GHSA-v245-v573-v5vm": "digest",
@@ -6146,6 +6160,7 @@
     "GHSA-vc7v-qv4w-wrv8": "digest",
     "GHSA-vc9j-9wph-qghj": "digest",
     "GHSA-vcc3-ghjq-m6fr": "digest",
+    "GHSA-vcm3-56cf-hwwg": "digest",
     "GHSA-vcp6-2qc6-gvq3": "digest",
     "GHSA-vf2m-468p-8v99": "digest",
     "GHSA-vffw-93wf-4j4q": "digest",
@@ -6293,6 +6308,7 @@
     "GHSA-x6q9-c4vx-rf3g": "digest",
     "GHSA-x6wf-f3px-wcqx": "digest",
     "GHSA-x746-7m8f-x49c": "digest",
+    "GHSA-x77j-wqfw-rcxx": "digest",
     "GHSA-x78j-v8h9-3j2q": "digest",
     "GHSA-x82q-jrpc-vjpw": "digest",
     "GHSA-x869-hccf-fv7r": "digest",
@@ -7094,6 +7110,7 @@
     "UBUNTU-CVE-2026-111954": "digest",
     "UBUNTU-CVE-2026-112922": "digest",
     "UBUNTU-CVE-2026-113408": "digest",
+    "UBUNTU-CVE-2026-113623": "digest",
     "UBUNTU-CVE-2026-114466": "digest",
     "UBUNTU-CVE-2026-114467": "digest",
     "UBUNTU-CVE-2026-114469": "digest",
@@ -7160,6 +7177,7 @@
     "UBUNTU-CVE-2026-120245": "digest",
     "UBUNTU-CVE-2026-120246": "digest",
     "UBUNTU-CVE-2026-120247": "digest",
+    "UBUNTU-CVE-2026-120664": "digest",
     "UBUNTU-CVE-2026-120665": "digest",
     "UBUNTU-CVE-2026-120666": "digest",
     "UBUNTU-CVE-2026-120667": "digest",
@@ -7307,6 +7325,7 @@
     "UBUNTU-CVE-2026-128885": "digest",
     "UBUNTU-CVE-2026-128886": "digest",
     "UBUNTU-CVE-2026-128987": "digest",
+    "UBUNTU-CVE-2026-129257": "digest",
     "UBUNTU-CVE-2026-130335": "digest",
     "UBUNTU-CVE-2026-130651": "digest",
     "UBUNTU-CVE-2026-130652": "digest",
@@ -7563,6 +7582,7 @@
     "UBUNTU-CVE-2026-156416": "digest",
     "UBUNTU-CVE-2026-156417": "digest",
     "UBUNTU-CVE-2026-156418": "digest",
+    "UBUNTU-CVE-2026-157208": "digest",
     "UBUNTU-CVE-2026-15806": "digest",
     "UBUNTU-CVE-2026-16052": "digest",
     "UBUNTU-CVE-2026-16517": "digest",
@@ -7661,6 +7681,7 @@
     "UBUNTU-CVE-2026-43896": "digest",
     "UBUNTU-CVE-2026-44777": "digest",
     "UBUNTU-CVE-2026-45031": "digest",
+    "UBUNTU-CVE-2026-45110": "digest",
     "UBUNTU-CVE-2026-45358": "digest",
     "UBUNTU-CVE-2026-45359": "digest",
     "UBUNTU-CVE-2026-45624": "digest",
@@ -20302,6 +20323,675 @@
       "why": "the source rates it unrated.",
       "weak": "its release notes list security fixes but don't say how serious they are: read them",
       "found": "2026-12-23T23:28:04.692977994Z"
+    },
+    {
+      "id": "GHSA-c293-7rw2-3gwv",
+      "aliases": [
+        "CVE-2026-52844",
+        "CVE-2026-27585"
+      ],
+      "source": "GitHub's advisories",
+      "title": "Windows path-authz bypass via backslash in the path_regexp matcher (MatchPathRE)",
+      "link": "https://github.com/caddyserver/caddy/security/advisories/GHSA-c293-7rw2-3gwv",
+      "concerns": "Caddy, one of Roostack's own parts",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 7.5
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00478,
+      "severity": "critical",
+      "why": "its CVSS vector says anyone on the network can use it, without an account or anyone's help, to reach data or the system (CVSS 7.5).",
+      "weak": "it's about Caddy: if a Roostack release is affected, write the advisory with affects: roostack",
+      "found": "2026-12-24T10:54:29.745667241Z"
+    },
+    {
+      "id": "GHSA-88g7-23pf-hgq3",
+      "aliases": [
+        "CVE-2026-27587"
+      ],
+      "source": "GitHub's advisories",
+      "title": "Caddy escaped exact path matcher overmatch allows authentication bypass",
+      "link": "https://github.com/caddyserver/caddy/security/advisories/GHSA-88g7-23pf-hgq3",
+      "concerns": "Caddy, one of Roostack's own parts",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0.00434,
+      "severity": "low",
+      "why": "the source rates it medium.",
+      "weak": "it's about Caddy: if a Roostack release is affected, write the advisory with affects: roostack",
+      "found": "2026-12-24T10:54:29.745649654Z"
+    },
+    {
+      "id": "GHSA-j6fx-96vq-9fwp",
+      "source": "GitHub's advisories for requarks/wiki",
+      "title": "Wiki.js 3.11.0: Bases: converting a page-reference field to text materializes the titles of pages the editor is denied read access to, bypassing the resolve() restricted guard",
+      "link": "https://github.com/requarks/wiki/security/advisories/GHSA-j6fx-96vq-9fwp",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 3.12.0",
+      "ranges": [
+        "3.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 3.1
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 3.1).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T10:54:29.342963698Z"
+    },
+    {
+      "id": "GHSA-7m8w-4v4r-m52x",
+      "source": "GitHub's advisories for requarks/wiki",
+      "title": "Wiki.js 3.11.0: Bases: /trash?tableId= discloses deleted field definitions and deleted record contents of any base (cross-base, cross-site) to a user with read:history on a single base",
+      "link": "https://github.com/requarks/wiki/security/advisories/GHSA-7m8w-4v4r-m52x",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 3.12.0",
+      "ranges": [
+        "3.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 3.1
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 3.1).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T10:54:29.342989046Z"
+    },
+    {
+      "id": "GHSA-x77j-wqfw-rcxx",
+      "source": "GitHub's advisories for requarks/wiki",
+      "title": "Wiki.js: Icon-body safety regex can be bypassed with slash-separated event handlers, leading to stored XSS via inlined icons",
+      "link": "https://github.com/requarks/wiki/security/advisories/GHSA-x77j-wqfw-rcxx",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 3.12.0",
+      "ranges": [
+        "\u003c= 3.11.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T10:54:29.342999652Z"
+    },
+    {
+      "id": "GHSA-qw7g-g9v8-j26g",
+      "source": "GitHub's advisories for requarks/wiki",
+      "title": "Wiki.js: Bases: values of a deleted field are still returned to readers of the base",
+      "link": "https://github.com/requarks/wiki/security/advisories/GHSA-qw7g-g9v8-j26g",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 3.12.0",
+      "ranges": [
+        "= 3.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T10:54:29.343010709Z"
+    },
+    {
+      "id": "GHSA-rx8w-7x75-f52f",
+      "source": "GitHub's advisories for requarks/wiki",
+      "title": "Wiki.js: Bases: `changes?since=` returns overwritten values and deleted records without `read:history`",
+      "link": "https://github.com/requarks/wiki/security/advisories/GHSA-rx8w-7x75-f52f",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 3.12.0",
+      "ranges": [
+        "= 3.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T10:54:29.343020433Z"
+    },
+    {
+      "id": "GHSA-6qr9-fhx7-7qgg",
+      "source": "GitHub's advisories for requarks/wiki",
+      "title": "Wiki.js: Password-protected page body contents disclosed via search NOT operator",
+      "link": "https://github.com/requarks/wiki/security/advisories/GHSA-6qr9-fhx7-7qgg",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 3.12.0",
+      "ranges": [
+        "\u003c= 3.11.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 5.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 5.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T10:54:29.343030118Z"
+    },
+    {
+      "id": "GHSA-q34h-28rj-5hjm",
+      "source": "GitHub's advisories",
+      "title": "Client Request Headers Override Pinned FastCGI `env` Values, Allowing Identity Injection",
+      "link": "https://github.com/caddyserver/caddy/security/advisories/GHSA-q34h-28rj-5hjm",
+      "concerns": "Caddy, one of Roostack's own parts",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium.",
+      "weak": "it's about Caddy: if a Roostack release is affected, write the advisory with affects: roostack",
+      "found": "2026-12-24T10:54:29.745628342Z"
+    },
+    {
+      "id": "GHSA-78xx-29qj-496p",
+      "source": "GitHub's advisories",
+      "title": "handle_path and uri strip_prefix may produce non-canonical paths that bypass path-scoped authorization",
+      "link": "https://github.com/caddyserver/caddy/security/advisories/GHSA-78xx-29qj-496p",
+      "concerns": "Caddy, one of Roostack's own parts",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 8.2
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "critical",
+      "why": "its CVSS vector says anyone on the network can use it, without an account or anyone's help, to reach data or the system (CVSS 8.2).",
+      "weak": "it's about Caddy: if a Roostack release is affected, write the advisory with affects: roostack",
+      "found": "2026-12-24T10:54:29.74564015Z"
+    },
+    {
+      "id": "GHSA-vcm3-56cf-hwwg",
+      "source": "GitHub's advisories",
+      "title": "servers.timeouts.read_body is not applied to HTTP/3, leaving slow-body uploads unbounded",
+      "link": "https://github.com/caddyserver/caddy/security/advisories/GHSA-vcm3-56cf-hwwg",
+      "concerns": "Caddy, one of Roostack's own parts",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 5.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 5.3).",
+      "weak": "it's about Caddy: if a Roostack release is affected, write the advisory with affects: roostack",
+      "found": "2026-12-24T10:54:29.745644627Z"
+    },
+    {
+      "id": "GHSA-mwj6-mfrc-8vvq",
+      "source": "GitHub's advisories",
+      "title": "Dot-form request headers bypass Caddy's underscore header filter, enabling CGI/FastCGI/PHP $_SERVER key spoofing",
+      "link": "https://github.com/caddyserver/caddy/security/advisories/GHSA-mwj6-mfrc-8vvq",
+      "concerns": "Caddy, one of Roostack's own parts",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it's about Caddy: if a Roostack release is affected, write the advisory with affects: roostack",
+      "found": "2026-12-24T10:54:29.745664657Z"
+    },
+    {
+      "id": "GHSA-jq3r-fm75-36v3",
+      "source": "GitHub's advisories",
+      "title": "Windows file_server path authorization bypass via NTFS 8.3 short directory name",
+      "link": "https://github.com/caddyserver/caddy/security/advisories/GHSA-jq3r-fm75-36v3",
+      "concerns": "Caddy, one of Roostack's own parts",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium.",
+      "weak": "it's about Caddy: if a Roostack release is affected, write the advisory with affects: roostack",
+      "found": "2026-12-24T10:54:29.745675894Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-113623",
+      "source": "OSV, for pkg:deb/ubuntu/glib-networking@2.80.1-1build2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-113623 (in glib-networking 2.80.1-1build2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-113623",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/glib-networking@2.80.1-1build2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.272890175Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-120664 (in openssl 3.5.5-1ubuntu3.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-120664",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.377716148Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-120664 (in openssl 3.0.13-0ubuntu3.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-120664",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.377722327Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-120664 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-120664",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.377726083Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-120664",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-120664 (in openssl 3.0.13-0ubuntu3.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-120664",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.37773062Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-129257",
+      "source": "OSV, for pkg:deb/ubuntu/dbus@1.16.2-2ubuntu4?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-129257 (in dbus 1.16.2-2ubuntu4)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-129257",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/dbus@1.16.2-2ubuntu4?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.454186338Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-129257",
+      "source": "OSV, for pkg:deb/ubuntu/dbus@1.14.10-4ubuntu4.1?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-129257 (in dbus 1.14.10-4ubuntu4.1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-129257",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/dbus@1.14.10-4ubuntu4.1?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.454190324Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-129257",
+      "source": "OSV, for pkg:deb/ubuntu/dbus@1.14.10-4ubuntu4.1?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-129257 (in dbus 1.14.10-4ubuntu4.1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-129257",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/dbus@1.14.10-4ubuntu4.1?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.454194861Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-157208",
+      "source": "OSV, for pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-157208 (in imagemagick 8%3A7.1.2.18%2Bdfsg1-1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-157208",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/imagemagick@8%3A7.1.2.18%2Bdfsg1-1?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.555334364Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-45110",
+      "source": "OSV, for pkg:deb/Ubuntu/libarchive@3.7.2-2ubuntu0.8?distro=Ubuntu in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-45110 (in libarchive 3.7.2-2ubuntu0.8)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-45110",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/Ubuntu/libarchive@3.7.2-2ubuntu0.8?distro=Ubuntu",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.82314239Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-45110",
+      "source": "OSV, for pkg:deb/Ubuntu/libarchive@3.7.2-2ubuntu0.9?distro=Ubuntu in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-45110 (in libarchive 3.7.2-2ubuntu0.9)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-45110",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1"
+      ],
+      "purl": "pkg:deb/Ubuntu/libarchive@3.7.2-2ubuntu0.9?distro=Ubuntu",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-24T10:55:15.823151133Z"
     }
   ]
 }
