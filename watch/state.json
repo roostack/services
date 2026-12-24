@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-24T10:54:10.470439608Z",
+  "last_run": "2026-12-24T23:12:26.771337632Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -4339,6 +4339,9 @@
     "DEBIAN-CVE-2026-156415": "digest",
     "DEBIAN-CVE-2026-156416": "digest",
     "DEBIAN-CVE-2026-15806": "digest",
+    "DEBIAN-CVE-2026-159502": "digest",
+    "DEBIAN-CVE-2026-159503": "digest",
+    "DEBIAN-CVE-2026-159504": "digest",
     "DEBIAN-CVE-2026-16052": "digest",
     "DEBIAN-CVE-2026-16599": "digest",
     "DEBIAN-CVE-2026-16742": "digest",
@@ -20992,6 +20995,108 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-24T10:55:15.823151133Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-159502",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-159502 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-159502",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "sqlite3 3.55.0-1",
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T23:13:16.219112507Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-159503",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-159503 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-159503",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "sqlite3 3.55.0-1",
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T23:13:16.27488608Z"
+    },
+    {
+      "id": "DEBIAN-CVE-2026-159504",
+      "source": "OSV, for pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15 in its image",
+      "title": "Uptime Kuma: DEBIAN-CVE-2026-159504 (in sqlite3 3.40.1-2%2Bdeb12u2)",
+      "link": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-159504",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "sqlite3 3.55.0-1",
+      "purl": "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?arch=amd64\u0026distro=debian-12.15",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-24T23:13:16.327663304Z"
     }
   ]
 }
