@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25T11:00:46.590851548Z",
+  "last_run": "2026-12-25T23:10:20.652107273Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -7604,6 +7604,26 @@
     "UBUNTU-CVE-2026-157208": "digest",
     "UBUNTU-CVE-2026-15806": "digest",
     "UBUNTU-CVE-2026-158802": "digest",
+    "UBUNTU-CVE-2026-159445": "digest",
+    "UBUNTU-CVE-2026-159446": "digest",
+    "UBUNTU-CVE-2026-159447": "digest",
+    "UBUNTU-CVE-2026-159448": "digest",
+    "UBUNTU-CVE-2026-159449": "digest",
+    "UBUNTU-CVE-2026-159450": "digest",
+    "UBUNTU-CVE-2026-159451": "digest",
+    "UBUNTU-CVE-2026-159452": "digest",
+    "UBUNTU-CVE-2026-159453": "digest",
+    "UBUNTU-CVE-2026-159454": "digest",
+    "UBUNTU-CVE-2026-159455": "digest",
+    "UBUNTU-CVE-2026-159456": "digest",
+    "UBUNTU-CVE-2026-159457": "digest",
+    "UBUNTU-CVE-2026-159458": "digest",
+    "UBUNTU-CVE-2026-159459": "digest",
+    "UBUNTU-CVE-2026-159460": "digest",
+    "UBUNTU-CVE-2026-159502": "digest",
+    "UBUNTU-CVE-2026-159503": "digest",
+    "UBUNTU-CVE-2026-159504": "digest",
+    "UBUNTU-CVE-2026-159686": "digest",
     "UBUNTU-CVE-2026-16052": "digest",
     "UBUNTU-CVE-2026-16517": "digest",
     "UBUNTU-CVE-2026-16599": "digest",
@@ -21689,6 +21709,582 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-25T11:02:13.513992829Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159445",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159445 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159445",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:13.606141531Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159446",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159446 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159446",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:13.655855357Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159447",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159447 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159447",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:13.709843463Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159448",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159448 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159448",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:13.774715222Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159449",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159449 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159449",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:13.843965076Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159450",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159450 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159450",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:13.893984531Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159451",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159451 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159451",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:13.950045103Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159452",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159452 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159452",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:13.999433968Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159453",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159453 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159453",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.050334264Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159454",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159454 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159454",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.121492937Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159455",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159455 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159455",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.172312269Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159456",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159456 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159456",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.223188753Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159457",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159457 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159457",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.284052314Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159458",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159458 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159458",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.334166501Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159459",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159459 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159459",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.384110795Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159460",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159460 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159460",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.458739243Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159502",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159502 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159502",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.54656938Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159503",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159503 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159503",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.598592796Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159504",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-159504 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159504",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.665942795Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159686",
+      "source": "OSV, for pkg:deb/ubuntu/gcc-13@13.3.0-6ubuntu2~24.04.1?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-159686 (in gcc-13 13.3.0-6ubuntu2~24.04.1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159686",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/gcc-13@13.3.0-6ubuntu2~24.04.1?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.751558766Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159686",
+      "source": "OSV, for pkg:deb/ubuntu/gcc-14@14.2.0-4ubuntu2~24.04.1?distro=ubuntu in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-159686 (in gcc-14 14.2.0-4ubuntu2~24.04.1)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159686",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1",
+        "3.6.3-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/gcc-14@14.2.0-4ubuntu2~24.04.1?distro=ubuntu",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-25T23:11:14.751563844Z"
     }
   ]
 }
