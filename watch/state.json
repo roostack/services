@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-26T10:33:08.216931984Z",
+  "last_run": "2026-12-26T16:37:29.743513397Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -1494,6 +1494,7 @@
     "CVE-2026-60021": "digest",
     "CVE-2026-61556": "digest",
     "CVE-2026-61801": "digest",
+    "CVE-2026-61838": "digest",
     "CVE-2026-63209": "digest",
     "CVE-2026-6321": "digest",
     "CVE-2026-6322": "digest",
@@ -4788,6 +4789,7 @@
     "GHSA-2chc-cxmr-j4p3": "digest",
     "GHSA-2cq8-f6vp-3rjq": "digest",
     "GHSA-2fmv-rv2c-59x7": "digest",
+    "GHSA-2fp9-555g-7qvc": "doesn't affect the registry's versions",
     "GHSA-2fqr-mr3j-6wp8": "digest",
     "GHSA-2g4f-4pwh-qvx6": "digest",
     "GHSA-2g87-pp6c-29x5": "digest",
@@ -4808,11 +4810,13 @@
     "GHSA-2q44-jvmf-fqjp": "digest",
     "GHSA-2qm8-x737-gmw5": "digest",
     "GHSA-2qmq-3qr6-6mg8": "digest",
+    "GHSA-2qph-3wmm-rcvw": "doesn't affect the registry's versions",
     "GHSA-2rx3-7vrr-h3gv": "digest",
     "GHSA-2v35-w6hq-6mfw": "digest",
     "GHSA-2v37-7h3g-55p8": "digest",
     "GHSA-2v4p-qf9q-27wj": "digest",
     "GHSA-2v85-79j8-g549": "digest",
+    "GHSA-2vg2-7g5c-cxwp": "doesn't affect the registry's versions",
     "GHSA-2vg6-77g8-24mp": "digest",
     "GHSA-2vgq-wchc-25w7": "digest",
     "GHSA-2vhx-h58r-jc35": "digest",
@@ -5014,6 +5018,7 @@
     "GHSA-597g-3phw-6986": "digest",
     "GHSA-59f9-gqg8-mqpj": "digest",
     "GHSA-59p9-h35m-wg4g": "digest",
+    "GHSA-59r4-89f5-rw2x": "doesn't affect the registry's versions",
     "GHSA-5c9x-8gcm-mpgx": "digest",
     "GHSA-5cgq-3rg8-m6cv": "digest",
     "GHSA-5cjw-f85j-cv6r": "digest",
@@ -5107,6 +5112,7 @@
     "GHSA-6cv4-p8m7-4r25": "digest",
     "GHSA-6f9g-7jgm-m5ph": "digest",
     "GHSA-6fc8-4gx4-v693": "digest",
+    "GHSA-6ffw-r2vh-qj85": "digest",
     "GHSA-6g2h-xpg3-rm48": "doesn't affect the registry's versions",
     "GHSA-6g55-p6wh-862q": "digest",
     "GHSA-6gmq-8vp8-gcm6": "digest",
@@ -5321,6 +5327,7 @@
     "GHSA-8w9h-qcf8-jg86": "digest",
     "GHSA-8wjv-2p76-3863": "digest",
     "GHSA-8wmf-6v46-5gfg": "digest",
+    "GHSA-8x6x-q254-p538": "doesn't affect the registry's versions",
     "GHSA-8x88-c5mf-7j5w": "digest",
     "GHSA-8x9r-cpxw-mg6p": "digest",
     "GHSA-8xcm-r25x-g524": "digest",
@@ -5366,6 +5373,7 @@
     "GHSA-9f6g-j8ch-79g4": "digest",
     "GHSA-9ffx-rrgx-mhgx": "digest",
     "GHSA-9fm3-97px-rjf6": "digest",
+    "GHSA-9fp8-f5xg-7qqh": "doesn't affect the registry's versions",
     "GHSA-9fr6-4gfg-395g": "digest",
     "GHSA-9g5q-2w5x-hmxf": "digest",
     "GHSA-9g87-8gwq-4xqp": "digest",
@@ -5484,6 +5492,7 @@
     "GHSA-crv5-9vww-q3g8": "digest",
     "GHSA-cv27-6wvh-8x7j": "digest",
     "GHSA-cvfq-f547-rv2g": "digest",
+    "GHSA-cw4c-h9f9-q3m5": "doesn't affect the registry's versions",
     "GHSA-cw65-gx24-rc82": "digest",
     "GHSA-cwm9-9q2w-55g8": "digest",
     "GHSA-cwq7-782w-pxcc": "digest",
@@ -5568,12 +5577,14 @@
     "GHSA-frjx-8pcw-8c9q": "digest",
     "GHSA-frvp-7c67-39w9": "digest",
     "GHSA-fvcv-3m26-pcqx": "digest",
+    "GHSA-fw59-rvf7-q7qh": "doesn't affect the registry's versions",
     "GHSA-fwh9-qg68-vxp4": "doesn't affect the registry's versions",
     "GHSA-fwp7-34mv-hm2r": "doesn't affect the registry's versions",
     "GHSA-fwxr-j5w2-587m": "digest",
     "GHSA-fx83-v9x8-x52w": "digest",
     "GHSA-fx95-gwfc-grgc": "doesn't affect the registry's versions",
     "GHSA-fxf9-xrcf-cjcm": "digest",
+    "GHSA-fxjq-2457-7g5w": "doesn't affect the registry's versions",
     "GHSA-fxmr-2mc2-ggjg": "digest",
     "GHSA-fxq4-gr55-7x5g": "digest",
     "GHSA-fxqj-rqcc-2cmp": "digest",
@@ -5801,6 +5812,7 @@
     "GHSA-jq2g-h4xr-4mcr": "doesn't affect the registry's versions",
     "GHSA-jq35-7prp-9v3f": "digest",
     "GHSA-jq3r-fm75-36v3": "digest",
+    "GHSA-jq4c-594q-qq36": "digest",
     "GHSA-jqcg-44mw-7w3h": "digest",
     "GHSA-jqff-g426-hqxp": "digest",
     "GHSA-jr27-m4p2-rc6r": "digest",
@@ -5883,6 +5895,7 @@
     "GHSA-mqqf-5wvp-8fh8": "digest",
     "GHSA-mqqg-xjhj-wfgw": "doesn't affect the registry's versions",
     "GHSA-mr2v-g4gx-px4m": "digest",
+    "GHSA-mr6w-52xv-mjr9": "digest",
     "GHSA-mr7c-36pq-2g89": "digest",
     "GHSA-mrfp-p49p-3hf2": "digest",
     "GHSA-mrhx-c7xc-m3w5": "digest",
@@ -6123,6 +6136,7 @@
     "GHSA-rp8m-h266-53jh": "digest",
     "GHSA-rp9w-3fw7-7cwq": "digest",
     "GHSA-rpcg-ffqj-qpjw": "digest",
+    "GHSA-rphg-pjr6-jm3x": "doesn't affect the registry's versions",
     "GHSA-rpw4-54j3-4h4q": "digest",
     "GHSA-rq4j-mp2m-85qp": "digest",
     "GHSA-rq7h-c2jc-7f22": "digest",
@@ -6140,6 +6154,7 @@
     "GHSA-rx8w-7x75-f52f": "digest",
     "GHSA-rxhg-2pw9-vf25": "digest",
     "GHSA-rxp7-6hxx-x8q5": "digest",
+    "GHSA-rxvg-22mw-m6rj": "doesn't affect the registry's versions",
     "GHSA-v245-v573-v5vm": "digest",
     "GHSA-v2hh-gcrm-f6hx": "digest",
     "GHSA-v2p3-6f5h-6hhf": "digest",
@@ -6316,6 +6331,7 @@
     "GHSA-x3mg-q38v-m562": "doesn't affect the registry's versions",
     "GHSA-x3q4-9hxx-gx8m": "digest",
     "GHSA-x445-f3h2-j279": "digest",
+    "GHSA-x44m-3x32-jj4w": "digest",
     "GHSA-x4fp-j954-r2f4": "digest",
     "GHSA-x4q3-gcj3-m6cf": "doesn't affect the registry's versions",
     "GHSA-x4qr-2fvf-3mr5": "digest",
@@ -6334,6 +6350,7 @@
     "GHSA-x82q-jrpc-vjpw": "digest",
     "GHSA-x869-hccf-fv7r": "digest",
     "GHSA-x8c3-3rp8-2j46": "doesn't affect the registry's versions",
+    "GHSA-x8cg-r9cp-94fr": "digest",
     "GHSA-x8q7-6c7m-52gw": "drafted 2026-0042",
     "GHSA-x8rm-f576-gq67": "digest",
     "GHSA-x94g-w73q-hpcw": "digest",
@@ -22351,6 +22368,184 @@
       "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
       "weak": "it isn't critical, and nothing says it's being used in attacks",
       "found": "2026-12-26T10:33:26.790731152Z"
+    },
+    {
+      "id": "GHSA-mr6w-52xv-mjr9",
+      "aliases": [
+        "CVE-2026-61838"
+      ],
+      "source": "GitHub's advisories for LycheeOrg/Lychee",
+      "title": "Lychee: Password-protected album public grants are honored without unlocking (incomplete fix of GHSA-735c-2wqc-x29r / CVE-2026-61838)",
+      "link": "https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-mr6w-52xv-mjr9",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.1",
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1",
+        "7.13.2-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 8.0.0",
+      "ranges": [
+        "\u003c= 7.13.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 6.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0.00422,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-26T16:37:43.972509924Z"
+    },
+    {
+      "id": "GHSA-x44m-3x32-jj4w",
+      "aliases": [
+        "CVE-2026-61838"
+      ],
+      "source": "GitHub's advisories for LycheeOrg/Lychee",
+      "title": "Lychee: Album password bypass: guests can upload to a password-protected public album without unlocking it",
+      "link": "https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-x44m-3x32-jj4w",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.1",
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1",
+        "7.13.2-roostack.1"
+      ],
+      "fixed_upstream": "\u003e 7.13.2",
+      "ranges": [
+        "\u003c= 7.13.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.2
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0.00422,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.2).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-26T16:37:43.972533187Z"
+    },
+    {
+      "id": "GHSA-jq4c-594q-qq36",
+      "source": "GitHub's advisories for LycheeOrg/Lychee",
+      "title": "Lychee: Out-of-album photo set as a public album cover exposes private images",
+      "link": "https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-jq4c-594q-qq36",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.1",
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1",
+        "7.13.2-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 8.0.0",
+      "ranges": [
+        "\u003c= 7.13.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 6
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.0).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-26T16:37:43.972543957Z"
+    },
+    {
+      "id": "GHSA-x8cg-r9cp-94fr",
+      "source": "GitHub's advisories for LycheeOrg/Lychee",
+      "title": "Lychee: v7 map stored XSS via a GPX/JavaScript polyglot track",
+      "link": "https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-x8cg-r9cp-94fr",
+      "package": "lychee",
+      "affected": [
+        "7.11.1-roostack.1",
+        "7.11.1-roostack.2",
+        "7.12.0-roostack.1",
+        "7.12.0-roostack.2",
+        "7.12.2-roostack.1",
+        "7.13.0-roostack.1",
+        "7.13.1-roostack.1",
+        "7.13.2-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 8.0.0",
+      "ranges": [
+        "\u003c= 7.13.2"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 6
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 6.0).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-26T16:37:43.972554837Z"
+    },
+    {
+      "id": "GHSA-6ffw-r2vh-qj85",
+      "source": "GitHub's advisories for root-gg/plik",
+      "title": "Plik: Windows: logging in from the command line can run commands sent by the server",
+      "link": "https://github.com/root-gg/plik/security/advisories/GHSA-6ffw-r2vh-qj85",
+      "package": "plik",
+      "affected": [
+        "1.4.3-roostack.1",
+        "1.4.3-roostack.2",
+        "1.4.3-roostack.3",
+        "1.4.4-roostack.1",
+        "1.4.5-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 1.5.1",
+      "ranges": [
+        "\u003e= 1.4.0, \u003c= 1.5.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-26T16:37:48.139385742Z"
     }
   ]
 }
