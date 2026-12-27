@@ -13,17 +13,18 @@
 # rebuilds if UPDATES_AUTO_MERGE is on. An update that fixes a known
 # security problem (from its app's advisories on GitHub, or its release
 # notes on Codeberg) is labelled security, and merges by itself even as a
-# minor. Each run also looks for updates that are stuck (a failed test, or
-# waiting for a person for more than 3 days) and pushes each once to the
-# maintainers' phones through ntfy (.github/stuck-updates.sh); the weekly
-# security digest lists them too.
+# minor (never as a major). Each run also looks for updates that are stuck
+# (a failed test, or waiting for a person for more than 3 days) and pushes
+# each once to the maintainers' phones through ntfy
+# (.github/stuck-updates.sh); the weekly security digest lists them too.
 #
 # Set up, as for the Watch workflow:
 # - the variables ROOSTACK_BINARY_URL and ROOSTACK_BINARY_SHA256 naming a
 #   Roostack release with roostack registry updates (0.1.1 or newer);
-# - the secret WATCH_TOKEN (contents and pull requests write, and actions
-#   write to start an update's test again): pull requests opened with the
-#   workflow's own token don't start Publish;
+# - the secret WATCH_TOKEN (contents and pull requests write): pull requests
+#   opened with the workflow's own token don't start Publish. An update's
+#   test is started again with the workflow's own token, which may start a
+#   workflow this way (workflow_dispatch), so WATCH_TOKEN doesn't need to;
 # - the secret NTFY_URL, as for the Watch workflow (without it, nothing is
 #   pushed, and stuck updates are only in the digest).
 name: Updates
@@ -70,6 +71,7 @@ jobs:
         working-directory: services
         env:
           GH_TOKEN: ${{ secrets.WATCH_TOKEN || github.token }}
+          DISPATCH_TOKEN: ${{ github.token }}
         run: .github/open-updates.sh ../updates.json
       - name: Say which updates are stuck
         working-directory: services
