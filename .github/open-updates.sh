@@ -15,11 +15,15 @@
 # open pull request for an older update of the same package is closed,
 # pointing to the new one. An update that fixes known security problems
 # (its "fixes" in the report) is labelled "security", with the problems in
-# its description, so it merges by itself once its test passes even when
-# it's a minor (.github/update-merge.sh); one already open that turns out
-# to fix one (an advisory published since) gets the label and its test is
-# run again. Packages the check couldn't decide about go into the run's
-# summary. Needs gh, with GH_TOKEN allowed to start workflows.
+# its description, so an official package's merges by itself once its test
+# passes even when it's a minor (.github/update-merge.sh); a major still
+# waits for a person, and the description says so. One already open that
+# turns out to fix one (an advisory published since) gets the label, and if
+# it can merge by itself its test is run again first: should that fail to
+# start, it isn't labelled, so the next run tries again. Packages the check
+# couldn't decide about go into the run's summary. Needs gh, with GH_TOKEN
+# allowed to write contents and pull requests, and DISPATCH_TOKEN (GH_TOKEN
+# if not set) allowed to start workflows.
 set -euo pipefail
 report=${1:?the report from roostack registry updates}
 summary=${GITHUB_STEP_SUMMARY:-/dev/stderr}
@@ -39,6 +43,17 @@ jq -c '.updates[]' "$report" | while read -r u; do
 	title=$(jq -r .title <<<"$u") from=$(jq -r .from <<<"$u") file=$(jq -r .file <<<"$u")
 	branch="update/$pkg/$to"
 	security=$(jq -r 'if (.fixes // []) | length > 0 then "yes" else "" end' <<<"$u")
+	# Whether update-merge.sh would merge it, once it's labelled security.
+	merges=false
+	merging="It will wait for a person to merge it"
+	case $kind in
+	patch | minor | revision)
+		if grep -qx 'tier: official' "packages/$pkg/registry.yaml"; then
+			merges=true
+			merging="It will merge by itself once its test passes"
+		fi
+		;;
+	esac
 	pushed=false
 	open=""
 	push=()
@@ -50,12 +65,16 @@ jq -c '.updates[]' "$report" | while read -r u; do
 			if [ "$(git show "FETCH_HEAD:$file" | grep -v 'digests looked up')" = "$(grep -v 'digests looked up' "$file")" ]; then
 				echo "$branch: proposed already"
 				# A security problem it fixes, found since it was opened:
-				# labelled, and its test run again so it can merge by itself.
+				# its test run again so it can merge by itself, and labelled
+				# (long before the test ends, when the label is read).
 				if [ -n "$security" ] && ! gh pr view "$open" --json labels --jq '.labels[].name' | grep -qx security; then
+					if [ "$merges" = true ] && ! GH_TOKEN=${DISPATCH_TOKEN:-${GH_TOKEN:-}} gh workflow run update-test.yml -f pr="$open"; then
+						echo "::warning::$branch fixes a security problem, but its test couldn't be started again. The next run will try again."
+						continue
+					fi
 					gh pr edit "$open" --add-label security
-					gh pr comment "$open" --body "$(jq -r '"This update fixes known security problems, so it will merge by itself once its test passes:\n\n" + ([.fixes[] | "- [\(.id)](\(.link)) \(.title)"] | join("\n"))' <<<"$u")"
-					gh workflow run update-test.yml -f pr="$open"
-					echo "$branch: fixes a security problem; labelled, and its test started again"
+					gh pr comment "$open" --body "$(jq -r --arg merging "$merging" '"This update fixes known security problems. \($merging):\n\n" + ([.fixes[] | "- [\(.id)](\(.link)) \(.title)"] | join("\n"))' <<<"$u")"
+					echo "$branch: fixes a security problem; labelled"
 				fi
 				continue
 			fi
@@ -77,11 +96,11 @@ jq -c '.updates[]' "$report" | while read -r u; do
 	else
 		pr_title="$title $app ($kind)"
 	fi
-	body=$(jq -r '
+	body=$(jq -r --arg merging "$merging" '
 		"\(.title): \(.from) → \(.to), a **\(.kind)** update" +
 		(if .kind == "revision" then " (the same version, its images rebuilt)" else "" end) + ".\n\n" +
 		(if .releases then "What'\''s new: \(.releases)\n\n" else "" end) +
-		(if (.fixes // []) | length > 0 then "**Fixes known security problems**, so it will merge by itself once its test passes, even as a \(.kind) update:\n\n" +
+		(if (.fixes // []) | length > 0 then "**Fixes known security problems.** \($merging):\n\n" +
 			([.fixes[] | "- [\(.id)](\(.link)) \(.title)\(if .severity then " (\(.severity))" else "" end)"] | join("\n")) + "\n\n" else "" end) +
 		(if .fixes_unknown then "What it fixes couldn'\''t be looked up: \(.fixes_unknown)\n\n" else "" end) +
 		"| Image | From | To |\n|---|---|---|\n" +
