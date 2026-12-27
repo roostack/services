@@ -303,7 +303,8 @@ def install(b):
             continue
         low = k.lower()
         if "pass" in low or "secret" in low or "token" in low or "key" in low:
-            f[k] = "Update-test-" + secrets.token_hex(12)
+            # 28 characters: some apps take no more than 32 (AFFiNE).
+            f[k] = "Update-test-" + secrets.token_hex(8)
         elif "mail" in low:
             f[k] = "tester@example.com"
         else:
