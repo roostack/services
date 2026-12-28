@@ -1,0 +1,20 @@
+# Drafted on 2026-12-28 from GitHub's advisory for Django, found going through the digest of
+# 2026-12-21 (roostack/services#281). This is the same Django flaw as advisory 2026-0067
+# (Paperless-ngx); the triage of 2026-12-15 missed that Seafile carries Django too.
+# Seafile 13.0.28 carries Django 5.2.17 and 14.0.9 carries 5.2.18 (from their bills of
+# materials); the fix is in Django 5.2.20, which Seafile 14.0.12 carries. Not known to be
+# used in attacks. Roostack runs Seafile private (exposure: private), so only people who can
+# sign in can reach it, unless a lab has made it public. Whether Seahub's own queries can
+# reach the flaw hasn't been checked, so this assumes they can.
+# Check every line before merging: the title (what it lets someone do), the
+# severity in Roostack's meaning, and the versions (docs/RED-BUTTON-PLAN.md §10.1.3).
+title: 'Seafile: Django flaw may let someone who can use Seafile read or change its database'
+cves: [CVE-2026-132092]
+severity: critical
+exploited: false
+published: "2026-12-28"
+link: https://github.com/advisories/GHSA-c7wh-8726-4mmj
+affects:
+    seafile:
+        versions: [13.0.28-roostack.1, 13.0.28-roostack.2, 13.0.28-roostack.3, 13.0.28-roostack.4, 14.0.9-roostack.1, 14.0.9-roostack.2]
+        fixed: 14.0.12-roostack.1
