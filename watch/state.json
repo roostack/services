@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T23:12:54.294817179Z",
+  "last_run": "2026-12-28T12:20:11.32492014Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -1404,6 +1404,7 @@
     "CVE-2026-50105": "digest",
     "CVE-2026-50269": "digest",
     "CVE-2026-5079": "digest",
+    "CVE-2026-50888": "digest",
     "CVE-2026-5241": "digest",
     "CVE-2026-52844": "digest",
     "CVE-2026-53512": "digest",
@@ -5211,6 +5212,7 @@
     "GHSA-7c33-wq58-g35r": "doesn't affect the registry's versions",
     "GHSA-7ccc-c43j-4p36": "digest",
     "GHSA-7cfw-w2rf-f3jc": "digest",
+    "GHSA-7ch9-cc98-6654": "digest",
     "GHSA-7cq7-4v93-8wjm": "doesn't affect the registry's versions",
     "GHSA-7cqx-w4gp-37v7": "digest",
     "GHSA-7f33-f4f5-xwgw": "digest",
@@ -5549,6 +5551,7 @@
     "GHSA-f72v-6w45-q472": "digest",
     "GHSA-f763-mv98-7rv9": "drafted 2026-0072",
     "GHSA-f794-r6xc-hf3v": "digest",
+    "GHSA-f7pr-f67p-hm85": "digest",
     "GHSA-f886-m6hf-6m8v": "digest",
     "GHSA-f88m-g3jw-g9cj": "digest",
     "GHSA-f897-62hf-6gxq": "digest",
@@ -5667,6 +5670,7 @@
     "GHSA-gqgv-6jq5-jjj9": "digest",
     "GHSA-gqj6-5294-r46r": "digest",
     "GHSA-gqqw-jgw4-29x9": "digest",
+    "GHSA-gr8j-rj92-4vh5": "digest",
     "GHSA-gr94-w7qr-f4j3": "digest",
     "GHSA-grv7-fg5c-xmjg": "digest",
     "GHSA-gv55-77xw-q5v3": "digest",
@@ -5859,6 +5863,7 @@
     "GHSA-m4p7-r5rc-7g4j": "digest",
     "GHSA-m4pr-6v3c-6fgr": "digest",
     "GHSA-m4q5-2f42-6fcx": "doesn't affect the registry's versions",
+    "GHSA-m57v-9892-mx97": "digest",
     "GHSA-m5hp-x2xc-7jqq": "doesn't affect the registry's versions",
     "GHSA-m5mm-p8h7-m29v": "digest",
     "GHSA-m5qp-6w8w-w647": "digest",
@@ -23273,6 +23278,143 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-27T23:13:56.16783135Z"
+    },
+    {
+      "id": "GHSA-f7pr-f67p-hm85",
+      "aliases": [
+        "CVE-2026-50888"
+      ],
+      "source": "GitHub's advisories for benjaminjonard/koillection",
+      "title": "Koillection: The scraper SSRF protection introduced for CVE-2026-50888 is bypassed through intermediate redirects, letting authenticated users drive the embedded browser into internal networks",
+      "link": "https://github.com/benjaminjonard/koillection/security/advisories/GHSA-f7pr-f67p-hm85",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1",
+        "1.8.6-roostack.1",
+        "1.8.6-roostack.2",
+        "1.8.6-roostack.3",
+        "1.8.6-roostack.4"
+      ],
+      "fixed": "1.9.1-roostack.1",
+      "fixed_upstream": "\u003e= 1.9.0",
+      "ranges": [
+        "\u003c 1.9.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0.00248,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-28T12:20:22.713590147Z"
+    },
+    {
+      "id": "GHSA-gr8j-rj92-4vh5",
+      "aliases": [
+        "CVE-2026-50888"
+      ],
+      "source": "GitHub's advisories for benjaminjonard/koillection",
+      "title": "Koillection: SSRF in browser scraper via redirects (bypasses the 1.8.6 fix)",
+      "link": "https://github.com/benjaminjonard/koillection/security/advisories/GHSA-gr8j-rj92-4vh5",
+      "package": "koillection",
+      "affected": [
+        "1.8.6-roostack.1",
+        "1.8.6-roostack.2",
+        "1.8.6-roostack.3",
+        "1.8.6-roostack.4"
+      ],
+      "fixed": "1.9.1-roostack.1",
+      "fixed_upstream": "\u003e= 1.9.0",
+      "ranges": [
+        "= 1.8.6"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 7.7
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00248,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in (CVSS 7.7).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-28T12:20:22.71360934Z"
+    },
+    {
+      "id": "GHSA-7ch9-cc98-6654",
+      "source": "GitHub's advisories for benjaminjonard/koillection",
+      "title": "Koillection: Panther HTML scraper follows redirects before private-network validation (SSRF)",
+      "link": "https://github.com/benjaminjonard/koillection/security/advisories/GHSA-7ch9-cc98-6654",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1",
+        "1.8.6-roostack.1",
+        "1.8.6-roostack.2",
+        "1.8.6-roostack.3",
+        "1.8.6-roostack.4"
+      ],
+      "fixed": "1.9.1-roostack.1",
+      "fixed_upstream": "\u003e= 1.9.0",
+      "ranges": [
+        "\u003c 1.9.0"
+      ],
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-28T12:20:22.713562675Z"
+    },
+    {
+      "id": "GHSA-m57v-9892-mx97",
+      "source": "GitHub's advisories for benjaminjonard/koillection",
+      "title": "Koillection: Stored XSS in lightbox captions on shared item and signature pages",
+      "link": "https://github.com/benjaminjonard/koillection/security/advisories/GHSA-m57v-9892-mx97",
+      "package": "koillection",
+      "affected": [
+        "1.8.5-roostack.1",
+        "1.8.6-roostack.1",
+        "1.8.6-roostack.2",
+        "1.8.6-roostack.3",
+        "1.8.6-roostack.4"
+      ],
+      "fixed": "1.9.1-roostack.1",
+      "fixed_upstream": "\u003e= 1.9.0",
+      "ranges": [
+        "\u003c 1.9.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 8.7
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in (CVSS 8.7).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-28T12:20:22.713624252Z"
     }
   ]
 }
