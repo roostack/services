@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-29T13:54:11.787460953Z",
+  "last_run": "2026-12-29T21:29:31.539793434Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -1124,6 +1124,17 @@
     "CVE-2026-159118": "digest",
     "CVE-2026-159119": "drafted 2026-0075",
     "CVE-2026-161164": "drafted 2026-0073",
+    "CVE-2026-161312": "digest",
+    "CVE-2026-161314": "digest",
+    "CVE-2026-161315": "digest",
+    "CVE-2026-161316": "drafted 2026-0072",
+    "CVE-2026-161320": "drafted 2026-0070",
+    "CVE-2026-162021": "digest",
+    "CVE-2026-162048": "digest",
+    "CVE-2026-162092": "digest",
+    "CVE-2026-162093": "digest",
+    "CVE-2026-162094": "digest",
+    "CVE-2026-162095": "digest",
     "CVE-2026-16221": "digest",
     "CVE-2026-16728": "digest",
     "CVE-2026-16729": "digest",
@@ -4815,6 +4826,7 @@
     "GHSA-2gg7-cx9p-gw2p": "digest",
     "GHSA-2gqq-gqf2-x968": "digest",
     "GHSA-2gx3-rcp4-g85q": "digest",
+    "GHSA-2h56-6pjq-xv8m": "digest",
     "GHSA-2hj2-4g8p-5gvc": "digest",
     "GHSA-2jcg-qqmg-46q6": "digest",
     "GHSA-2jfj-6hjv-fm6j": "drafted 2026-0017",
@@ -4961,6 +4973,7 @@
     "GHSA-4c8g-83qw-93j6": "digest",
     "GHSA-4cwx-7wf7-3272": "digest",
     "GHSA-4f24-j528-49r3": "digest",
+    "GHSA-4f2g-8g52-xpr2": "drafted 2026-0070",
     "GHSA-4f8h-vr72-p32c": "digest",
     "GHSA-4ffr-jq9g-5ffx": "digest",
     "GHSA-4fvr-rgm6-gqmc": "digest",
@@ -5073,6 +5086,7 @@
     "GHSA-5v7r-6r5c-r473": "digest",
     "GHSA-5v8x-rm7w-m4c7": "digest",
     "GHSA-5vjq-rrrf-7h2q": "digest",
+    "GHSA-5vw7-xqq4-x9hg": "digest",
     "GHSA-5w3m-mfwg-9f8r": "digest",
     "GHSA-5wmx-573v-2qwq": "digest",
     "GHSA-5wr8-gcqf-gqf3": "digest",
@@ -5208,6 +5222,7 @@
     "GHSA-76jc-9f5j-rhgg": "digest",
     "GHSA-76mc-f452-cxcm": "digest",
     "GHSA-772v-jx77-qh34": "digest",
+    "GHSA-7748-3pxh-4r6r": "digest",
     "GHSA-7769-9pr9-m24h": "doesn't affect the registry's versions",
     "GHSA-776f-qx25-q3cc": "digest",
     "GHSA-77q5-2c7g-v5h2": "digest",
@@ -5428,6 +5443,7 @@
     "GHSA-9m66-3ccm-jfxg": "digest",
     "GHSA-9m75-vc3g-4x39": "digest",
     "GHSA-9p4q-fw28-pgx8": "digest",
+    "GHSA-9pfw-68pj-348w": "digest",
     "GHSA-9pg5-8c7x-5hfx": "digest",
     "GHSA-9pjj-f9g5-3x4c": "digest",
     "GHSA-9ppj-qmqm-q256": "digest",
@@ -5454,6 +5470,7 @@
     "GHSA-c293-7rw2-3gwv": "digest",
     "GHSA-c29m-xwm3-cm6r": "digest",
     "GHSA-c2c7-rcm5-vvqj": "digest",
+    "GHSA-c2f4-jhh5-6jxf": "digest",
     "GHSA-c2j3-45gr-mqc4": "digest",
     "GHSA-c35g-x539-955v": "digest",
     "GHSA-c36c-7pc2-f2ph": "digest",
@@ -5753,6 +5770,7 @@
     "GHSA-hj66-6f7g-4r5v": "digest",
     "GHSA-hjf4-fphr-2h65": "digest",
     "GHSA-hjrf-2m68-5959": "digest",
+    "GHSA-hjrx-998g-jwmr": "digest",
     "GHSA-hjx8-83j4-9x3q": "digest",
     "GHSA-hm4w-wwcw-mr6r": "digest",
     "GHSA-hmmp-q352-cg4j": "digest",
@@ -5946,6 +5964,7 @@
     "GHSA-mrwc-xpqg-6xcf": "digest",
     "GHSA-mrwp-f3q8-3g9p": "drafted 2026-0046",
     "GHSA-mv6q-gcc9-6fwc": "digest",
+    "GHSA-mvv2-m5qf-cfcc": "digest",
     "GHSA-mw6q-qj47-9g5q": "doesn't affect the registry's versions",
     "GHSA-mwcw-c2x4-8c55": "digest",
     "GHSA-mwh4-6h8g-pg8w": "digest",
@@ -6057,6 +6076,7 @@
     "GHSA-q69g-f4f5-v8m7": "digest",
     "GHSA-q6h2-pfjj-xmc9": "digest",
     "GHSA-q6jx-7fxq-65fm": "digest",
+    "GHSA-q6pp-gp3x-fc7h": "digest",
     "GHSA-q6x5-8v7m-xcrf": "digest",
     "GHSA-q747-mqgr-4gh7": "digest",
     "GHSA-q7gw-24fr-5p69": "digest",
@@ -6124,6 +6144,7 @@
     "GHSA-qxg6-89mg-rqv8": "digest",
     "GHSA-qxhj-xxq3-m4w2": "digest",
     "GHSA-qxp5-gwg8-xv66": "digest",
+    "GHSA-qxp6-2fh7-hvwj": "digest",
     "GHSA-qxr8-q827-836c": "digest",
     "GHSA-qxrp-vhvm-j765": "digest",
     "GHSA-r275-fr43-pm7q": "digest",
@@ -6393,6 +6414,7 @@
     "GHSA-x6jw-m9v5-85vh": "digest",
     "GHSA-x6q9-c4vx-rf3g": "digest",
     "GHSA-x6wf-f3px-wcqx": "digest",
+    "GHSA-x728-49rf-gm68": "drafted 2026-0072",
     "GHSA-x746-7m8f-x49c": "digest",
     "GHSA-x77j-wqfw-rcxx": "digest",
     "GHSA-x78j-v8h9-3j2q": "digest",
@@ -6453,6 +6475,7 @@
     "GHSA-xx6v-rp6x-q39c": "digest",
     "GHSA-xxjr-mmjv-4gpg": "digest",
     "GHSA-xxph-c9ww-hj94": "digest",
+    "GHSA-xxx7-6x6r-m2x9": "digest",
     "GO-2021-0263": "digest",
     "GO-2021-0264": "digest",
     "GO-2021-0317": "digest",
@@ -8725,6 +8748,7 @@
     "CVE-2020-14882",
     "CVE-2020-14883",
     "CVE-2020-15069",
+    "CVE-2020-15175",
     "CVE-2020-15415",
     "CVE-2020-15505",
     "CVE-2020-15999",
@@ -9792,6 +9816,7 @@
     "CVE-2026-146879",
     "CVE-2026-146888",
     "CVE-2026-147577",
+    "CVE-2026-149358",
     "CVE-2026-151754",
     "CVE-2026-152070",
     "CVE-2026-152079",
@@ -9806,6 +9831,7 @@
     "CVE-2026-156441",
     "CVE-2026-156442",
     "CVE-2026-1603",
+    "CVE-2026-161211",
     "CVE-2026-16232",
     "CVE-2026-16812",
     "CVE-2026-1731",
@@ -9903,6 +9929,7 @@
     "CVE-2026-49869",
     "CVE-2026-50522",
     "CVE-2026-50751",
+    "CVE-2026-52728",
     "CVE-2026-5281",
     "CVE-2026-52910",
     "CVE-2026-53266",
@@ -11316,6 +11343,2403 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-29T13:55:16.02030005Z"
+    },
+    {
+      "id": "GHSA-7748-3pxh-4r6r",
+      "aliases": [
+        "CVE-2026-161314"
+      ],
+      "source": "OSV, for pkg:npm/node-forge@1.4.0 in its image",
+      "title": "Papra: Forge: TLS crash on resuming a session whose handshake did not complete (in node-forge 1.4.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-7748-3pxh-4r6r",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "node-forge 1.4.5",
+      "purl": "pkg:npm/node-forge@1.4.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00555,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.328584009Z"
+    },
+    {
+      "id": "GHSA-7748-3pxh-4r6r",
+      "aliases": [
+        "CVE-2026-161314"
+      ],
+      "source": "OSV, for pkg:npm/node-forge@1.4.0 in its image",
+      "title": "Wiki.js 2: Forge: TLS crash on resuming a session whose handshake did not complete (in node-forge 1.4.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-7748-3pxh-4r6r",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "node-forge 1.4.5",
+      "purl": "pkg:npm/node-forge@1.4.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00555,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.328588125Z"
+    },
+    {
+      "id": "GHSA-mvv2-m5qf-cfcc",
+      "aliases": [
+        "CVE-2026-161315"
+      ],
+      "source": "OSV, for pkg:npm/node-forge@1.4.0 in its image",
+      "title": "Papra: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV (in node-forge 1.4.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-mvv2-m5qf-cfcc",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "node-forge 1.4.5",
+      "purl": "pkg:npm/node-forge@1.4.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00555,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.73652785Z"
+    },
+    {
+      "id": "GHSA-mvv2-m5qf-cfcc",
+      "aliases": [
+        "CVE-2026-161315"
+      ],
+      "source": "OSV, for pkg:npm/node-forge@1.4.0 in its image",
+      "title": "Wiki.js 2: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV (in node-forge 1.4.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-mvv2-m5qf-cfcc",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "node-forge 1.4.5",
+      "purl": "pkg:npm/node-forge@1.4.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00555,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.736532076Z"
+    },
+    {
+      "id": "GHSA-c2f4-jhh5-6jxf",
+      "aliases": [
+        "CVE-2026-161312"
+      ],
+      "source": "OSV, for pkg:npm/node-forge@1.4.0 in its image",
+      "title": "Papra: Forge: Prototype pollution in forge.form.serialize() via form field names (in node-forge 1.4.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-c2f4-jhh5-6jxf",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "node-forge 1.4.5",
+      "purl": "pkg:npm/node-forge@1.4.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00356,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.545535171Z"
+    },
+    {
+      "id": "GHSA-c2f4-jhh5-6jxf",
+      "aliases": [
+        "CVE-2026-161312"
+      ],
+      "source": "OSV, for pkg:npm/node-forge@1.4.0 in its image",
+      "title": "Wiki.js 2: Forge: Prototype pollution in forge.form.serialize() via form field names (in node-forge 1.4.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-c2f4-jhh5-6jxf",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3"
+      ],
+      "fixed_upstream": "node-forge 1.4.5",
+      "purl": "pkg:npm/node-forge@1.4.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00356,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.545539738Z"
+    },
+    {
+      "id": "GHSA-xxx7-6x6r-m2x9",
+      "source": "GitHub's advisories for requarks/wiki",
+      "title": "Wiki.js: Folder title and existence disclosure through `/tree/browse`",
+      "link": "https://github.com/requarks/wiki/security/advisories/GHSA-xxx7-6x6r-m2x9",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1",
+        "3.12.0-roostack.1",
+        "3.13.0-roostack.1"
+      ],
+      "fixed_upstream": "\u003e= 3.14.0",
+      "ranges": [
+        "\u003c=3.13.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 5.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 5.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:29:51.741614824Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Actual Budget: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1",
+        "26.12.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011080437Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "AFFiNE: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1",
+        "0.27.5-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011086126Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Audiobookshelf: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1",
+        "3.0.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011088359Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Docmost: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011110913Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.24 in its image",
+      "title": "Ghost: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.24)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.24",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011112075Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "HedgeDoc: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011125015Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Immich: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011130032Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Jotty: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1",
+        "1.31.0-roostack.1",
+        "1.32.0-roostack.1",
+        "1.33.0-roostack.1",
+        "1.33.0-roostack.2"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011137193Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Kaneo: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011139837Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.2 in its image",
+      "title": "Linkwarden: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1",
+        "2.18.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.2",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.01114167Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@8.0.2 in its image",
+      "title": "Outline: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 8.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1",
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@8.0.2",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011146036Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Papra: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.01114822Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.11 in its image",
+      "title": "Uptime Kuma: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.11)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.11",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011151414Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.19 in its image",
+      "title": "Wiki.js 2: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.19)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3",
+        "2.5.318-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.19",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011159617Z"
+    },
+    {
+      "id": "GHSA-2h56-6pjq-xv8m",
+      "aliases": [
+        "CVE-2026-162021"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Wiki.js: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-2h56-6pjq-xv8m",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1",
+        "3.12.0-roostack.1",
+        "3.13.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.6",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.011163963Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Actual Budget: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1",
+        "26.12.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195525175Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "AFFiNE: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1",
+        "0.27.5-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195530423Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Audiobookshelf: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1",
+        "3.0.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195536022Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Docmost: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195539367Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.24 in its image",
+      "title": "Ghost: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.24)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.24",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195540448Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "HedgeDoc: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195558476Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Immich: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195566698Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Jotty: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1",
+        "1.31.0-roostack.1",
+        "1.32.0-roostack.1",
+        "1.33.0-roostack.1",
+        "1.33.0-roostack.2"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.19557432Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Kaneo: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195576813Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.2 in its image",
+      "title": "Linkwarden: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1",
+        "2.18.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.2",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195578756Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@8.0.2 in its image",
+      "title": "Outline: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 8.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1",
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@8.0.2",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.19558134Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Papra: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195583674Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.11 in its image",
+      "title": "Uptime Kuma: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.11)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.11",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195586818Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.19 in its image",
+      "title": "Wiki.js 2: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.19)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3",
+        "2.5.318-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.19",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195591616Z"
+    },
+    {
+      "id": "GHSA-5vw7-xqq4-x9hg",
+      "aliases": [
+        "CVE-2026-162093"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Wiki.js: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-5vw7-xqq4-x9hg",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1",
+        "3.12.0-roostack.1",
+        "3.13.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.195594811Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Actual Budget: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1",
+        "26.12.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.42921903Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "AFFiNE: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1",
+        "0.27.5-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.42922524Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Audiobookshelf: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1",
+        "3.0.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429227313Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Docmost: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429235676Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.24 in its image",
+      "title": "Ghost: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.24)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.24",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429236817Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "HedgeDoc: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429249607Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Immich: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429254825Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Jotty: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1",
+        "1.31.0-roostack.1",
+        "1.32.0-roostack.1",
+        "1.33.0-roostack.1",
+        "1.33.0-roostack.2"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429262025Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Kaneo: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429264239Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.2 in its image",
+      "title": "Linkwarden: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1",
+        "2.18.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.2",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429266172Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@8.0.2 in its image",
+      "title": "Outline: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 8.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1",
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@8.0.2",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429268976Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Papra: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429271109Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.11 in its image",
+      "title": "Uptime Kuma: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.11)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.11",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429274324Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.19 in its image",
+      "title": "Wiki.js 2: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.19)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3",
+        "2.5.318-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.19",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429282466Z"
+    },
+    {
+      "id": "GHSA-9pfw-68pj-348w",
+      "aliases": [
+        "CVE-2026-162094"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Wiki.js: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-9pfw-68pj-348w",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1",
+        "3.12.0-roostack.1",
+        "3.13.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.3",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.429286833Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Actual Budget: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1",
+        "26.12.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640086007Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "AFFiNE: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1",
+        "0.27.5-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640092296Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Audiobookshelf: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1",
+        "3.0.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640094369Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Docmost: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640099056Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.24 in its image",
+      "title": "Ghost: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.24)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.24",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640100198Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "HedgeDoc: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640111375Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Immich: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640116853Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Jotty: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1",
+        "1.31.0-roostack.1",
+        "1.32.0-roostack.1",
+        "1.33.0-roostack.1",
+        "1.33.0-roostack.2"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640124415Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Kaneo: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640126818Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.2 in its image",
+      "title": "Linkwarden: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1",
+        "2.18.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.2",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640128911Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@8.0.2 in its image",
+      "title": "Outline: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 8.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1",
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@8.0.2",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640132016Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Papra: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.64013462Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.11 in its image",
+      "title": "Uptime Kuma: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.11)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.11",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640138196Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.19 in its image",
+      "title": "Wiki.js 2: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.19)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3",
+        "2.5.318-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.19",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640147019Z"
+    },
+    {
+      "id": "GHSA-hjrx-998g-jwmr",
+      "aliases": [
+        "CVE-2026-162095"
+      ],
+      "source": "OSV, for pkg:npm/tar@7.5.22 in its image",
+      "title": "Wiki.js: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential (in tar 7.5.22)",
+      "link": "https://osv.dev/vulnerability/GHSA-hjrx-998g-jwmr",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1",
+        "3.12.0-roostack.1",
+        "3.13.0-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.1",
+      "purl": "pkg:npm/tar@7.5.22",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.640151766Z"
+    },
+    {
+      "id": "GHSA-q6pp-gp3x-fc7h",
+      "aliases": [
+        "CVE-2026-162092"
+      ],
+      "source": "OSV, for pkg:npm/tar@8.1.3 in its image",
+      "title": "Ghost: node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory (in tar 8.1.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-q6pp-gp3x-fc7h",
+      "package": "ghost",
+      "affected": [
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@8.1.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.828320173Z"
+    },
+    {
+      "id": "GHSA-q6pp-gp3x-fc7h",
+      "aliases": [
+        "CVE-2026-162092"
+      ],
+      "source": "OSV, for pkg:npm/tar@8.0.2 in its image",
+      "title": "Outline: node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory (in tar 8.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-q6pp-gp3x-fc7h",
+      "package": "outline",
+      "affected": [
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.4",
+      "purl": "pkg:npm/tar@8.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.828326242Z"
+    },
+    {
+      "id": "GHSA-qxp6-2fh7-hvwj",
+      "aliases": [
+        "CVE-2026-162048"
+      ],
+      "source": "OSV, for pkg:npm/tar@8.1.3 in its image",
+      "title": "Ghost: node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process (in tar 8.1.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-qxp6-2fh7-hvwj",
+      "package": "ghost",
+      "affected": [
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.5",
+      "purl": "pkg:npm/tar@8.1.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.917717307Z"
+    },
+    {
+      "id": "GHSA-qxp6-2fh7-hvwj",
+      "aliases": [
+        "CVE-2026-162048"
+      ],
+      "source": "OSV, for pkg:npm/tar@8.0.2 in its image",
+      "title": "Outline: node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process (in tar 8.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-qxp6-2fh7-hvwj",
+      "package": "outline",
+      "affected": [
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "tar 8.1.5",
+      "purl": "pkg:npm/tar@8.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-29T21:30:32.917722825Z"
     }
   ]
 }
