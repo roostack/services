@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-30T22:24:07.511367544Z",
+  "last_run": "2026-12-31T07:13:15.41466858Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -1161,11 +1161,16 @@
     "CVE-2026-162188": "digest",
     "CVE-2026-162195": "digest",
     "CVE-2026-162207": "digest",
+    "CVE-2026-162208": "digest",
+    "CVE-2026-162209": "digest",
     "CVE-2026-16221": "digest",
     "CVE-2026-162211": "digest",
     "CVE-2026-162249": "digest",
+    "CVE-2026-162250": "digest",
+    "CVE-2026-162251": "digest",
     "CVE-2026-162252": "digest",
     "CVE-2026-162253": "digest",
+    "CVE-2026-162268": "digest",
     "CVE-2026-162270": "digest",
     "CVE-2026-162274": "digest",
     "CVE-2026-162277": "digest",
@@ -4847,6 +4852,7 @@
     "GHSA-259r-337f-4rfw": "digest",
     "GHSA-25cw-38mq-q7m6": "digest",
     "GHSA-25mm-r35j-6hgm": "digest",
+    "GHSA-25qv-j4h4-x525": "digest",
     "GHSA-265q-28rp-chq5": "digest",
     "GHSA-267c-6grr-h53f": "digest",
     "GHSA-268h-hp4c-crq3": "digest",
@@ -5202,6 +5208,7 @@
     "GHSA-69mc-jx2f-hw88": "digest",
     "GHSA-69q9-v8p6-xvx3": "digest",
     "GHSA-69qc-f5m6-889c": "doesn't affect the registry's versions",
+    "GHSA-69rp-mmxg-f33g": "digest",
     "GHSA-69rv-9gxw-r2jh": "digest",
     "GHSA-69w3-r845-3855": "digest",
     "GHSA-6chq-wfr3-2hj9": "digest",
@@ -5374,6 +5381,7 @@
     "GHSA-86w9-cpqp-85rv": "digest",
     "GHSA-87m5-mch4-5f2q": "digest",
     "GHSA-8846-p9w9-5frf": "digest",
+    "GHSA-8862-65x6-997w": "digest",
     "GHSA-8865-m66j-f2g9": "digest",
     "GHSA-88g7-23pf-hgq3": "digest",
     "GHSA-88qc-6ch9-mc3j": "digest",
@@ -5482,6 +5490,7 @@
     "GHSA-9c47-m6qq-7p4h": "digest",
     "GHSA-9c4x-gm8v-wgc4": "digest",
     "GHSA-9c5c-w94h-xp32": "digest",
+    "GHSA-9cxx-9cg2-hhmm": "digest",
     "GHSA-9f3f-wv7r-qc8r": "digest",
     "GHSA-9f6g-j8ch-79g4": "digest",
     "GHSA-9ffx-rrgx-mhgx": "digest",
@@ -5718,6 +5727,7 @@
     "GHSA-fxqj-rqcc-2cmp": "digest",
     "GHSA-fxw3-8676-67fm": "digest",
     "GHSA-fxxr-gqx3-p253": "drafted 2026-0041",
+    "GHSA-g22q-4v4q-8pwc": "digest",
     "GHSA-g326-5q8j-fcjv": "digest",
     "GHSA-g357-x5c3-c72p": "digest",
     "GHSA-g38m-r43w-p2q7": "digest",
@@ -6110,6 +6120,7 @@
     "GHSA-pp9g-47g3-f789": "doesn't affect the registry's versions",
     "GHSA-ppcp-hx2h-fm35": "digest",
     "GHSA-ppp5-5v6c-4jwp": "digest",
+    "GHSA-ppq8-8wr2-hjhw": "digest",
     "GHSA-pq67-2wwv-3xjx": "digest",
     "GHSA-pq67-6m6q-mj2v": "digest",
     "GHSA-pq85-v5r4-w5xj": "digest",
@@ -6311,6 +6322,7 @@
     "GHSA-v2p3-6f5h-6hhf": "digest",
     "GHSA-v2v4-37r5-5v8g": "digest",
     "GHSA-v2wj-7wpq-c8vv": "digest",
+    "GHSA-v37x-rpqw-398f": "digest",
     "GHSA-v39h-62p7-jpjc": "digest",
     "GHSA-v3r7-h72x-cjcm": "digest",
     "GHSA-v3xr-g6p2-fvgv": "doesn't affect the registry's versions",
@@ -6401,6 +6413,7 @@
     "GHSA-w3pv-xfw4-ghr7": "digest",
     "GHSA-w3rx-r6r6-pgpr": "digest",
     "GHSA-w44r-93j7-qv28": "digest",
+    "GHSA-w4g8-mp59-hhc3": "digest",
     "GHSA-w4mv-xr7f-xr8j": "digest",
     "GHSA-w4pp-8pjf-rmxw": "digest",
     "GHSA-w4xr-hqv8-ch44": "digest",
@@ -6485,6 +6498,7 @@
     "GHSA-x33g-cr3x-6449": "digest",
     "GHSA-x3f4-g3q6-f985": "digest",
     "GHSA-x3mg-q38v-m562": "doesn't affect the registry's versions",
+    "GHSA-x3pc-7mcg-p4r2": "digest",
     "GHSA-x3q4-9hxx-gx8m": "digest",
     "GHSA-x445-f3h2-j279": "digest",
     "GHSA-x44m-3x32-jj4w": "digest",
@@ -7255,6 +7269,7 @@
     "UBUNTU-CVE-2026-107210": "digest",
     "UBUNTU-CVE-2026-107493": "digest",
     "UBUNTU-CVE-2026-107494": "digest",
+    "UBUNTU-CVE-2026-107495": "digest",
     "UBUNTU-CVE-2026-107496": "digest",
     "UBUNTU-CVE-2026-107660": "digest",
     "UBUNTU-CVE-2026-107675": "digest",
@@ -7550,6 +7565,7 @@
     "UBUNTU-CVE-2026-130670": "digest",
     "UBUNTU-CVE-2026-13085": "digest",
     "UBUNTU-CVE-2026-133519": "digest",
+    "UBUNTU-CVE-2026-133887": "digest",
     "UBUNTU-CVE-2026-134832": "digest",
     "UBUNTU-CVE-2026-135167": "digest",
     "UBUNTU-CVE-2026-135176": "digest",
@@ -7599,6 +7615,7 @@
     "UBUNTU-CVE-2026-135744": "digest",
     "UBUNTU-CVE-2026-135745": "digest",
     "UBUNTU-CVE-2026-13608": "digest",
+    "UBUNTU-CVE-2026-136763": "digest",
     "UBUNTU-CVE-2026-137067": "digest",
     "UBUNTU-CVE-2026-137068": "digest",
     "UBUNTU-CVE-2026-137069": "digest",
@@ -7804,6 +7821,7 @@
     "UBUNTU-CVE-2026-159458": "digest",
     "UBUNTU-CVE-2026-159459": "digest",
     "UBUNTU-CVE-2026-159460": "digest",
+    "UBUNTU-CVE-2026-159501": "digest",
     "UBUNTU-CVE-2026-159502": "digest",
     "UBUNTU-CVE-2026-159503": "digest",
     "UBUNTU-CVE-2026-159504": "digest",
@@ -7817,6 +7835,15 @@
     "UBUNTU-CVE-2026-160641": "digest",
     "UBUNTU-CVE-2026-161338": "digest",
     "UBUNTU-CVE-2026-161339": "digest",
+    "UBUNTU-CVE-2026-161862": "digest",
+    "UBUNTU-CVE-2026-161863": "digest",
+    "UBUNTU-CVE-2026-161864": "digest",
+    "UBUNTU-CVE-2026-161865": "digest",
+    "UBUNTU-CVE-2026-161866": "digest",
+    "UBUNTU-CVE-2026-162305": "digest",
+    "UBUNTU-CVE-2026-162306": "digest",
+    "UBUNTU-CVE-2026-162307": "digest",
+    "UBUNTU-CVE-2026-162312": "digest",
     "UBUNTU-CVE-2026-16517": "digest",
     "UBUNTU-CVE-2026-16599": "digest",
     "UBUNTU-CVE-2026-17084": "digest",
@@ -8069,6 +8096,7 @@
     "UBUNTU-CVE-2026-70632": "digest",
     "UBUNTU-CVE-2026-71212": "digest",
     "UBUNTU-CVE-2026-7210": "digest",
+    "UBUNTU-CVE-2026-72896": "digest",
     "UBUNTU-CVE-2026-73681": "digest",
     "UBUNTU-CVE-2026-74860": "digest",
     "UBUNTU-CVE-2026-75141": "digest",
@@ -23895,6 +23923,2816 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2026-12-30T22:24:58.40959338Z"
+    },
+    {
+      "id": "GHSA-69rp-mmxg-f33g",
+      "aliases": [
+        "CVE-2026-162208"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.11 in its image",
+      "title": "Docmost: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (in minimatch 11.0.11)",
+      "link": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+      "package": "docmost",
+      "affected": [
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 1.1.11",
+      "purl": "pkg:npm/minimatch@11.0.11",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01011,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.324101376Z"
+    },
+    {
+      "id": "GHSA-69rp-mmxg-f33g",
+      "aliases": [
+        "CVE-2026-162208"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.12 in its image",
+      "title": "Ghost: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (in minimatch 11.0.12)",
+      "link": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+      "package": "ghost",
+      "affected": [
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 1.1.11",
+      "purl": "pkg:npm/minimatch@11.0.12",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01011,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.32410861Z"
+    },
+    {
+      "id": "GHSA-69rp-mmxg-f33g",
+      "aliases": [
+        "CVE-2026-162208"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.4 in its image",
+      "title": "HedgeDoc: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (in minimatch 11.0.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "minimatch 1.1.11",
+      "purl": "pkg:npm/minimatch@11.0.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01011,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.324138025Z"
+    },
+    {
+      "id": "GHSA-69rp-mmxg-f33g",
+      "aliases": [
+        "CVE-2026-162208"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.4 in its image",
+      "title": "Kaneo: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (in minimatch 11.0.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 1.1.11",
+      "purl": "pkg:npm/minimatch@11.0.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01011,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.324143836Z"
+    },
+    {
+      "id": "GHSA-69rp-mmxg-f33g",
+      "aliases": [
+        "CVE-2026-162208"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.3 in its image",
+      "title": "Outline: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (in minimatch 11.0.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+      "package": "outline",
+      "affected": [
+        "1.13.0-roostack.1",
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 1.1.11",
+      "purl": "pkg:npm/minimatch@11.0.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01011,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.324147442Z"
+    },
+    {
+      "id": "GHSA-69rp-mmxg-f33g",
+      "aliases": [
+        "CVE-2026-162208"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.10 in its image",
+      "title": "Pingvin Share X: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (in minimatch 11.0.10)",
+      "link": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+      "package": "pingvin-share-x",
+      "affected": [
+        "2.1.1-roostack.1",
+        "2.2.0-roostack.1",
+        "2.2.1-roostack.1",
+        "2.3.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 1.1.11",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01011,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.324155748Z"
+    },
+    {
+      "id": "GHSA-69rp-mmxg-f33g",
+      "aliases": [
+        "CVE-2026-162208"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.5 in its image",
+      "title": "Wiki.js: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns (in minimatch 11.0.5)",
+      "link": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1",
+        "3.12.0-roostack.1",
+        "3.13.0-roostack.1",
+        "3.14.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 1.1.11",
+      "purl": "pkg:npm/minimatch@11.0.5",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.01011,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.324160336Z"
+    },
+    {
+      "id": "GHSA-x3pc-7mcg-p4r2",
+      "aliases": [
+        "CVE-2026-162209"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.11 in its image",
+      "title": "Docmost: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap (in minimatch 11.0.11)",
+      "link": "https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2",
+      "package": "docmost",
+      "affected": [
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.14",
+      "purl": "pkg:npm/minimatch@11.0.11",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00693,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.606820806Z"
+    },
+    {
+      "id": "GHSA-x3pc-7mcg-p4r2",
+      "aliases": [
+        "CVE-2026-162209"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.12 in its image",
+      "title": "Ghost: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap (in minimatch 11.0.12)",
+      "link": "https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2",
+      "package": "ghost",
+      "affected": [
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.14",
+      "purl": "pkg:npm/minimatch@11.0.12",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00693,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.606825835Z"
+    },
+    {
+      "id": "GHSA-x3pc-7mcg-p4r2",
+      "aliases": [
+        "CVE-2026-162209"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.9 in its image",
+      "title": "HedgeDoc: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap (in minimatch 11.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "minimatch 11.0.14",
+      "purl": "pkg:npm/minimatch@11.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00693,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.606835223Z"
+    },
+    {
+      "id": "GHSA-x3pc-7mcg-p4r2",
+      "aliases": [
+        "CVE-2026-162209"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.9 in its image",
+      "title": "Outline: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap (in minimatch 11.0.9)",
+      "link": "https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2",
+      "package": "outline",
+      "affected": [
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.14",
+      "purl": "pkg:npm/minimatch@11.0.9",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00693,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.606837788Z"
+    },
+    {
+      "id": "GHSA-x3pc-7mcg-p4r2",
+      "aliases": [
+        "CVE-2026-162209"
+      ],
+      "source": "OSV, for pkg:npm/minimatch@11.0.10 in its image",
+      "title": "Pingvin Share X: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap (in minimatch 11.0.10)",
+      "link": "https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2",
+      "package": "pingvin-share-x",
+      "affected": [
+        "2.2.1-roostack.1",
+        "2.3.0-roostack.1"
+      ],
+      "fixed_upstream": "minimatch 11.0.14",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "moderate",
+      "Exploited": false,
+      "EPSS": 0.00693,
+      "severity": "low",
+      "why": "the source rates it moderate.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.606839271Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.22.0 in its image",
+      "title": "AFFiNE: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.22.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1",
+        "0.27.5-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.22.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214522845Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.11.0 in its image",
+      "title": "Audiobookshelf: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.11.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1",
+        "3.0.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.11.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.21453098Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.23.1 in its image",
+      "title": "Docmost: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.23.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.23.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214536179Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.23.1 in its image",
+      "title": "Ghost: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.23.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.23.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214539596Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.22.1 in its image",
+      "title": "HedgeDoc: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.22.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.22.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214551859Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Immich: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214558271Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.23.2 in its image",
+      "title": "Jotty: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.23.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1",
+        "1.31.0-roostack.1",
+        "1.32.0-roostack.1",
+        "1.33.0-roostack.1",
+        "1.33.0-roostack.2"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.23.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214563581Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Kaneo: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214566747Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.0 in its image",
+      "title": "Linkwarden: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.21.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1",
+        "2.18.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214569922Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.1 in its image",
+      "title": "Outline: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.21.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1",
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214573018Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.0 in its image",
+      "title": "Papra: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.21.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214583718Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Uptime Kuma: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1",
+        "2.5.14-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.21458983Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@7.5.13 in its image",
+      "title": "Wiki.js 2: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 7.5.13)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3",
+        "2.5.318-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@7.5.13",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214620397Z"
+    },
+    {
+      "id": "GHSA-25qv-j4h4-x525",
+      "aliases": [
+        "CVE-2026-162251"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.23.1 in its image",
+      "title": "Wiki.js: ws: DoS via event loop blocking when parsing WebSocket frames (in ws 8.23.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.23.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.214635695Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.22.0 in its image",
+      "title": "AFFiNE: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.22.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1",
+        "0.27.5-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.22.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382695174Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.11.0 in its image",
+      "title": "Audiobookshelf: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.11.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1",
+        "3.0.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.11.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.38270382Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.23.1 in its image",
+      "title": "Docmost: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.23.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.23.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382710743Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.23.1 in its image",
+      "title": "Ghost: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.23.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.23.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382714179Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.22.1 in its image",
+      "title": "HedgeDoc: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.22.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.22.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382726452Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Immich: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382733556Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.23.2 in its image",
+      "title": "Jotty: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.23.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1",
+        "1.31.0-roostack.1",
+        "1.32.0-roostack.1",
+        "1.33.0-roostack.1",
+        "1.33.0-roostack.2"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.23.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382738995Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Kaneo: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382742392Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.0 in its image",
+      "title": "Linkwarden: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.21.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1",
+        "2.18.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382745648Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.1 in its image",
+      "title": "Outline: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.21.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1",
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382748624Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.0 in its image",
+      "title": "Papra: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.21.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.38275756Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.21.3 in its image",
+      "title": "Uptime Kuma: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.21.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1",
+        "2.5.14-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.21.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382765736Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@7.5.13 in its image",
+      "title": "Wiki.js 2: ws: DoS via unaborted decompression after payload limit exceeded (in ws 7.5.13)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3",
+        "2.5.318-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@7.5.13",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382814436Z"
+    },
+    {
+      "id": "GHSA-8862-65x6-997w",
+      "aliases": [
+        "CVE-2026-162250"
+      ],
+      "source": "OSV, for pkg:npm/ws@8.23.1 in its image",
+      "title": "Wiki.js: ws: DoS via unaborted decompression after payload limit exceeded (in ws 8.23.1)",
+      "link": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1"
+      ],
+      "fixed_upstream": "ws 8.23.4",
+      "purl": "pkg:npm/ws@8.23.1",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "high",
+      "Exploited": false,
+      "EPSS": 0.00552,
+      "severity": "high",
+      "why": "the source rates it high, but nothing says anyone on the internet can use it without signing in.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.382830086Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@13.0.6 in its image",
+      "title": "Actual Budget: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 13.0.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "actual-budget",
+      "affected": [
+        "26.10.0-roostack.3",
+        "26.11.0-roostack.1",
+        "26.12.0-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@13.0.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542266915Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@10.5.0 in its image",
+      "title": "AFFiNE: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 10.5.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "affine",
+      "affected": [
+        "0.27.4-roostack.1",
+        "0.27.5-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@10.5.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542274118Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@13.0.6 in its image",
+      "title": "Audiobookshelf: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 13.0.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "audiobookshelf",
+      "affected": [
+        "2.37.1-roostack.3",
+        "2.37.2-roostack.1",
+        "2.37.2-roostack.2",
+        "2.38.0-roostack.1",
+        "2.39.0-roostack.1",
+        "3.0.1-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@13.0.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542308813Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@14.0.8 in its image",
+      "title": "Docmost: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 14.0.8)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1",
+        "0.98.1-roostack.1",
+        "0.98.2-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@14.0.8",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542315115Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@15.0.3 in its image",
+      "title": "Ghost: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 15.0.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "ghost",
+      "affected": [
+        "6.71.0-roostack.2",
+        "6.75.0-roostack.1",
+        "6.77.0-roostack.1",
+        "6.78.0-roostack.1",
+        "6.78.0-roostack.2",
+        "6.78.0-roostack.3",
+        "6.79.0-roostack.1",
+        "6.80.0-roostack.1",
+        "6.82.0-roostack.1",
+        "6.84.0-roostack.1",
+        "6.84.1-roostack.1",
+        "6.84.2-roostack.1",
+        "6.85.0-roostack.1",
+        "6.85.1-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@15.0.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542318401Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@14.0.3 in its image",
+      "title": "HedgeDoc: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 14.0.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "hedgedoc",
+      "affected": [
+        "1.12.0-roostack.4",
+        "1.12.1-roostack.1",
+        "1.12.1-roostack.2",
+        "1.12.3-roostack.1",
+        "1.12.3-roostack.2"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@14.0.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542340592Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@13.0.6 in its image",
+      "title": "Immich: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 13.0.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "immich",
+      "affected": [
+        "3.3.3-roostack.3",
+        "3.3.5-roostack.1",
+        "3.3.5-roostack.2",
+        "3.3.6-roostack.1",
+        "3.4.1-roostack.1",
+        "3.4.2-roostack.1",
+        "3.4.3-roostack.1",
+        "4.0.0-roostack.1",
+        "4.0.1-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@13.0.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542348407Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@13.0.6 in its image",
+      "title": "Jotty: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 13.0.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "jotty",
+      "affected": [
+        "1.29.2-roostack.1",
+        "1.30.0-roostack.1",
+        "1.31.0-roostack.1",
+        "1.32.0-roostack.1",
+        "1.33.0-roostack.1",
+        "1.33.0-roostack.2"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@13.0.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542358826Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@14.0.3 in its image",
+      "title": "Kaneo: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 14.0.3)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "kaneo",
+      "affected": [
+        "2.49.0-roostack.1",
+        "2.50.0-roostack.1",
+        "2.52.0-roostack.1",
+        "2.53.0-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@14.0.3",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542361401Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@13.0.0 in its image",
+      "title": "Linkwarden: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 13.0.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "linkwarden",
+      "affected": [
+        "2.16.3-roostack.3",
+        "2.17.0-roostack.1",
+        "2.18.0-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@13.0.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542364938Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@14.0.2 in its image",
+      "title": "Outline: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 14.0.2)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "outline",
+      "affected": [
+        "1.12.0-roostack.1",
+        "1.13.0-roostack.1",
+        "1.14.1-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@14.0.2",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542367272Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@13.0.6 in its image",
+      "title": "Papra: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 13.0.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "papra",
+      "affected": [
+        "26.7.0-roostack.3",
+        "26.7.1-roostack.1",
+        "26.8.0-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@13.0.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542373023Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@14.0.7 in its image",
+      "title": "Pingvin Share X: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 14.0.7)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "pingvin-share-x",
+      "affected": [
+        "2.1.1-roostack.1",
+        "2.2.0-roostack.1",
+        "2.2.1-roostack.1",
+        "2.3.0-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@14.0.7",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542376229Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@10.5.0 in its image",
+      "title": "Uptime Kuma: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 10.5.0)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "uptime-kuma",
+      "affected": [
+        "2.5.6-roostack.2",
+        "2.5.8-roostack.1",
+        "2.5.8-roostack.2",
+        "2.5.9-roostack.1",
+        "2.5.10-roostack.1",
+        "2.5.11-roostack.1",
+        "2.5.11-roostack.2",
+        "2.5.12-roostack.1",
+        "2.5.13-roostack.1",
+        "2.5.14-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@10.5.0",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542378784Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@13.0.6 in its image",
+      "title": "Wiki.js 2: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 13.0.6)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "wiki-js",
+      "affected": [
+        "2.5.316-roostack.3",
+        "2.5.317-roostack.1",
+        "2.5.317-roostack.2",
+        "2.5.317-roostack.3",
+        "2.5.318-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@13.0.6",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542388462Z"
+    },
+    {
+      "id": "GHSA-w4g8-mp59-hhc3",
+      "aliases": [
+        "CVE-2026-162268"
+      ],
+      "source": "OSV, for pkg:npm/glob@14.0.4 in its image",
+      "title": "Wiki.js: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes (in glob 14.0.4)",
+      "link": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+      "package": "wiki-js-3",
+      "affected": [
+        "3.1.1-roostack.1",
+        "3.2.0-roostack.1",
+        "3.3.1-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.7.0-roostack.1",
+        "3.8.0-roostack.1",
+        "3.8.1-roostack.1",
+        "3.9.0-roostack.1",
+        "3.10.0-roostack.1",
+        "3.10.1-roostack.1",
+        "3.10.2-roostack.1",
+        "3.11.0-roostack.1",
+        "3.12.0-roostack.1",
+        "3.13.0-roostack.1",
+        "3.14.0-roostack.1"
+      ],
+      "fixed_upstream": "glob 15.0.14",
+      "purl": "pkg:npm/glob@14.0.4",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0.00371,
+      "severity": "low",
+      "why": "the source rates it low.",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:14:34.542391337Z"
+    },
+    {
+      "id": "GHSA-ppq8-8wr2-hjhw",
+      "source": "GitHub's advisories for docmost/docmost",
+      "title": "Docmost: Public share search exposes content of pages moved to a space with sharing disabled",
+      "link": "https://github.com/docmost/docmost/security/advisories/GHSA-ppq8-8wr2-hjhw",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1"
+      ],
+      "fixed": "0.98.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.98.0",
+      "ranges": [
+        "\u003e= 0.25.2, \u003c 0.98.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 3.7
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 3.7).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:13:18.650149217Z"
+    },
+    {
+      "id": "GHSA-9cxx-9cg2-hhmm",
+      "source": "GitHub's advisories for docmost/docmost",
+      "title": "Docmost: Share list exposes metadata of restricted pages to space members",
+      "link": "https://github.com/docmost/docmost/security/advisories/GHSA-9cxx-9cg2-hhmm",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1"
+      ],
+      "fixed": "0.98.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.98.0",
+      "ranges": [
+        "\u003e= 0.70.0, \u003c 0.98.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 4.3
+      },
+      "Severity": "medium",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it medium (CVSS 4.3).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:13:18.650163263Z"
+    },
+    {
+      "id": "GHSA-g22q-4v4q-8pwc",
+      "source": "GitHub's advisories for docmost/docmost",
+      "title": "Docmost: Public share info endpoint exposes metadata of restricted pages",
+      "link": "https://github.com/docmost/docmost/security/advisories/GHSA-g22q-4v4q-8pwc",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1",
+        "0.98.0-roostack.1"
+      ],
+      "fixed": "0.98.1-roostack.1",
+      "fixed_upstream": "\u003e= 0.98.1",
+      "ranges": [
+        "\u003e= 0.70.0, \u003c 0.98.1"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 3.7
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 3.7).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:13:18.650169604Z"
+    },
+    {
+      "id": "GHSA-v37x-rpqw-398f",
+      "source": "GitHub's advisories for docmost/docmost",
+      "title": "Docmost: Page Title and Space Slug Disclosure via Mention Resolution in Page Export",
+      "link": "https://github.com/docmost/docmost/security/advisories/GHSA-v37x-rpqw-398f",
+      "package": "docmost",
+      "affected": [
+        "0.97.0-roostack.1"
+      ],
+      "fixed": "0.98.0-roostack.1",
+      "fixed_upstream": "\u003e= 0.98.0",
+      "ranges": [
+        "\u003e= 0.8.0, \u003c 0.98.0"
+      ],
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 3.1
+      },
+      "Severity": "low",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it low (CVSS 3.1).",
+      "weak": "it isn't critical, and nothing says it's being used in attacks",
+      "found": "2026-12-31T07:13:18.650175065Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-107495",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-107495 (in openssl 3.5.5-1ubuntu3.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-107495",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.222260697Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-107495",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-107495 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-107495",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.222265656Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-107495",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-107495 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-107495",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1",
+        "14.0.13-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.222268882Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-107495",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-107495 (in openssl 3.0.13-0ubuntu3.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-107495",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1",
+        "3.6.3-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.222273541Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-133887",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-133887 (in openssl 3.5.5-1ubuntu3.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-133887",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.315824296Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-133887",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-133887 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-133887",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.315830307Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-133887",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-133887 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-133887",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1",
+        "14.0.13-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.315833463Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-133887",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-133887 (in openssl 3.0.13-0ubuntu3.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-133887",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1",
+        "3.6.3-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.315837961Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-136763",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-136763 (in openssl 3.5.5-1ubuntu3.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-136763",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.389865812Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-136763",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-136763 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-136763",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.389871153Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-136763",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-136763 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-136763",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1",
+        "14.0.13-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.389874379Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-136763",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-136763 (in openssl 3.0.13-0ubuntu3.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-136763",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1",
+        "3.6.3-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.389879348Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159501",
+      "source": "OSV, for pkg:deb/ubuntu/python3.12@3.12.3-1ubuntu0.17?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-159501 (in python3.12 3.12.3-1ubuntu0.17)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159501",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1",
+        "14.0.13-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/python3.12@3.12.3-1ubuntu0.17?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.450253501Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-159501",
+      "source": "OSV, for pkg:deb/ubuntu/python3.12@3.12.3-1ubuntu0.17?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-159501 (in python3.12 3.12.3-1ubuntu0.17)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-159501",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1",
+        "3.6.3-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/python3.12@3.12.3-1ubuntu0.17?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": true,
+        "NoPrivileges": true,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.450260093Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-161862",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-161862 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-161862",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.50314723Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-161863",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-161863 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-161863",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.573975725Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-161864",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-161864 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-161864",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.636772891Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-161865",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-161865 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-161865",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.693613533Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-161866",
+      "source": "OSV, for pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-161866 (in ffmpeg 7%3A8.0.1-3ubuntu2)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-161866",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/ffmpeg@7%3A8.0.1-3ubuntu2?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": true,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.775922368Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-162305",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-162305 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-162305",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.847755037Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-162306",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-162306 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-162306",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.904191764Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-162307",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-162307 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-162307",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": true,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:38.961624494Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-162312",
+      "source": "OSV, for pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-162312 (in sqlite3 3.46.1-9ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-162312",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/sqlite3@3.46.1-9ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": true,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:39.020039303Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-72896",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-72896 (in openssl 3.5.5-1ubuntu3.7)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-72896",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:39.092643543Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-72896",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Plex: UBUNTU-CVE-2026-72896 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-72896",
+      "package": "plex",
+      "affected": [
+        "1.43.4.10903-roostack.2",
+        "1.43.5.11079-roostack.1",
+        "1.43.6.11212-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:39.092648412Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-72896",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-72896 (in openssl 3.0.13-0ubuntu3.15)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-72896",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1",
+        "14.0.13-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.15?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:39.092651728Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-72896",
+      "source": "OSV, for pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Stirling-PDF: UBUNTU-CVE-2026-72896 (in openssl 3.0.13-0ubuntu3.16)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-72896",
+      "package": "stirling-pdf",
+      "affected": [
+        "3.2.0-roostack.3",
+        "3.2.2-roostack.1",
+        "3.3.0-roostack.1",
+        "3.4.0-roostack.1",
+        "3.5.0-roostack.1",
+        "3.6.1-roostack.1",
+        "3.6.2-roostack.1",
+        "3.6.3-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.16?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2026-12-31T07:14:39.092656257Z"
     }
   ]
 }
