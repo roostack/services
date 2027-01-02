@@ -1,8 +1,10 @@
 # Drafted by roostack registry watch on 2027-01-01 from GitHub's advisories for LycheeOrg/Lychee.
+# Rated high, not critical: Lychee's shop needs its paid Pro edition and an album offered for sale,
+# so it isn't on in an ordinary install (checked 2027-01-02).
 # Check every line before merging: the title (what it lets someone do), the
 # severity in Roostack's meaning, and the versions (docs/RED-BUTTON-PLAN.md §10.1.3).
-title: 'Lychee: Shop: buyer pays for one photo and receives the whole album (items can still be added while the payment is st…'
-severity: critical
+title: 'Lychee: Someone buying from its shop (Pro edition) can pay for one photo and get a whole album'
+severity: high
 exploited: false
 published: "2027-01-01"
 link: https://github.com/LycheeOrg/Lychee/security/advisories/GHSA-vp93-hc6v-jq78
