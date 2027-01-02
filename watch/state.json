@@ -1,5 +1,5 @@
 {
-  "last_run": "2027-01-02T00:03:14.137735855Z",
+  "last_run": "2027-01-02T06:59:47.061040333Z",
   "seen": {
     "BIT-dotnet-2026-96958": "digest",
     "BIT-dotnet-2026-96959": "digest",
@@ -7879,6 +7879,7 @@
     "UBUNTU-CVE-2026-160810": "digest",
     "UBUNTU-CVE-2026-160812": "digest",
     "UBUNTU-CVE-2026-160813": "digest",
+    "UBUNTU-CVE-2026-161207": "digest",
     "UBUNTU-CVE-2026-161338": "digest",
     "UBUNTU-CVE-2026-161339": "digest",
     "UBUNTU-CVE-2026-161862": "digest",
@@ -8224,6 +8225,7 @@
     "UBUNTU-CVE-2026-92390": "digest",
     "UBUNTU-CVE-2026-92391": "digest",
     "UBUNTU-CVE-2026-92392": "digest",
+    "UBUNTU-CVE-2026-93469": "digest",
     "UBUNTU-CVE-2026-93586": "digest",
     "UBUNTU-CVE-2026-93587": "digest",
     "UBUNTU-CVE-2026-93588": "digest",
@@ -31293,6 +31295,126 @@
       "why": "the source rates it unrated.",
       "weak": "it was published before the watcher's window, so it's long known",
       "found": "2027-01-02T00:04:15.347672901Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-161207",
+      "source": "OSV, for pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-161207 (in perl 5.40.1-7ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-161207",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2027-01-02T07:01:02.423524571Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-161207",
+      "source": "OSV, for pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.6?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-161207 (in perl 5.38.2-3.2ubuntu0.6)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-161207",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1",
+        "14.0.13-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.6?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2027-01-02T07:01:02.423528939Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-93469",
+      "source": "OSV, for pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04 in its image",
+      "title": "PhotoPrism: UBUNTU-CVE-2026-93469 (in perl 5.40.1-7ubuntu0.3)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-93469",
+      "package": "photoprism",
+      "affected": [
+        "261007-roostack.2",
+        "261007-roostack.3",
+        "261029-roostack.1",
+        "261223-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.3?arch=amd64\u0026distro=ubuntu-26.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2027-01-02T07:01:02.47972771Z"
+    },
+    {
+      "id": "UBUNTU-CVE-2026-93469",
+      "source": "OSV, for pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.6?arch=amd64\u0026distro=ubuntu-24.04 in its image",
+      "title": "Seafile: UBUNTU-CVE-2026-93469 (in perl 5.38.2-3.2ubuntu0.6)",
+      "link": "https://osv.dev/vulnerability/UBUNTU-CVE-2026-93469",
+      "package": "seafile",
+      "affected": [
+        "13.0.28-roostack.1",
+        "13.0.28-roostack.2",
+        "13.0.28-roostack.3",
+        "13.0.28-roostack.4",
+        "14.0.9-roostack.1",
+        "14.0.9-roostack.2",
+        "14.0.12-roostack.1",
+        "14.0.13-roostack.1"
+      ],
+      "purl": "pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.6?arch=amd64\u0026distro=ubuntu-24.04",
+      "CVSS": {
+        "Network": false,
+        "NoPrivileges": false,
+        "NoUserAction": false,
+        "High": false,
+        "Score": 0
+      },
+      "Severity": "",
+      "Exploited": false,
+      "EPSS": 0,
+      "severity": "low",
+      "why": "the source rates it unrated.",
+      "weak": "it was published before the watcher's window, so it's long known",
+      "found": "2027-01-02T07:01:02.479731577Z"
     }
   ]
 }
